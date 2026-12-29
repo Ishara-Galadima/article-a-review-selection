@@ -1,0 +1,22 @@
+{
+ "cohort1_confirmed_incidents.csv": "24a78c1fc8ace6ea41b5ba094e1948d44fe5fa27962a21eb28c1ed75bfa4f557",
+ "cohort1_edges.csv.gz": "155236a304e0f34913009a7fa1755c2287bdab05ae13220325af23d2dd7fa100",
+ "cohort2_confirmed_incidents.csv": "92d9a4ebe44ef1afd9cfe3237e52685a5cc2d5fa6699232732f5d1d28bf5aafa",
+ "cohort2_edges.csv.gz": "50d24b7dff18c2cc6742c6d53d843b19c1761d480c0a53e984cb5acd7ab0ae21",
+ "cohort3_confirmed_incidents.csv": "387f402311ba84eb1ebba70d010fc48f3a608bb725b28870416774f67f8b763b",
+ "cohort3_edges.csv.gz": "defc2889db96caef87a21eb9ac76455187ecfb9f9d7b0a779e7421158133269f",
+ "cohort4_confirmed_incidents.csv": "46cf024eb34e119bc46e8710d32131449164ef8d2c963c497cf12617811530d8",
+ "cohort4_edges.csv.gz": "a5b1589a7f26e98c7bf99ea0b569f883b10f8eab5db7f6f5427e68eb5034757c",
+ "cohort5_confirmed_incidents.csv": "f2307d0a7fc52e43a7df8a9fdb59e99fbdf594a5deb0d92b6c4eaa7d157d8c70",
+ "cohort5_edges.csv.gz": "5a01e198363fe411842fdf4d623b5fcb6404b926d51e0aea6c36ac5063374274",
+ "cohort6_confirmed_incidents.csv": "239fc6d90bb3e36bc9ffdaff9373e4e48b358daa65123c880389fb87493804ec",
+ "cohort6_edges.csv.gz": "455cb8a6afbb6d9055a987ebcb7d848d7261101238dcfa0c0d409f3427bc8922",
+ "cohort7_confirmed_incidents.csv": "a8485625dabdc2ebe54b9d7ba364986a0910f96920c763126f53c574216d1242",
+ "cohort7_edges.csv.gz": "ee60f36af28070d0f6e92fdbc11f2f05b003f4bf2765142491ebb048a16f8158",
+ "cohort8_confirmed_incidents.csv": "54fec258a5b0dbea7f03bfb1b6d92167daff5aaa17f8e2ad1fca7481ca864ab5",
+ "cohort8_edges.csv.gz": "7ec24124bba3ff0c4503efc9a1e625146638eefaf5bc6e427795dd7a9abad94f",
+ "SEALED_changed_accounts.csv": "84ba06436a3eaa9873caf9e6259217a99bde22189825030dda650afc220dec03",
+ "SEALED_malicious_days.csv": "3e50a03ae705c34f0a90237208de33edea38875f3e5347228a32b72539c38c37",
+ "generate_cohorts.py": "430479626204591c45fcb0a2acdf2e17feeda0246f2bf53b8fc935baeaa5ab6e",
+ "vary.py": "fbdf5fe7abee97286f2a92fb70da4baa6728494decc124d61d87b251de87ee8a"
+}

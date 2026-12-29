@@ -1,0 +1,105 @@
+main 320 insiders
+                   insiders_found  mean_share_pct
+Q18                          291            55.4
+Q09                          259            47.5
+Q13                          271            41.2
+Average                      237            37.1
+Rule_max                     256            27.1
+Rule_z                       227            25.5
+Rule_max_4                   275            42.0
+Rule_z_4                     276            43.5
+Q18_no_time                  287            49.3
+Q18_no_counts                269            52.6
+Counts_with_time             238            28.2
+known 160 insiders
+                   insiders_found  mean_share_pct
+Q18                          157            69.5
+Q09                          149            61.3
+Q13                          154            57.1
+Average                      146            46.1
+Rule_max                     150            40.9
+Rule_z                       143            38.7
+Rule_max_4                   156            59.5
+Rule_z_4                     155            61.7
+Q18_no_time                  157            66.7
+Q18_no_counts                148            64.0
+Counts_with_time             146            39.9
+other 160 insiders
+                   insiders_found  mean_share_pct
+Q18                          134            41.2
+Q09                          110            33.6
+Q13                          117            25.3
+Average                       91            28.0
+Rule_max                     106            13.3
+Rule_z                        84            12.3
+Rule_max_4                   119            24.4
+Rule_z_4                     121            25.4
+Q18_no_time                  130            32.0
+Q18_no_counts                121            41.3
+Counts_with_time              92            16.5
+new 80 insiders
+                   insiders_found  mean_share_pct
+Q18                           73            66.1
+Q09                           43            21.2
+Q13                           74            35.5
+Average                       73            63.7
+Rule_max                      62            28.7
+Rule_z                        70            42.3
+Rule_max_4                    72            34.9
+Rule_z_4                      71            42.4
+Q18_no_time                   72            57.0
+Q18_no_counts                 65            41.5
+Counts_with_time              67            49.0
+MAIN QUESTION, Q18 beats Q09 on both measures: PASSED p = 1.831543272601266e-06
+SECOND STEP, against Average Holm p = 0.0 supported
+SECOND STEP, against Rule_max Holm p = 0.0 supported
+SECOND STEP, against Rule_z Holm p = 0.0 supported
+NEW TYPES, against Q09: p = 0.0 supported
+group      Q18_against  gained  lost  p_reach  share_difference  share_low95  share_high95  p_share  p_both  ahead_on_both
+ main              Q09      39     7   0.0000            7.8896       5.7114       10.1061   0.0000  0.0000           True
+ main              Q13      26     6   0.0005           14.1461      12.4549       15.8813   0.0000  0.0005           True
+ main          Average      58     4   0.0000           18.2895      15.2513       21.4244   0.0000  0.0000           True
+ main         Rule_max      39     4   0.0000           28.2649      25.1463       31.5753   0.0000  0.0000           True
+ main           Rule_z      70     6   0.0000           29.8901      26.6816       33.2519   0.0000  0.0000           True
+ main       Rule_max_4      21     5   0.0025           13.3995      11.7378       15.1395   0.0000  0.0025           True
+ main         Rule_z_4      21     6   0.0059           11.8204      10.2430       13.4477   0.0000  0.0059           True
+ main      Q18_no_time       6     2   0.2891            6.0120       4.9013        7.2052   0.0000  0.2891           True
+ main    Q18_no_counts      27     5   0.0001            2.7430       1.1138        4.3907   0.0012  0.0012           True
+ main Counts_with_time      61     8   0.0000           27.1435      23.7317       30.6739   0.0000  0.0000           True
+known              Q09       8     0   0.0078            8.1696       6.0745       10.3698   0.0000  0.0078           True
+known              Q13       3     0   0.2500           12.3406      10.2451       14.5222   0.0000  0.2500           True
+known          Average      12     1   0.0034           23.3534      19.2333       27.5616   0.0000  0.0034           True
+known         Rule_max       7     0   0.0156           28.5432      23.8096       33.2439   0.0000  0.0156           True
+known           Rule_z      16     2   0.0013           30.8059      26.0200       35.4530   0.0000  0.0013           True
+known       Rule_max_4       1     0   1.0000            9.9958       8.0015       12.1149   0.0000  1.0000           True
+known         Rule_z_4       2     0   0.5000            7.7517       6.0174        9.5809   0.0000  0.5000           True
+known      Q18_no_time       0     0   1.0000            2.7855       1.8690        3.7783   0.0000  1.0000          False
+known    Q18_no_counts      10     1   0.0117            5.5048       3.5038        7.6046   0.0000  0.0117           True
+known Counts_with_time      13     2   0.0074           29.5605      24.4938       34.5367   0.0000  0.0074           True
+other              Q09      31     7   0.0001            7.6096       3.8461       11.4982   0.0002  0.0002           True
+other              Q13      23     6   0.0023           15.9516      13.3304       18.5864   0.0000  0.0023           True
+other          Average      46     3   0.0000           13.2257       8.8029       17.7538   0.0000  0.0000           True
+other         Rule_max      32     4   0.0000           27.9867      23.6117       32.4332   0.0000  0.0000           True
+other           Rule_z      54     4   0.0000           28.9743      24.2441       33.7427   0.0000  0.0000           True
+other       Rule_max_4      20     5   0.0041           16.8033      14.2429       19.4159   0.0000  0.0041           True
+other         Rule_z_4      19     6   0.0146           15.8890      13.4202       18.3753   0.0000  0.0146           True
+other      Q18_no_time       6     2   0.2891            9.2385       7.3541       11.1834   0.0000  0.2891           True
+other    Q18_no_counts      17     4   0.0072           -0.0188      -2.4735        2.4504   0.9882  0.9882          False
+other Counts_with_time      48     6   0.0000           24.7264      19.8904       29.5416   0.0000  0.0000           True
+  new              Q09      30     0   0.0000           44.8606      37.3172       52.1974   0.0000  0.0000           True
+  new              Q13       0     1   1.0000           30.5447      25.6129       35.2517   0.0000  1.0000          False
+  new          Average       1     1   1.0000            2.3666      -2.4177        7.0606   0.3369  1.0000          False
+  new         Rule_max      12     1   0.0034           37.3493      31.4589       43.0180   0.0000  0.0034           True
+  new           Rule_z       6     3   0.5078           23.8116      17.6142       30.1153   0.0000  0.5078           True
+  new       Rule_max_4       2     1   1.0000           31.1678      26.3534       35.9293   0.0000  1.0000           True
+  new         Rule_z_4       2     0   0.5000           23.7228      19.7688       27.6433   0.0000  0.5000           True
+  new      Q18_no_time       1     0   1.0000            9.0530       6.9993       11.2262   0.0000  1.0000           True
+  new    Q18_no_counts       8     0   0.0078           24.6180      17.7023       31.7563   0.0000  0.0078           True
+  new Counts_with_time       9     3   0.1460           17.1278      10.4992       23.9552   0.0000  0.1460           True
+reviews per harmless account
+                          Q18   Q09    Q13  Average  Rule_max  Rule_z  Rule_max_4  Rule_z_4  Q18_no_time  Q18_no_counts  Counts_with_time
+type                                                                                                                                    
+B1_role_change          85.7  60.6  131.5     42.6      28.2     4.4       128.2     127.0         78.5          102.8               9.2
+B2_busy_project         15.7   3.1   14.4     32.8       7.0    13.3         8.7      10.3         13.6            8.9              12.3
+B3_new_usb_user         16.6  10.1    7.6      4.7      16.1    16.5        12.9      14.9         16.1            9.7              17.0
+B4_harmless_job_search   0.8   0.8    0.8      0.8       1.2     1.3         0.9       0.8          0.8            0.8               1.4

@@ -1,0 +1,6 @@
+2026-12-28 06:59 UTC: lists created, not opened
+2026-12-28 07:23 UTC: scoring of cohort F3 stopped by the machine (out of memory) before it was saved; it will be repeated from the same unopened list. A memory guard pauses jobs so that only one is at its peak.
+2026-12-28 08:53 UTC: lists created, not opened
+2026-12-28 08:53 UTC: scores locked
+2026-12-28 08:54 UTC: lists opened, evaluated once
+Note: the 08:53 line 'lists created' was printed again by the second pass of the script. The lists were those of 06:59; none was created again. Cohort F3 was scored in that second pass.

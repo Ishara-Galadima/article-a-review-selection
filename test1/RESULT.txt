@@ -1,0 +1,8 @@
+SECOND RO3 CONFIRMATION TEST: PASSED (run once, 2026-12-24)
+Main group, 320 simulated insiders, 20 reviews a day:
+Q18 291 insiders, 55.4% mean share of malicious days. Q09 259 and 47.5%.
+39 gained, 7 lost, exact p = 0.0000018. Share +7.9 points (95% interval 5.7 to 10.1).
+Second step: ahead of the simple average, maximum rule and increase rule on both measures (all Holm p < 0.001).
+New types, 80 insiders: Q18 73 and 66.1%, Q09 43 and 21.2%. The simple average did about as well there (73, 63.7%).
+Not independently blinded: Claude created and kept the list at the candidate's request (AMENDMENT_1.md).
+The first confirmation test (Q13) failed and must be reported with this one.

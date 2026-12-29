@@ -1,0 +1,38 @@
+{
+  "r42": {
+    "linear_weighted_static": {
+      "learner": "linear_weighted",
+      "mode": "static",
+      "lam": 2,
+      "bound": 2,
+      "gated": false,
+      "inner_AP": 0.37163279612964567
+    },
+    "linear_weighted_adaptive": {
+      "learner": "linear_weighted",
+      "mode": "adaptive",
+      "lam": 2,
+      "bound": 1,
+      "gated": false,
+      "inner_AP": 0.3208629825779916
+    }
+  },
+  "r52": {
+    "linear_weighted_static": {
+      "learner": "linear_weighted",
+      "mode": "static",
+      "lam": 2,
+      "bound": 2,
+      "gated": false,
+      "inner_AP": 0.05786957302469786
+    },
+    "linear_weighted_adaptive": {
+      "learner": "linear_weighted",
+      "mode": "adaptive",
+      "lam": 2,
+      "bound": 2,
+      "gated": false,
+      "inner_AP": 0.05783826681933309
+    }
+  }
+}

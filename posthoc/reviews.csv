@@ -1,0 +1,801 @@
+cohort,rule,budget,reviews,harmless
+0,SBS,5,1580,557
+0,SBS,10,3160,917
+0,SBS,20,6313,1278
+0,SBS,50,15763,1884
+0,SBS,100,31513,2318
+0,Equal ranking (2 scores),5,1580,397
+0,Equal ranking (2 scores),10,3160,686
+0,Equal ranking (2 scores),20,6313,1076
+0,Equal ranking (2 scores),50,15763,1688
+0,Equal ranking (2 scores),100,31513,2026
+0,Average of scores,5,1580,319
+0,Average of scores,10,3160,970
+0,Average of scores,20,6313,1591
+0,Average of scores,50,15763,2545
+0,Average of scores,100,31513,2889
+0,Maximum rule,5,1580,284
+0,Maximum rule,10,3160,360
+0,Maximum rule,20,6313,438
+0,Maximum rule,50,15763,623
+0,Maximum rule,100,31513,906
+0,Mean rank (3),5,1580,396
+0,Mean rank (3),10,3160,545
+0,Mean rank (3),20,6313,698
+0,Mean rank (3),50,15763,977
+0,Mean rank (3),100,31513,1257
+0,Maximum rank (3),5,1580,552
+0,Maximum rank (3),10,3160,941
+0,Maximum rank (3),20,6313,1590
+0,Maximum rank (3),50,15763,2198
+0,Maximum rank (3),100,31513,2736
+0,Reciprocal rank (3),5,1580,448
+0,Reciprocal rank (3),10,3160,720
+0,Reciprocal rank (3),20,6313,1112
+0,Reciprocal rank (3),50,15763,1994
+0,Reciprocal rank (3),100,31513,2546
+0,Stouffer (3),5,1580,510
+0,Stouffer (3),10,3160,714
+0,Stouffer (3),20,6313,929
+0,Stouffer (3),50,15763,1367
+0,Stouffer (3),100,31513,1787
+0,Sum of surprises (3),5,1580,548
+0,Sum of surprises (3),10,3160,832
+0,Sum of surprises (3),20,6313,1192
+0,Sum of surprises (3),50,15763,1810
+0,Sum of surprises (3),100,31513,2242
+0,Mean rank (3) + time,5,1580,392
+0,Mean rank (3) + time,10,3160,579
+0,Mean rank (3) + time,20,6313,777
+0,Mean rank (3) + time,50,15763,1036
+0,Mean rank (3) + time,100,31513,1338
+0,Stouffer (3) + time,5,1580,536
+0,Stouffer (3) + time,10,3160,793
+0,Stouffer (3) + time,20,6313,1029
+0,Stouffer (3) + time,50,15763,1439
+0,Stouffer (3) + time,100,31513,1868
+0,Reciprocal rank (3) + time,5,1580,477
+0,Reciprocal rank (3) + time,10,3160,805
+0,Reciprocal rank (3) + time,20,6313,1250
+0,Reciprocal rank (3) + time,50,15763,2075
+0,Reciprocal rank (3) + time,100,31513,2677
+0,SBS short 2,5,1580,547
+0,SBS short 2,10,3160,904
+0,SBS short 2,20,6313,1249
+0,SBS short 2,50,15763,1857
+0,SBS short 2,100,31513,2315
+0,SBS short 7,5,1580,575
+0,SBS short 7,10,3160,893
+0,SBS short 7,20,6313,1285
+0,SBS short 7,50,15763,1895
+0,SBS short 7,100,31513,2322
+0,SBS long 15,5,1580,542
+0,SBS long 15,10,3160,859
+0,SBS long 15,20,6313,1206
+0,SBS long 15,50,15763,1829
+0,SBS long 15,100,31513,2279
+0,SBS long 60,5,1580,579
+0,SBS long 60,10,3160,947
+0,SBS long 60,20,6313,1344
+0,SBS long 60,50,15763,1945
+0,SBS long 60,100,31513,2370
+0,SBS weight 0.25,5,1580,559
+0,SBS weight 0.25,10,3160,868
+0,SBS weight 0.25,20,6313,1228
+0,SBS weight 0.25,50,15763,1846
+0,SBS weight 0.25,100,31513,2278
+0,SBS weight 1,5,1580,578
+0,SBS weight 1,10,3160,948
+0,SBS weight 1,20,6313,1318
+0,SBS weight 1,50,15763,1892
+0,SBS weight 1,100,31513,2379
+0,ISFL,5,1580,224
+0,ISFL,10,3160,298
+0,ISFL,20,6313,364
+0,ISFL,50,15763,514
+0,ISFL,100,31513,731
+0,BRITD,5,1580,87
+0,BRITD,10,3160,167
+0,BRITD,20,6313,255
+0,BRITD,50,15763,385
+0,BRITD,100,31513,571
+1,SBS,5,1580,304
+1,SBS,10,3160,527
+1,SBS,20,6313,832
+1,SBS,50,15763,1507
+1,SBS,100,31513,2049
+1,Equal ranking (2 scores),5,1580,64
+1,Equal ranking (2 scores),10,3160,130
+1,Equal ranking (2 scores),20,6313,383
+1,Equal ranking (2 scores),50,15763,1548
+1,Equal ranking (2 scores),100,31513,1716
+1,Average of scores,5,1580,76
+1,Average of scores,10,3160,162
+1,Average of scores,20,6313,521
+1,Average of scores,50,15763,1634
+1,Average of scores,100,31513,3265
+1,Maximum rule,5,1580,185
+1,Maximum rule,10,3160,247
+1,Maximum rule,20,6313,302
+1,Maximum rule,50,15763,455
+1,Maximum rule,100,31513,711
+1,Mean rank (3),5,1580,203
+1,Mean rank (3),10,3160,344
+1,Mean rank (3),20,6313,529
+1,Mean rank (3),50,15763,805
+1,Mean rank (3),100,31513,1146
+1,Maximum rank (3),5,1580,377
+1,Maximum rank (3),10,3160,638
+1,Maximum rank (3),20,6313,1068
+1,Maximum rank (3),50,15763,1949
+1,Maximum rank (3),100,31513,2794
+1,Reciprocal rank (3),5,1580,175
+1,Reciprocal rank (3),10,3160,308
+1,Reciprocal rank (3),20,6313,508
+1,Reciprocal rank (3),50,15763,1439
+1,Reciprocal rank (3),100,31513,2497
+1,Stouffer (3),5,1580,251
+1,Stouffer (3),10,3160,428
+1,Stouffer (3),20,6313,646
+1,Stouffer (3),50,15763,1117
+1,Stouffer (3),100,31513,1570
+1,Sum of surprises (3),5,1580,291
+1,Sum of surprises (3),10,3160,480
+1,Sum of surprises (3),20,6313,697
+1,Sum of surprises (3),50,15763,1354
+1,Sum of surprises (3),100,31513,1993
+1,Mean rank (3) + time,5,1580,271
+1,Mean rank (3) + time,10,3160,435
+1,Mean rank (3) + time,20,6313,642
+1,Mean rank (3) + time,50,15763,940
+1,Mean rank (3) + time,100,31513,1247
+1,Stouffer (3) + time,5,1580,288
+1,Stouffer (3) + time,10,3160,506
+1,Stouffer (3) + time,20,6313,770
+1,Stouffer (3) + time,50,15763,1265
+1,Stouffer (3) + time,100,31513,1710
+1,Reciprocal rank (3) + time,5,1580,204
+1,Reciprocal rank (3) + time,10,3160,369
+1,Reciprocal rank (3) + time,20,6313,630
+1,Reciprocal rank (3) + time,50,15763,1623
+1,Reciprocal rank (3) + time,100,31513,2516
+1,SBS short 2,5,1580,312
+1,SBS short 2,10,3160,528
+1,SBS short 2,20,6313,834
+1,SBS short 2,50,15763,1499
+1,SBS short 2,100,31513,2040
+1,SBS short 7,5,1580,300
+1,SBS short 7,10,3160,502
+1,SBS short 7,20,6313,793
+1,SBS short 7,50,15763,1506
+1,SBS short 7,100,31513,2067
+1,SBS long 15,5,1580,298
+1,SBS long 15,10,3160,506
+1,SBS long 15,20,6313,789
+1,SBS long 15,50,15763,1443
+1,SBS long 15,100,31513,2008
+1,SBS long 60,5,1580,312
+1,SBS long 60,10,3160,525
+1,SBS long 60,20,6313,854
+1,SBS long 60,50,15763,1575
+1,SBS long 60,100,31513,2111
+1,SBS weight 0.25,5,1580,301
+1,SBS weight 0.25,10,3160,504
+1,SBS weight 0.25,20,6313,756
+1,SBS weight 0.25,50,15763,1446
+1,SBS weight 0.25,100,31513,2029
+1,SBS weight 1,5,1580,306
+1,SBS weight 1,10,3160,557
+1,SBS weight 1,20,6313,939
+1,SBS weight 1,50,15763,1601
+1,SBS weight 1,100,31513,2137
+1,ISFL,5,1580,133
+1,ISFL,10,3160,184
+1,ISFL,20,6313,225
+1,ISFL,50,15763,342
+1,ISFL,100,31513,568
+1,BRITD,5,1580,50
+1,BRITD,10,3160,105
+1,BRITD,20,6313,205
+1,BRITD,50,15763,384
+1,BRITD,100,31513,586
+2,SBS,5,1580,472
+2,SBS,10,3160,857
+2,SBS,20,6313,1281
+2,SBS,50,15763,1848
+2,SBS,100,31513,2224
+2,Equal ranking (2 scores),5,1580,67
+2,Equal ranking (2 scores),10,3160,169
+2,Equal ranking (2 scores),20,6313,496
+2,Equal ranking (2 scores),50,15763,1438
+2,Equal ranking (2 scores),100,31513,1747
+2,Average of scores,5,1580,1014
+2,Average of scores,10,3160,1388
+2,Average of scores,20,6313,1639
+2,Average of scores,50,15763,2409
+2,Average of scores,100,31513,2830
+2,Maximum rule,5,1580,211
+2,Maximum rule,10,3160,303
+2,Maximum rule,20,6313,401
+2,Maximum rule,50,15763,644
+2,Maximum rule,100,31513,953
+2,Mean rank (3),5,1580,324
+2,Mean rank (3),10,3160,504
+2,Mean rank (3),20,6313,692
+2,Mean rank (3),50,15763,1060
+2,Mean rank (3),100,31513,1404
+2,Maximum rank (3),5,1580,567
+2,Maximum rank (3),10,3160,979
+2,Maximum rank (3),20,6313,1549
+2,Maximum rank (3),50,15763,2292
+2,Maximum rank (3),100,31513,2714
+2,Reciprocal rank (3),5,1580,288
+2,Reciprocal rank (3),10,3160,553
+2,Reciprocal rank (3),20,6313,973
+2,Reciprocal rank (3),50,15763,1882
+2,Reciprocal rank (3),100,31513,2543
+2,Stouffer (3),5,1580,423
+2,Stouffer (3),10,3160,664
+2,Stouffer (3),20,6313,977
+2,Stouffer (3),50,15763,1472
+2,Stouffer (3),100,31513,1837
+2,Sum of surprises (3),5,1580,460
+2,Sum of surprises (3),10,3160,787
+2,Sum of surprises (3),20,6313,1235
+2,Sum of surprises (3),50,15763,1779
+2,Sum of surprises (3),100,31513,2141
+2,Mean rank (3) + time,5,1580,361
+2,Mean rank (3) + time,10,3160,557
+2,Mean rank (3) + time,20,6313,763
+2,Mean rank (3) + time,50,15763,1130
+2,Mean rank (3) + time,100,31513,1459
+2,Stouffer (3) + time,5,1580,454
+2,Stouffer (3) + time,10,3160,730
+2,Stouffer (3) + time,20,6313,1047
+2,Stouffer (3) + time,50,15763,1542
+2,Stouffer (3) + time,100,31513,1909
+2,Reciprocal rank (3) + time,5,1580,309
+2,Reciprocal rank (3) + time,10,3160,599
+2,Reciprocal rank (3) + time,20,6313,1079
+2,Reciprocal rank (3) + time,50,15763,1952
+2,Reciprocal rank (3) + time,100,31513,2614
+2,SBS short 2,5,1580,458
+2,SBS short 2,10,3160,845
+2,SBS short 2,20,6313,1275
+2,SBS short 2,50,15763,1839
+2,SBS short 2,100,31513,2219
+2,SBS short 7,5,1580,476
+2,SBS short 7,10,3160,849
+2,SBS short 7,20,6313,1300
+2,SBS short 7,50,15763,1852
+2,SBS short 7,100,31513,2216
+2,SBS long 15,5,1580,461
+2,SBS long 15,10,3160,814
+2,SBS long 15,20,6313,1257
+2,SBS long 15,50,15763,1805
+2,SBS long 15,100,31513,2179
+2,SBS long 60,5,1580,481
+2,SBS long 60,10,3160,884
+2,SBS long 60,20,6313,1327
+2,SBS long 60,50,15763,1897
+2,SBS long 60,100,31513,2273
+2,SBS weight 0.25,5,1580,468
+2,SBS weight 0.25,10,3160,829
+2,SBS weight 0.25,20,6313,1281
+2,SBS weight 0.25,50,15763,1826
+2,SBS weight 0.25,100,31513,2185
+2,SBS weight 1,5,1580,455
+2,SBS weight 1,10,3160,826
+2,SBS weight 1,20,6313,1293
+2,SBS weight 1,50,15763,1878
+2,SBS weight 1,100,31513,2280
+2,ISFL,5,1580,186
+2,ISFL,10,3160,247
+2,ISFL,20,6313,320
+2,ISFL,50,15763,450
+2,ISFL,100,31513,680
+2,BRITD,5,1580,77
+2,BRITD,10,3160,139
+2,BRITD,20,6313,205
+2,BRITD,50,15763,345
+2,BRITD,100,31513,552
+3,SBS,5,1580,344
+3,SBS,10,3160,674
+3,SBS,20,6313,1132
+3,SBS,50,15763,1894
+3,SBS,100,31513,2361
+3,Equal ranking (2 scores),5,1580,63
+3,Equal ranking (2 scores),10,3160,116
+3,Equal ranking (2 scores),20,6313,541
+3,Equal ranking (2 scores),50,15763,1620
+3,Equal ranking (2 scores),100,31513,1924
+3,Average of scores,5,1580,111
+3,Average of scores,10,3160,204
+3,Average of scores,20,6313,659
+3,Average of scores,50,15763,1779
+3,Average of scores,100,31513,2921
+3,Maximum rule,5,1580,201
+3,Maximum rule,10,3160,277
+3,Maximum rule,20,6313,375
+3,Maximum rule,50,15763,578
+3,Maximum rule,100,31513,880
+3,Mean rank (3),5,1580,329
+3,Mean rank (3),10,3160,586
+3,Mean rank (3),20,6313,909
+3,Mean rank (3),50,15763,1352
+3,Mean rank (3),100,31513,1765
+3,Maximum rank (3),5,1580,438
+3,Maximum rank (3),10,3160,814
+3,Maximum rank (3),20,6313,1376
+3,Maximum rank (3),50,15763,2145
+3,Maximum rank (3),100,31513,2769
+3,Reciprocal rank (3),5,1580,224
+3,Reciprocal rank (3),10,3160,402
+3,Reciprocal rank (3),20,6313,778
+3,Reciprocal rank (3),50,15763,1863
+3,Reciprocal rank (3),100,31513,2716
+3,Stouffer (3),5,1580,374
+3,Stouffer (3),10,3160,658
+3,Stouffer (3),20,6313,1046
+3,Stouffer (3),50,15763,1646
+3,Stouffer (3),100,31513,2135
+3,Sum of surprises (3),5,1580,348
+3,Sum of surprises (3),10,3160,634
+3,Sum of surprises (3),20,6313,1060
+3,Sum of surprises (3),50,15763,1810
+3,Sum of surprises (3),100,31513,2320
+3,Mean rank (3) + time,5,1580,362
+3,Mean rank (3) + time,10,3160,671
+3,Mean rank (3) + time,20,6313,1015
+3,Mean rank (3) + time,50,15763,1468
+3,Mean rank (3) + time,100,31513,1899
+3,Stouffer (3) + time,5,1580,369
+3,Stouffer (3) + time,10,3160,705
+3,Stouffer (3) + time,20,6313,1175
+3,Stouffer (3) + time,50,15763,1770
+3,Stouffer (3) + time,100,31513,2227
+3,Reciprocal rank (3) + time,5,1580,237
+3,Reciprocal rank (3) + time,10,3160,426
+3,Reciprocal rank (3) + time,20,6313,893
+3,Reciprocal rank (3) + time,50,15763,1935
+3,Reciprocal rank (3) + time,100,31513,2760
+3,SBS short 2,5,1580,353
+3,SBS short 2,10,3160,676
+3,SBS short 2,20,6313,1131
+3,SBS short 2,50,15763,1889
+3,SBS short 2,100,31513,2357
+3,SBS short 7,5,1580,346
+3,SBS short 7,10,3160,663
+3,SBS short 7,20,6313,1125
+3,SBS short 7,50,15763,1873
+3,SBS short 7,100,31513,2378
+3,SBS long 15,5,1580,353
+3,SBS long 15,10,3160,650
+3,SBS long 15,20,6313,1099
+3,SBS long 15,50,15763,1840
+3,SBS long 15,100,31513,2318
+3,SBS long 60,5,1580,348
+3,SBS long 60,10,3160,688
+3,SBS long 60,20,6313,1184
+3,SBS long 60,50,15763,1923
+3,SBS long 60,100,31513,2440
+3,SBS weight 0.25,5,1580,353
+3,SBS weight 0.25,10,3160,652
+3,SBS weight 0.25,20,6313,1106
+3,SBS weight 0.25,50,15763,1843
+3,SBS weight 0.25,100,31513,2341
+3,SBS weight 1,5,1580,357
+3,SBS weight 1,10,3160,698
+3,SBS weight 1,20,6313,1207
+3,SBS weight 1,50,15763,1964
+3,SBS weight 1,100,31513,2422
+3,ISFL,5,1580,184
+3,ISFL,10,3160,220
+3,ISFL,20,6313,292
+3,ISFL,50,15763,476
+3,ISFL,100,31513,753
+3,BRITD,5,1580,78
+3,BRITD,10,3160,148
+3,BRITD,20,6313,235
+3,BRITD,50,15763,402
+3,BRITD,100,31513,645
+4,SBS,5,1580,397
+4,SBS,10,3160,778
+4,SBS,20,6313,1229
+4,SBS,50,15763,2036
+4,SBS,100,31513,2581
+4,Equal ranking (2 scores),5,1580,124
+4,Equal ranking (2 scores),10,3160,241
+4,Equal ranking (2 scores),20,6313,558
+4,Equal ranking (2 scores),50,15763,1668
+4,Equal ranking (2 scores),100,31513,1865
+4,Average of scores,5,1580,288
+4,Average of scores,10,3160,462
+4,Average of scores,20,6313,953
+4,Average of scores,50,15763,1952
+4,Average of scores,100,31513,3018
+4,Maximum rule,5,1580,235
+4,Maximum rule,10,3160,304
+4,Maximum rule,20,6313,390
+4,Maximum rule,50,15763,585
+4,Maximum rule,100,31513,858
+4,Mean rank (3),5,1580,330
+4,Mean rank (3),10,3160,557
+4,Mean rank (3),20,6313,804
+4,Mean rank (3),50,15763,1169
+4,Mean rank (3),100,31513,1511
+4,Maximum rank (3),5,1580,585
+4,Maximum rank (3),10,3160,1104
+4,Maximum rank (3),20,6313,1791
+4,Maximum rank (3),50,15763,2403
+4,Maximum rank (3),100,31513,2689
+4,Reciprocal rank (3),5,1580,347
+4,Reciprocal rank (3),10,3160,585
+4,Reciprocal rank (3),20,6313,847
+4,Reciprocal rank (3),50,15763,2079
+4,Reciprocal rank (3),100,31513,2735
+4,Stouffer (3),5,1580,396
+4,Stouffer (3),10,3160,677
+4,Stouffer (3),20,6313,995
+4,Stouffer (3),50,15763,1573
+4,Stouffer (3),100,31513,2078
+4,Sum of surprises (3),5,1580,407
+4,Sum of surprises (3),10,3160,740
+4,Sum of surprises (3),20,6313,1147
+4,Sum of surprises (3),50,15763,1935
+4,Sum of surprises (3),100,31513,2495
+4,Mean rank (3) + time,5,1580,341
+4,Mean rank (3) + time,10,3160,619
+4,Mean rank (3) + time,20,6313,898
+4,Mean rank (3) + time,50,15763,1275
+4,Mean rank (3) + time,100,31513,1666
+4,Stouffer (3) + time,5,1580,401
+4,Stouffer (3) + time,10,3160,721
+4,Stouffer (3) + time,20,6313,1096
+4,Stouffer (3) + time,50,15763,1725
+4,Stouffer (3) + time,100,31513,2213
+4,Reciprocal rank (3) + time,5,1580,320
+4,Reciprocal rank (3) + time,10,3160,607
+4,Reciprocal rank (3) + time,20,6313,961
+4,Reciprocal rank (3) + time,50,15763,2166
+4,Reciprocal rank (3) + time,100,31513,2789
+4,SBS short 2,5,1580,398
+4,SBS short 2,10,3160,773
+4,SBS short 2,20,6313,1231
+4,SBS short 2,50,15763,2024
+4,SBS short 2,100,31513,2573
+4,SBS short 7,5,1580,403
+4,SBS short 7,10,3160,781
+4,SBS short 7,20,6313,1196
+4,SBS short 7,50,15763,2028
+4,SBS short 7,100,31513,2587
+4,SBS long 15,5,1580,402
+4,SBS long 15,10,3160,772
+4,SBS long 15,20,6313,1188
+4,SBS long 15,50,15763,1973
+4,SBS long 15,100,31513,2521
+4,SBS long 60,5,1580,396
+4,SBS long 60,10,3160,787
+4,SBS long 60,20,6313,1257
+4,SBS long 60,50,15763,2099
+4,SBS long 60,100,31513,2649
+4,SBS weight 0.25,5,1580,409
+4,SBS weight 0.25,10,3160,766
+4,SBS weight 0.25,20,6313,1183
+4,SBS weight 0.25,50,15763,1994
+4,SBS weight 0.25,100,31513,2546
+4,SBS weight 1,5,1580,376
+4,SBS weight 1,10,3160,766
+4,SBS weight 1,20,6313,1308
+4,SBS weight 1,50,15763,2129
+4,SBS weight 1,100,31513,2640
+4,ISFL,5,1580,171
+4,ISFL,10,3160,217
+4,ISFL,20,6313,281
+4,ISFL,50,15763,487
+4,ISFL,100,31513,713
+4,BRITD,5,1580,60
+4,BRITD,10,3160,128
+4,BRITD,20,6313,275
+4,BRITD,50,15763,544
+4,BRITD,100,31513,806
+5,SBS,5,1580,414
+5,SBS,10,3160,753
+5,SBS,20,6313,1141
+5,SBS,50,15763,1907
+5,SBS,100,31513,2597
+5,Equal ranking (2 scores),5,1580,29
+5,Equal ranking (2 scores),10,3160,83
+5,Equal ranking (2 scores),20,6313,226
+5,Equal ranking (2 scores),50,15763,1194
+5,Equal ranking (2 scores),100,31513,2126
+5,Average of scores,5,1580,97
+5,Average of scores,10,3160,233
+5,Average of scores,20,6313,752
+5,Average of scores,50,15763,2630
+5,Average of scores,100,31513,3324
+5,Maximum rule,5,1580,246
+5,Maximum rule,10,3160,312
+5,Maximum rule,20,6313,421
+5,Maximum rule,50,15763,695
+5,Maximum rule,100,31513,1038
+5,Mean rank (3),5,1580,236
+5,Mean rank (3),10,3160,430
+5,Mean rank (3),20,6313,629
+5,Mean rank (3),50,15763,995
+5,Mean rank (3),100,31513,1410
+5,Maximum rank (3),5,1580,456
+5,Maximum rank (3),10,3160,882
+5,Maximum rank (3),20,6313,1577
+5,Maximum rank (3),50,15763,2454
+5,Maximum rank (3),100,31513,3011
+5,Reciprocal rank (3),5,1580,257
+5,Reciprocal rank (3),10,3160,461
+5,Reciprocal rank (3),20,6313,797
+5,Reciprocal rank (3),50,15763,1902
+5,Reciprocal rank (3),100,31513,2926
+5,Stouffer (3),5,1580,376
+5,Stouffer (3),10,3160,626
+5,Stouffer (3),20,6313,913
+5,Stouffer (3),50,15763,1409
+5,Stouffer (3),100,31513,1947
+5,Sum of surprises (3),5,1580,394
+5,Sum of surprises (3),10,3160,691
+5,Sum of surprises (3),20,6313,1020
+5,Sum of surprises (3),50,15763,1727
+5,Sum of surprises (3),100,31513,2506
+5,Mean rank (3) + time,5,1580,287
+5,Mean rank (3) + time,10,3160,536
+5,Mean rank (3) + time,20,6313,778
+5,Mean rank (3) + time,50,15763,1199
+5,Mean rank (3) + time,100,31513,1597
+5,Stouffer (3) + time,5,1580,405
+5,Stouffer (3) + time,10,3160,739
+5,Stouffer (3) + time,20,6313,1068
+5,Stouffer (3) + time,50,15763,1581
+5,Stouffer (3) + time,100,31513,2122
+5,Reciprocal rank (3) + time,5,1580,283
+5,Reciprocal rank (3) + time,10,3160,510
+5,Reciprocal rank (3) + time,20,6313,884
+5,Reciprocal rank (3) + time,50,15763,2036
+5,Reciprocal rank (3) + time,100,31513,2960
+5,SBS short 2,5,1580,424
+5,SBS short 2,10,3160,755
+5,SBS short 2,20,6313,1147
+5,SBS short 2,50,15763,1893
+5,SBS short 2,100,31513,2585
+5,SBS short 7,5,1580,413
+5,SBS short 7,10,3160,743
+5,SBS short 7,20,6313,1117
+5,SBS short 7,50,15763,1910
+5,SBS short 7,100,31513,2623
+5,SBS long 15,5,1580,414
+5,SBS long 15,10,3160,726
+5,SBS long 15,20,6313,1093
+5,SBS long 15,50,15763,1792
+5,SBS long 15,100,31513,2528
+5,SBS long 60,5,1580,435
+5,SBS long 60,10,3160,772
+5,SBS long 60,20,6313,1191
+5,SBS long 60,50,15763,2000
+5,SBS long 60,100,31513,2676
+5,SBS weight 0.25,5,1580,408
+5,SBS weight 0.25,10,3160,733
+5,SBS weight 0.25,20,6313,1080
+5,SBS weight 0.25,50,15763,1828
+5,SBS weight 0.25,100,31513,2563
+5,SBS weight 1,5,1580,416
+5,SBS weight 1,10,3160,786
+5,SBS weight 1,20,6313,1242
+5,SBS weight 1,50,15763,1982
+5,SBS weight 1,100,31513,2633
+5,ISFL,5,1580,172
+5,ISFL,10,3160,237
+5,ISFL,20,6313,307
+5,ISFL,50,15763,471
+5,ISFL,100,31513,679
+5,BRITD,5,1580,128
+5,BRITD,10,3160,202
+5,BRITD,20,6313,324
+5,BRITD,50,15763,535
+5,BRITD,100,31513,762
+6,SBS,5,1580,481
+6,SBS,10,3160,849
+6,SBS,20,6313,1236
+6,SBS,50,15763,1587
+6,SBS,100,31513,1883
+6,Equal ranking (2 scores),5,1580,443
+6,Equal ranking (2 scores),10,3160,956
+6,Equal ranking (2 scores),20,6313,1318
+6,Equal ranking (2 scores),50,15763,1460
+6,Equal ranking (2 scores),100,31513,1622
+6,Average of scores,5,1580,36
+6,Average of scores,10,3160,100
+6,Average of scores,20,6313,368
+6,Average of scores,50,15763,1081
+6,Average of scores,100,31513,2408
+6,Maximum rule,5,1580,159
+6,Maximum rule,10,3160,228
+6,Maximum rule,20,6313,277
+6,Maximum rule,50,15763,410
+6,Maximum rule,100,31513,645
+6,Mean rank (3),5,1580,408
+6,Mean rank (3),10,3160,615
+6,Mean rank (3),20,6313,857
+6,Mean rank (3),50,15763,1151
+6,Mean rank (3),100,31513,1398
+6,Maximum rank (3),5,1580,352
+6,Maximum rank (3),10,3160,632
+6,Maximum rank (3),20,6313,1097
+6,Maximum rank (3),50,15763,1527
+6,Maximum rank (3),100,31513,1845
+6,Reciprocal rank (3),5,1580,361
+6,Reciprocal rank (3),10,3160,566
+6,Reciprocal rank (3),20,6313,929
+6,Reciprocal rank (3),50,15763,1506
+6,Reciprocal rank (3),100,31513,1868
+6,Stouffer (3),5,1580,457
+6,Stouffer (3),10,3160,750
+6,Stouffer (3),20,6313,1067
+6,Stouffer (3),50,15763,1393
+6,Stouffer (3),100,31513,1651
+6,Sum of surprises (3),5,1580,439
+6,Sum of surprises (3),10,3160,750
+6,Sum of surprises (3),20,6313,1112
+6,Sum of surprises (3),50,15763,1521
+6,Sum of surprises (3),100,31513,1767
+6,Mean rank (3) + time,5,1580,461
+6,Mean rank (3) + time,10,3160,712
+6,Mean rank (3) + time,20,6313,943
+6,Mean rank (3) + time,50,15763,1246
+6,Mean rank (3) + time,100,31513,1525
+6,Stouffer (3) + time,5,1580,518
+6,Stouffer (3) + time,10,3160,841
+6,Stouffer (3) + time,20,6313,1186
+6,Stouffer (3) + time,50,15763,1494
+6,Stouffer (3) + time,100,31513,1747
+6,Reciprocal rank (3) + time,5,1580,395
+6,Reciprocal rank (3) + time,10,3160,659
+6,Reciprocal rank (3) + time,20,6313,1117
+6,Reciprocal rank (3) + time,50,15763,1634
+6,Reciprocal rank (3) + time,100,31513,1955
+6,SBS short 2,5,1580,478
+6,SBS short 2,10,3160,838
+6,SBS short 2,20,6313,1228
+6,SBS short 2,50,15763,1589
+6,SBS short 2,100,31513,1888
+6,SBS short 7,5,1580,489
+6,SBS short 7,10,3160,850
+6,SBS short 7,20,6313,1235
+6,SBS short 7,50,15763,1571
+6,SBS short 7,100,31513,1863
+6,SBS long 15,5,1580,466
+6,SBS long 15,10,3160,796
+6,SBS long 15,20,6313,1169
+6,SBS long 15,50,15763,1552
+6,SBS long 15,100,31513,1829
+6,SBS long 60,5,1580,507
+6,SBS long 60,10,3160,896
+6,SBS long 60,20,6313,1288
+6,SBS long 60,50,15763,1641
+6,SBS long 60,100,31513,1951
+6,SBS weight 0.25,5,1580,469
+6,SBS weight 0.25,10,3160,807
+6,SBS weight 0.25,20,6313,1188
+6,SBS weight 0.25,50,15763,1543
+6,SBS weight 0.25,100,31513,1823
+6,SBS weight 1,5,1580,495
+6,SBS weight 1,10,3160,890
+6,SBS weight 1,20,6313,1292
+6,SBS weight 1,50,15763,1711
+6,SBS weight 1,100,31513,1992
+6,ISFL,5,1580,169
+6,ISFL,10,3160,209
+6,ISFL,20,6313,242
+6,ISFL,50,15763,347
+6,ISFL,100,31513,481
+6,BRITD,5,1580,22
+6,BRITD,10,3160,62
+6,BRITD,20,6313,141
+6,BRITD,50,15763,305
+6,BRITD,100,31513,463
+7,SBS,5,1580,529
+7,SBS,10,3160,886
+7,SBS,20,6313,1305
+7,SBS,50,15763,1798
+7,SBS,100,31513,2070
+7,Equal ranking (2 scores),5,1580,272
+7,Equal ranking (2 scores),10,3160,662
+7,Equal ranking (2 scores),20,6313,1245
+7,Equal ranking (2 scores),50,15763,1665
+7,Equal ranking (2 scores),100,31513,1794
+7,Average of scores,5,1580,35
+7,Average of scores,10,3160,125
+7,Average of scores,20,6313,452
+7,Average of scores,50,15763,1882
+7,Average of scores,100,31513,2770
+7,Maximum rule,5,1580,228
+7,Maximum rule,10,3160,323
+7,Maximum rule,20,6313,408
+7,Maximum rule,50,15763,614
+7,Maximum rule,100,31513,817
+7,Mean rank (3),5,1580,409
+7,Mean rank (3),10,3160,590
+7,Mean rank (3),20,6313,786
+7,Mean rank (3),50,15763,1065
+7,Mean rank (3),100,31513,1316
+7,Maximum rank (3),5,1580,452
+7,Maximum rank (3),10,3160,787
+7,Maximum rank (3),20,6313,1398
+7,Maximum rank (3),50,15763,2079
+7,Maximum rank (3),100,31513,2660
+7,Reciprocal rank (3),5,1580,414
+7,Reciprocal rank (3),10,3160,685
+7,Reciprocal rank (3),20,6313,1102
+7,Reciprocal rank (3),50,15763,1827
+7,Reciprocal rank (3),100,31513,2377
+7,Stouffer (3),5,1580,507
+7,Stouffer (3),10,3160,770
+7,Stouffer (3),20,6313,1026
+7,Stouffer (3),50,15763,1355
+7,Stouffer (3),100,31513,1576
+7,Sum of surprises (3),5,1580,524
+7,Sum of surprises (3),10,3160,821
+7,Sum of surprises (3),20,6313,1207
+7,Sum of surprises (3),50,15763,1700
+7,Sum of surprises (3),100,31513,1950
+7,Mean rank (3) + time,5,1580,445
+7,Mean rank (3) + time,10,3160,697
+7,Mean rank (3) + time,20,6313,885
+7,Mean rank (3) + time,50,15763,1170
+7,Mean rank (3) + time,100,31513,1426
+7,Stouffer (3) + time,5,1580,541
+7,Stouffer (3) + time,10,3160,841
+7,Stouffer (3) + time,20,6313,1122
+7,Stouffer (3) + time,50,15763,1453
+7,Stouffer (3) + time,100,31513,1678
+7,Reciprocal rank (3) + time,5,1580,425
+7,Reciprocal rank (3) + time,10,3160,743
+7,Reciprocal rank (3) + time,20,6313,1227
+7,Reciprocal rank (3) + time,50,15763,1898
+7,Reciprocal rank (3) + time,100,31513,2385
+7,SBS short 2,5,1580,527
+7,SBS short 2,10,3160,874
+7,SBS short 2,20,6313,1299
+7,SBS short 2,50,15763,1790
+7,SBS short 2,100,31513,2076
+7,SBS short 7,5,1580,534
+7,SBS short 7,10,3160,895
+7,SBS short 7,20,6313,1318
+7,SBS short 7,50,15763,1775
+7,SBS short 7,100,31513,2052
+7,SBS long 15,5,1580,522
+7,SBS long 15,10,3160,844
+7,SBS long 15,20,6313,1249
+7,SBS long 15,50,15763,1751
+7,SBS long 15,100,31513,2023
+7,SBS long 60,5,1580,546
+7,SBS long 60,10,3160,939
+7,SBS long 60,20,6313,1373
+7,SBS long 60,50,15763,1838
+7,SBS long 60,100,31513,2102
+7,SBS weight 0.25,5,1580,533
+7,SBS weight 0.25,10,3160,862
+7,SBS weight 0.25,20,6313,1265
+7,SBS weight 0.25,50,15763,1755
+7,SBS weight 0.25,100,31513,2004
+7,SBS weight 1,5,1580,519
+7,SBS weight 1,10,3160,911
+7,SBS weight 1,20,6313,1375
+7,SBS weight 1,50,15763,1869
+7,SBS weight 1,100,31513,2168
+7,ISFL,5,1580,186
+7,ISFL,10,3160,238
+7,ISFL,20,6313,283
+7,ISFL,50,15763,408
+7,ISFL,100,31513,593
+7,BRITD,5,1580,49
+7,BRITD,10,3160,94
+7,BRITD,20,6313,179
+7,BRITD,50,15763,304
+7,BRITD,100,31513,430

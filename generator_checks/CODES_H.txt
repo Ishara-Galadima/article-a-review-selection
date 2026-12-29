@@ -1,0 +1,14 @@
+{
+ "cohort1_confirmed_incidents.csv": "80ce9f3a4c68a1715fa3bb31cc4bd11a8bf28f8291502c7efba66291c53c20ac",
+ "cohort1_edges.csv.gz": "66aa1081deca7c88564e1dc384c6b0fdf58abe5f7e6a6d123822d912610db607",
+ "cohort2_confirmed_incidents.csv": "681b3d1cbe6c35a2bd489c6874395fd3f20ac6669b5a0a33003bda453251fcfd",
+ "cohort2_edges.csv.gz": "860051818fe3742d4cf121fb210efcf36ec7149b1c131d82960d8e5c5e3e86a6",
+ "cohort3_confirmed_incidents.csv": "66ce7c451ae88e0b7e9c17344b0efcbeca451ea78f9b5acf142fb3b7cd3f9b39",
+ "cohort3_edges.csv.gz": "a4a223e4c4d1fb2af8123412165aad7d81f7e22bc84b97f69fcea92b40ca28c7",
+ "cohort4_confirmed_incidents.csv": "3e9654784ff71a66e14226d8734c4553400f79d6270179fd306552c3a14ddca3",
+ "cohort4_edges.csv.gz": "1c39803766430f397ead1844549a0323925bb301ffbd0d09a4fc9cba60a5d9fa",
+ "SEALED_changed_accounts.csv": "893a8812eb8f3beadd0270b61c24b3c45084d3d880001d6fd3ecdcdb7c248398",
+ "SEALED_malicious_days.csv": "29f2559a34ca1da7da96330007bd0dfb1b7e88967722894391eb60ba3b6aa8db",
+ "generate_cohorts.py": "430479626204591c45fcb0a2acdf2e17feeda0246f2bf53b8fc935baeaa5ab6e",
+ "vary.py": "fbdf5fe7abee97286f2a92fb70da4baa6728494decc124d61d87b251de87ee8a"
+}
