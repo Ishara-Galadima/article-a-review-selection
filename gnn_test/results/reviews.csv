@@ -1,0 +1,37 @@
+cohort,method,reviews,harmless
+0,SBS|GNN,6313,827
+0,Equal ranking|GNN,6313,422
+0,Adaptive score|GNN,6313,1143
+0,Autoencoder|GNN,6313,489
+0,SBS|no GNN,6313,1551
+0,Equal ranking|no GNN,6313,1795
+0,Adaptive score|no GNN,6313,1734
+0,Autoencoder|no GNN,6313,212
+0,Counts with time,6313,433
+1,SBS|GNN,6313,1386
+1,Equal ranking|GNN,6313,1488
+1,Adaptive score|GNN,6313,1560
+1,Autoencoder|GNN,6313,543
+1,SBS|no GNN,6313,1674
+1,Equal ranking|no GNN,6313,1756
+1,Adaptive score|no GNN,6313,1711
+1,Autoencoder|no GNN,6313,266
+1,Counts with time,6313,329
+2,SBS|GNN,6313,1035
+2,Equal ranking|GNN,6313,634
+2,Adaptive score|GNN,6313,1087
+2,Autoencoder|GNN,6313,578
+2,SBS|no GNN,6313,1229
+2,Equal ranking|no GNN,6313,1087
+2,Adaptive score|no GNN,6313,1079
+2,Autoencoder|no GNN,6313,140
+2,Counts with time,6313,339
+3,SBS|GNN,6313,1172
+3,Equal ranking|GNN,6313,1145
+3,Adaptive score|GNN,6313,1202
+3,Autoencoder|GNN,6313,469
+3,SBS|no GNN,6313,1296
+3,Equal ranking|no GNN,6313,1362
+3,Adaptive score|no GNN,6313,1239
+3,Autoencoder|no GNN,6313,121
+3,Counts with time,6313,265

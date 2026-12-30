@@ -1,0 +1,23 @@
+insiders 200
+G1, G2 GNN inside ATBIF (SBS): 16.8 points (13.2 to 20.3), p=3.1e-17, cohort p=0.016; 61.0 v 44.2; reached 180 v 164 (+17 -1, p=0.00014)
+G1 PASS
+G2 PASS
+G3 SBS without the GNN: 9.8 points (6.4 to 13.1), p=4.4e-08, cohort p=0.037; 44.2 v 34.5; reached 164 v 149 (+26 -11, p=0.02)
+G3 PASS
+SBS with the GNN: 13.8 points (10.3 to 17.4), p=1e-12, cohort p=0.0075; 61.0 v 47.2; reached 180 v 158 (+24 -2, p=1e-05)
+both parts against neither: 26.5 points (22.0 to 31.0), p=2.9e-24, cohort p=0.016; 61.0 v 34.5; reached 180 v 149 (+34 -3, p=1.2e-07)
+GNN under equal ranking: 12.7 points (8.8 to 16.6), p=1e-09, cohort p=0.14; 47.2 v 34.5; reached 158 v 149 (+18 -9, p=0.12)
+interaction (more than the sum): 4.1 points (1.7 to 6.5), p=0.00095, cohort p=0.33
+GNN in the adaptive score alone: 6.7 points (3.4 to 10.1), p=9.5e-05, cohort p=0.3; 35.6 v 28.8; reached 142 v 120 (+29 -7, p=0.00031)
+GNN in the autoencoder alone: 21.2 points (17.4 to 24.9), p=2.2e-22, cohort p=0.0017; 40.3 v 19.2; reached 158 v 146 (+15 -3, p=0.0075)
+type                   K1_leaver_removable  K2_colleague_machines  N1_after_hours_copying  N2_slow_leak  U1_cloud_upload  U2_mail_forwarding  mean  reached  harmless
+method                                                                                                                                                               
+Adaptive score|GNN                    31.8                   87.3                    16.8          16.4             27.3                14.9  35.6      142      19.8
+Adaptive score|no GNN                 34.7                   92.0                    10.2           1.1              8.0                 3.9  28.8      120      22.8
+Autoencoder|GNN                       26.5                   51.1                    72.5          61.7              5.6                51.2  40.3      158       8.2
+Autoencoder|no GNN                    13.6                   19.0                    80.7          17.8              0.1                13.8  19.2      146       2.9
+Counts with time                      36.4                   44.6                    67.4          26.6              1.5                28.3  31.6      149       5.4
+Equal ranking|GNN                     45.4                   91.2                    23.1          36.1             36.6                33.1  47.2      158      14.6
+Equal ranking|no GNN                  39.5                   93.9                    21.5           6.8             11.4                13.4  34.5      149      23.8
+SBS|GNN                               52.5                   93.8                    77.4          58.4             31.3                59.6  61.0      180      17.5
+SBS|no GNN                            40.4                   94.7                    77.1          24.6              4.0                31.3  44.2      164      22.8

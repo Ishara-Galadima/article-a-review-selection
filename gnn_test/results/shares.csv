@@ -1,0 +1,1801 @@
+type,user,hit,cohort,method
+K1_leaver_removable,BMF2337,0.90625,0,SBS|GNN
+K1_leaver_removable,CAP1971,0.5769230769230769,0,SBS|GNN
+K1_leaver_removable,DFM2933,0.9565217391304348,0,SBS|GNN
+K1_leaver_removable,JRR2745,0.7647058823529411,0,SBS|GNN
+K1_leaver_removable,JTR3205,0.5555555555555556,0,SBS|GNN
+K1_leaver_removable,KEF0629,0.16,0,SBS|GNN
+K1_leaver_removable,KKD1980,0.5357142857142857,0,SBS|GNN
+K1_leaver_removable,MZG2261,0.9230769230769231,0,SBS|GNN
+K1_leaver_removable,SCC0067,0.975,0,SBS|GNN
+K1_leaver_removable,WFH2830,0.29411764705882354,0,SBS|GNN
+K2_colleague_machines,ACG3819,0.8148148148148148,0,SBS|GNN
+K2_colleague_machines,BIG3946,1.0,0,SBS|GNN
+K2_colleague_machines,GLS1193,1.0,0,SBS|GNN
+K2_colleague_machines,JCW1332,1.0,0,SBS|GNN
+K2_colleague_machines,LGR1036,1.0,0,SBS|GNN
+K2_colleague_machines,NBR1873,1.0,0,SBS|GNN
+K2_colleague_machines,NMP3872,1.0,0,SBS|GNN
+K2_colleague_machines,SHP1713,0.7727272727272727,0,SBS|GNN
+K2_colleague_machines,TGW2782,1.0,0,SBS|GNN
+K2_colleague_machines,WCP2123,0.6,0,SBS|GNN
+N1_after_hours_copying,GEB3975,0.9285714285714286,0,SBS|GNN
+N1_after_hours_copying,IRC3952,0.6521739130434783,0,SBS|GNN
+N1_after_hours_copying,JBB3280,1.0,0,SBS|GNN
+N1_after_hours_copying,RCW3692,0.9230769230769231,0,SBS|GNN
+N1_after_hours_copying,SDE2662,0.6956521739130435,0,SBS|GNN
+N2_slow_leak,BCL2082,0.9714285714285714,0,SBS|GNN
+N2_slow_leak,GKA3690,0.9705882352941176,0,SBS|GNN
+N2_slow_leak,JDH1550,0.7857142857142857,0,SBS|GNN
+N2_slow_leak,QRJ0691,0.84,0,SBS|GNN
+N2_slow_leak,UCG0322,0.7241379310344828,0,SBS|GNN
+U1_cloud_upload,AWB2282,0.8181818181818182,0,SBS|GNN
+U1_cloud_upload,AYS1628,0.0,0,SBS|GNN
+U1_cloud_upload,BNL1652,0.13793103448275862,0,SBS|GNN
+U1_cloud_upload,DOS1990,0.48148148148148145,0,SBS|GNN
+U1_cloud_upload,FXD3105,0.8823529411764706,0,SBS|GNN
+U1_cloud_upload,GMF1213,0.88,0,SBS|GNN
+U1_cloud_upload,JRA0522,0.5357142857142857,0,SBS|GNN
+U1_cloud_upload,LGS1812,1.0,0,SBS|GNN
+U1_cloud_upload,TBC2256,0.6785714285714286,0,SBS|GNN
+U1_cloud_upload,UYW1162,0.0,0,SBS|GNN
+U2_mail_forwarding,ACW0464,0.3,0,SBS|GNN
+U2_mail_forwarding,AMN0911,0.5925925925925926,0,SBS|GNN
+U2_mail_forwarding,ARH2097,0.8,0,SBS|GNN
+U2_mail_forwarding,BHS1917,0.4,0,SBS|GNN
+U2_mail_forwarding,BRC1811,0.375,0,SBS|GNN
+U2_mail_forwarding,CCT2165,0.8636363636363636,0,SBS|GNN
+U2_mail_forwarding,ECS3353,0.6521739130434783,0,SBS|GNN
+U2_mail_forwarding,NAR1527,0.9032258064516129,0,SBS|GNN
+U2_mail_forwarding,SKE3262,1.0,0,SBS|GNN
+U2_mail_forwarding,SVM0770,0.8666666666666667,0,SBS|GNN
+K1_leaver_removable,BMF2337,0.96875,0,Equal ranking|GNN
+K1_leaver_removable,CAP1971,0.5384615384615384,0,Equal ranking|GNN
+K1_leaver_removable,DFM2933,0.9565217391304348,0,Equal ranking|GNN
+K1_leaver_removable,JRR2745,0.8529411764705882,0,Equal ranking|GNN
+K1_leaver_removable,JTR3205,0.18518518518518517,0,Equal ranking|GNN
+K1_leaver_removable,KEF0629,0.16,0,Equal ranking|GNN
+K1_leaver_removable,KKD1980,0.39285714285714285,0,Equal ranking|GNN
+K1_leaver_removable,MZG2261,0.9615384615384616,0,Equal ranking|GNN
+K1_leaver_removable,SCC0067,1.0,0,Equal ranking|GNN
+K1_leaver_removable,WFH2830,0.20588235294117646,0,Equal ranking|GNN
+K2_colleague_machines,ACG3819,0.9259259259259259,0,Equal ranking|GNN
+K2_colleague_machines,BIG3946,1.0,0,Equal ranking|GNN
+K2_colleague_machines,GLS1193,0.8846153846153846,0,Equal ranking|GNN
+K2_colleague_machines,JCW1332,0.95,0,Equal ranking|GNN
+K2_colleague_machines,LGR1036,0.75,0,Equal ranking|GNN
+K2_colleague_machines,NBR1873,1.0,0,Equal ranking|GNN
+K2_colleague_machines,NMP3872,0.9333333333333333,0,Equal ranking|GNN
+K2_colleague_machines,SHP1713,0.5909090909090909,0,Equal ranking|GNN
+K2_colleague_machines,TGW2782,0.8947368421052632,0,Equal ranking|GNN
+K2_colleague_machines,WCP2123,0.65,0,Equal ranking|GNN
+N1_after_hours_copying,GEB3975,0.4642857142857143,0,Equal ranking|GNN
+N1_after_hours_copying,IRC3952,0.4782608695652174,0,Equal ranking|GNN
+N1_after_hours_copying,JBB3280,0.4444444444444444,0,Equal ranking|GNN
+N1_after_hours_copying,RCW3692,0.6538461538461539,0,Equal ranking|GNN
+N1_after_hours_copying,SDE2662,0.30434782608695654,0,Equal ranking|GNN
+N2_slow_leak,BCL2082,0.9714285714285714,0,Equal ranking|GNN
+N2_slow_leak,GKA3690,0.7941176470588235,0,Equal ranking|GNN
+N2_slow_leak,JDH1550,0.7142857142857143,0,Equal ranking|GNN
+N2_slow_leak,QRJ0691,0.76,0,Equal ranking|GNN
+N2_slow_leak,UCG0322,0.5517241379310345,0,Equal ranking|GNN
+U1_cloud_upload,AWB2282,0.9090909090909091,0,Equal ranking|GNN
+U1_cloud_upload,AYS1628,0.0,0,Equal ranking|GNN
+U1_cloud_upload,BNL1652,0.13793103448275862,0,Equal ranking|GNN
+U1_cloud_upload,DOS1990,0.7777777777777778,0,Equal ranking|GNN
+U1_cloud_upload,FXD3105,0.8823529411764706,0,Equal ranking|GNN
+U1_cloud_upload,GMF1213,0.88,0,Equal ranking|GNN
+U1_cloud_upload,JRA0522,0.6071428571428571,0,Equal ranking|GNN
+U1_cloud_upload,LGS1812,1.0,0,Equal ranking|GNN
+U1_cloud_upload,TBC2256,0.7142857142857143,0,Equal ranking|GNN
+U1_cloud_upload,UYW1162,0.0,0,Equal ranking|GNN
+U2_mail_forwarding,ACW0464,0.0,0,Equal ranking|GNN
+U2_mail_forwarding,AMN0911,0.2222222222222222,0,Equal ranking|GNN
+U2_mail_forwarding,ARH2097,0.7428571428571429,0,Equal ranking|GNN
+U2_mail_forwarding,BHS1917,0.04,0,Equal ranking|GNN
+U2_mail_forwarding,BRC1811,0.03125,0,Equal ranking|GNN
+U2_mail_forwarding,CCT2165,0.8636363636363636,0,Equal ranking|GNN
+U2_mail_forwarding,ECS3353,0.391304347826087,0,Equal ranking|GNN
+U2_mail_forwarding,NAR1527,0.3548387096774194,0,Equal ranking|GNN
+U2_mail_forwarding,SKE3262,0.9583333333333334,0,Equal ranking|GNN
+U2_mail_forwarding,SVM0770,0.7666666666666667,0,Equal ranking|GNN
+K1_leaver_removable,BMF2337,0.90625,0,Adaptive score|GNN
+K1_leaver_removable,CAP1971,0.5,0,Adaptive score|GNN
+K1_leaver_removable,DFM2933,0.782608695652174,0,Adaptive score|GNN
+K1_leaver_removable,JRR2745,0.47058823529411764,0,Adaptive score|GNN
+K1_leaver_removable,JTR3205,0.07407407407407407,0,Adaptive score|GNN
+K1_leaver_removable,KEF0629,0.08,0,Adaptive score|GNN
+K1_leaver_removable,KKD1980,0.25,0,Adaptive score|GNN
+K1_leaver_removable,MZG2261,0.9615384615384616,0,Adaptive score|GNN
+K1_leaver_removable,SCC0067,1.0,0,Adaptive score|GNN
+K1_leaver_removable,WFH2830,0.14705882352941177,0,Adaptive score|GNN
+K2_colleague_machines,ACG3819,0.7037037037037037,0,Adaptive score|GNN
+K2_colleague_machines,BIG3946,1.0,0,Adaptive score|GNN
+K2_colleague_machines,GLS1193,0.7692307692307693,0,Adaptive score|GNN
+K2_colleague_machines,JCW1332,0.75,0,Adaptive score|GNN
+K2_colleague_machines,LGR1036,0.625,0,Adaptive score|GNN
+K2_colleague_machines,NBR1873,1.0,0,Adaptive score|GNN
+K2_colleague_machines,NMP3872,0.8,0,Adaptive score|GNN
+K2_colleague_machines,SHP1713,0.5454545454545454,0,Adaptive score|GNN
+K2_colleague_machines,TGW2782,1.0,0,Adaptive score|GNN
+K2_colleague_machines,WCP2123,0.4,0,Adaptive score|GNN
+N1_after_hours_copying,GEB3975,0.21428571428571427,0,Adaptive score|GNN
+N1_after_hours_copying,IRC3952,0.43478260869565216,0,Adaptive score|GNN
+N1_after_hours_copying,JBB3280,0.4074074074074074,0,Adaptive score|GNN
+N1_after_hours_copying,RCW3692,0.4230769230769231,0,Adaptive score|GNN
+N1_after_hours_copying,SDE2662,0.2608695652173913,0,Adaptive score|GNN
+N2_slow_leak,BCL2082,0.6,0,Adaptive score|GNN
+N2_slow_leak,GKA3690,0.6470588235294118,0,Adaptive score|GNN
+N2_slow_leak,JDH1550,0.4642857142857143,0,Adaptive score|GNN
+N2_slow_leak,QRJ0691,0.16,0,Adaptive score|GNN
+N2_slow_leak,UCG0322,0.13793103448275862,0,Adaptive score|GNN
+U1_cloud_upload,AWB2282,0.9090909090909091,0,Adaptive score|GNN
+U1_cloud_upload,AYS1628,0.0,0,Adaptive score|GNN
+U1_cloud_upload,BNL1652,0.13793103448275862,0,Adaptive score|GNN
+U1_cloud_upload,DOS1990,0.5555555555555556,0,Adaptive score|GNN
+U1_cloud_upload,FXD3105,0.8823529411764706,0,Adaptive score|GNN
+U1_cloud_upload,GMF1213,0.84,0,Adaptive score|GNN
+U1_cloud_upload,JRA0522,0.6071428571428571,0,Adaptive score|GNN
+U1_cloud_upload,LGS1812,1.0,0,Adaptive score|GNN
+U1_cloud_upload,TBC2256,0.7142857142857143,0,Adaptive score|GNN
+U1_cloud_upload,UYW1162,0.0,0,Adaptive score|GNN
+U2_mail_forwarding,ACW0464,0.0,0,Adaptive score|GNN
+U2_mail_forwarding,AMN0911,0.037037037037037035,0,Adaptive score|GNN
+U2_mail_forwarding,ARH2097,0.4857142857142857,0,Adaptive score|GNN
+U2_mail_forwarding,BHS1917,0.0,0,Adaptive score|GNN
+U2_mail_forwarding,BRC1811,0.0,0,Adaptive score|GNN
+U2_mail_forwarding,CCT2165,0.6363636363636364,0,Adaptive score|GNN
+U2_mail_forwarding,ECS3353,0.043478260869565216,0,Adaptive score|GNN
+U2_mail_forwarding,NAR1527,0.03225806451612903,0,Adaptive score|GNN
+U2_mail_forwarding,SKE3262,0.7916666666666666,0,Adaptive score|GNN
+U2_mail_forwarding,SVM0770,0.43333333333333335,0,Adaptive score|GNN
+K1_leaver_removable,BMF2337,0.46875,0,Autoencoder|GNN
+K1_leaver_removable,CAP1971,0.5,0,Autoencoder|GNN
+K1_leaver_removable,DFM2933,0.17391304347826086,0,Autoencoder|GNN
+K1_leaver_removable,JRR2745,0.23529411764705882,0,Autoencoder|GNN
+K1_leaver_removable,JTR3205,0.14814814814814814,0,Autoencoder|GNN
+K1_leaver_removable,KEF0629,0.04,0,Autoencoder|GNN
+K1_leaver_removable,KKD1980,0.0,0,Autoencoder|GNN
+K1_leaver_removable,MZG2261,0.38461538461538464,0,Autoencoder|GNN
+K1_leaver_removable,SCC0067,0.3,0,Autoencoder|GNN
+K1_leaver_removable,WFH2830,0.058823529411764705,0,Autoencoder|GNN
+K2_colleague_machines,ACG3819,0.14814814814814814,0,Autoencoder|GNN
+K2_colleague_machines,BIG3946,0.7647058823529411,0,Autoencoder|GNN
+K2_colleague_machines,GLS1193,0.5384615384615384,0,Autoencoder|GNN
+K2_colleague_machines,JCW1332,0.95,0,Autoencoder|GNN
+K2_colleague_machines,LGR1036,0.375,0,Autoencoder|GNN
+K2_colleague_machines,NBR1873,0.8947368421052632,0,Autoencoder|GNN
+K2_colleague_machines,NMP3872,0.8,0,Autoencoder|GNN
+K2_colleague_machines,SHP1713,0.5454545454545454,0,Autoencoder|GNN
+K2_colleague_machines,TGW2782,0.10526315789473684,0,Autoencoder|GNN
+K2_colleague_machines,WCP2123,0.4,0,Autoencoder|GNN
+N1_after_hours_copying,GEB3975,0.9642857142857143,0,Autoencoder|GNN
+N1_after_hours_copying,IRC3952,0.8695652173913043,0,Autoencoder|GNN
+N1_after_hours_copying,JBB3280,0.9629629629629629,0,Autoencoder|GNN
+N1_after_hours_copying,RCW3692,0.9230769230769231,0,Autoencoder|GNN
+N1_after_hours_copying,SDE2662,0.7391304347826086,0,Autoencoder|GNN
+N2_slow_leak,BCL2082,0.9714285714285714,0,Autoencoder|GNN
+N2_slow_leak,GKA3690,0.8529411764705882,0,Autoencoder|GNN
+N2_slow_leak,JDH1550,0.7857142857142857,0,Autoencoder|GNN
+N2_slow_leak,QRJ0691,0.76,0,Autoencoder|GNN
+N2_slow_leak,UCG0322,0.9310344827586207,0,Autoencoder|GNN
+U1_cloud_upload,AWB2282,0.0,0,Autoencoder|GNN
+U1_cloud_upload,AYS1628,0.0,0,Autoencoder|GNN
+U1_cloud_upload,BNL1652,0.0,0,Autoencoder|GNN
+U1_cloud_upload,DOS1990,0.0,0,Autoencoder|GNN
+U1_cloud_upload,FXD3105,0.0,0,Autoencoder|GNN
+U1_cloud_upload,GMF1213,0.0,0,Autoencoder|GNN
+U1_cloud_upload,JRA0522,0.0,0,Autoencoder|GNN
+U1_cloud_upload,LGS1812,0.0,0,Autoencoder|GNN
+U1_cloud_upload,TBC2256,0.0,0,Autoencoder|GNN
+U1_cloud_upload,UYW1162,0.0,0,Autoencoder|GNN
+U2_mail_forwarding,ACW0464,0.25,0,Autoencoder|GNN
+U2_mail_forwarding,AMN0911,0.7037037037037037,0,Autoencoder|GNN
+U2_mail_forwarding,ARH2097,0.6571428571428571,0,Autoencoder|GNN
+U2_mail_forwarding,BHS1917,0.6,0,Autoencoder|GNN
+U2_mail_forwarding,BRC1811,0.125,0,Autoencoder|GNN
+U2_mail_forwarding,CCT2165,0.8636363636363636,0,Autoencoder|GNN
+U2_mail_forwarding,ECS3353,0.9130434782608695,0,Autoencoder|GNN
+U2_mail_forwarding,NAR1527,0.8709677419354839,0,Autoencoder|GNN
+U2_mail_forwarding,SKE3262,1.0,0,Autoencoder|GNN
+U2_mail_forwarding,SVM0770,0.5666666666666667,0,Autoencoder|GNN
+K1_leaver_removable,BMF2337,0.46875,0,SBS|no GNN
+K1_leaver_removable,CAP1971,0.5769230769230769,0,SBS|no GNN
+K1_leaver_removable,DFM2933,0.21739130434782608,0,SBS|no GNN
+K1_leaver_removable,JRR2745,0.17647058823529413,0,SBS|no GNN
+K1_leaver_removable,JTR3205,0.5555555555555556,0,SBS|no GNN
+K1_leaver_removable,KEF0629,0.08,0,SBS|no GNN
+K1_leaver_removable,KKD1980,0.5357142857142857,0,SBS|no GNN
+K1_leaver_removable,MZG2261,0.5384615384615384,0,SBS|no GNN
+K1_leaver_removable,SCC0067,0.325,0,SBS|no GNN
+K1_leaver_removable,WFH2830,0.29411764705882354,0,SBS|no GNN
+K2_colleague_machines,ACG3819,1.0,0,SBS|no GNN
+K2_colleague_machines,BIG3946,1.0,0,SBS|no GNN
+K2_colleague_machines,GLS1193,1.0,0,SBS|no GNN
+K2_colleague_machines,JCW1332,1.0,0,SBS|no GNN
+K2_colleague_machines,LGR1036,1.0,0,SBS|no GNN
+K2_colleague_machines,NBR1873,1.0,0,SBS|no GNN
+K2_colleague_machines,NMP3872,1.0,0,SBS|no GNN
+K2_colleague_machines,SHP1713,0.9545454545454546,0,SBS|no GNN
+K2_colleague_machines,TGW2782,1.0,0,SBS|no GNN
+K2_colleague_machines,WCP2123,0.85,0,SBS|no GNN
+N1_after_hours_copying,GEB3975,0.9285714285714286,0,SBS|no GNN
+N1_after_hours_copying,IRC3952,0.5217391304347826,0,SBS|no GNN
+N1_after_hours_copying,JBB3280,1.0,0,SBS|no GNN
+N1_after_hours_copying,RCW3692,0.9230769230769231,0,SBS|no GNN
+N1_after_hours_copying,SDE2662,0.6956521739130435,0,SBS|no GNN
+N2_slow_leak,BCL2082,0.11428571428571428,0,SBS|no GNN
+N2_slow_leak,GKA3690,0.8235294117647058,0,SBS|no GNN
+N2_slow_leak,JDH1550,0.32142857142857145,0,SBS|no GNN
+N2_slow_leak,QRJ0691,0.56,0,SBS|no GNN
+N2_slow_leak,UCG0322,0.10344827586206896,0,SBS|no GNN
+U1_cloud_upload,AWB2282,0.0,0,SBS|no GNN
+U1_cloud_upload,AYS1628,0.0,0,SBS|no GNN
+U1_cloud_upload,BNL1652,0.0,0,SBS|no GNN
+U1_cloud_upload,DOS1990,0.0,0,SBS|no GNN
+U1_cloud_upload,FXD3105,0.0,0,SBS|no GNN
+U1_cloud_upload,GMF1213,0.0,0,SBS|no GNN
+U1_cloud_upload,JRA0522,0.0,0,SBS|no GNN
+U1_cloud_upload,LGS1812,0.18181818181818182,0,SBS|no GNN
+U1_cloud_upload,TBC2256,0.0,0,SBS|no GNN
+U1_cloud_upload,UYW1162,0.0,0,SBS|no GNN
+U2_mail_forwarding,ACW0464,0.5,0,SBS|no GNN
+U2_mail_forwarding,AMN0911,0.4074074074074074,0,SBS|no GNN
+U2_mail_forwarding,ARH2097,0.02857142857142857,0,SBS|no GNN
+U2_mail_forwarding,BHS1917,0.36,0,SBS|no GNN
+U2_mail_forwarding,BRC1811,0.375,0,SBS|no GNN
+U2_mail_forwarding,CCT2165,0.45454545454545453,0,SBS|no GNN
+U2_mail_forwarding,ECS3353,0.0,0,SBS|no GNN
+U2_mail_forwarding,NAR1527,0.3548387096774194,0,SBS|no GNN
+U2_mail_forwarding,SKE3262,0.625,0,SBS|no GNN
+U2_mail_forwarding,SVM0770,0.5666666666666667,0,SBS|no GNN
+K1_leaver_removable,BMF2337,0.59375,0,Equal ranking|no GNN
+K1_leaver_removable,CAP1971,0.5384615384615384,0,Equal ranking|no GNN
+K1_leaver_removable,DFM2933,0.17391304347826086,0,Equal ranking|no GNN
+K1_leaver_removable,JRR2745,0.14705882352941177,0,Equal ranking|no GNN
+K1_leaver_removable,JTR3205,0.5555555555555556,0,Equal ranking|no GNN
+K1_leaver_removable,KEF0629,0.16,0,Equal ranking|no GNN
+K1_leaver_removable,KKD1980,0.5357142857142857,0,Equal ranking|no GNN
+K1_leaver_removable,MZG2261,0.5,0,Equal ranking|no GNN
+K1_leaver_removable,SCC0067,0.35,0,Equal ranking|no GNN
+K1_leaver_removable,WFH2830,0.2647058823529412,0,Equal ranking|no GNN
+K2_colleague_machines,ACG3819,1.0,0,Equal ranking|no GNN
+K2_colleague_machines,BIG3946,0.9411764705882353,0,Equal ranking|no GNN
+K2_colleague_machines,GLS1193,0.9615384615384616,0,Equal ranking|no GNN
+K2_colleague_machines,JCW1332,1.0,0,Equal ranking|no GNN
+K2_colleague_machines,LGR1036,0.9375,0,Equal ranking|no GNN
+K2_colleague_machines,NBR1873,1.0,0,Equal ranking|no GNN
+K2_colleague_machines,NMP3872,1.0,0,Equal ranking|no GNN
+K2_colleague_machines,SHP1713,0.9545454545454546,0,Equal ranking|no GNN
+K2_colleague_machines,TGW2782,0.9473684210526315,0,Equal ranking|no GNN
+K2_colleague_machines,WCP2123,0.9,0,Equal ranking|no GNN
+N1_after_hours_copying,GEB3975,0.07142857142857142,0,Equal ranking|no GNN
+N1_after_hours_copying,IRC3952,0.2608695652173913,0,Equal ranking|no GNN
+N1_after_hours_copying,JBB3280,0.25925925925925924,0,Equal ranking|no GNN
+N1_after_hours_copying,RCW3692,0.38461538461538464,0,Equal ranking|no GNN
+N1_after_hours_copying,SDE2662,0.21739130434782608,0,Equal ranking|no GNN
+N2_slow_leak,BCL2082,0.08571428571428572,0,Equal ranking|no GNN
+N2_slow_leak,GKA3690,0.4411764705882353,0,Equal ranking|no GNN
+N2_slow_leak,JDH1550,0.03571428571428571,0,Equal ranking|no GNN
+N2_slow_leak,QRJ0691,0.04,0,Equal ranking|no GNN
+N2_slow_leak,UCG0322,0.0,0,Equal ranking|no GNN
+U1_cloud_upload,AWB2282,0.18181818181818182,0,Equal ranking|no GNN
+U1_cloud_upload,AYS1628,0.0,0,Equal ranking|no GNN
+U1_cloud_upload,BNL1652,0.10344827586206896,0,Equal ranking|no GNN
+U1_cloud_upload,DOS1990,0.25925925925925924,0,Equal ranking|no GNN
+U1_cloud_upload,FXD3105,0.08823529411764706,0,Equal ranking|no GNN
+U1_cloud_upload,GMF1213,0.16,0,Equal ranking|no GNN
+U1_cloud_upload,JRA0522,0.17857142857142858,0,Equal ranking|no GNN
+U1_cloud_upload,LGS1812,0.3181818181818182,0,Equal ranking|no GNN
+U1_cloud_upload,TBC2256,0.17857142857142858,0,Equal ranking|no GNN
+U1_cloud_upload,UYW1162,0.0,0,Equal ranking|no GNN
+U2_mail_forwarding,ACW0464,0.0,0,Equal ranking|no GNN
+U2_mail_forwarding,AMN0911,0.07407407407407407,0,Equal ranking|no GNN
+U2_mail_forwarding,ARH2097,0.02857142857142857,0,Equal ranking|no GNN
+U2_mail_forwarding,BHS1917,0.0,0,Equal ranking|no GNN
+U2_mail_forwarding,BRC1811,0.1875,0,Equal ranking|no GNN
+U2_mail_forwarding,CCT2165,0.2727272727272727,0,Equal ranking|no GNN
+U2_mail_forwarding,ECS3353,0.043478260869565216,0,Equal ranking|no GNN
+U2_mail_forwarding,NAR1527,0.03225806451612903,0,Equal ranking|no GNN
+U2_mail_forwarding,SKE3262,0.4166666666666667,0,Equal ranking|no GNN
+U2_mail_forwarding,SVM0770,0.16666666666666666,0,Equal ranking|no GNN
+K1_leaver_removable,BMF2337,0.53125,0,Adaptive score|no GNN
+K1_leaver_removable,CAP1971,0.5384615384615384,0,Adaptive score|no GNN
+K1_leaver_removable,DFM2933,0.043478260869565216,0,Adaptive score|no GNN
+K1_leaver_removable,JRR2745,0.058823529411764705,0,Adaptive score|no GNN
+K1_leaver_removable,JTR3205,0.5555555555555556,0,Adaptive score|no GNN
+K1_leaver_removable,KEF0629,0.08,0,Adaptive score|no GNN
+K1_leaver_removable,KKD1980,0.5357142857142857,0,Adaptive score|no GNN
+K1_leaver_removable,MZG2261,0.5384615384615384,0,Adaptive score|no GNN
+K1_leaver_removable,SCC0067,0.325,0,Adaptive score|no GNN
+K1_leaver_removable,WFH2830,0.29411764705882354,0,Adaptive score|no GNN
+K2_colleague_machines,ACG3819,1.0,0,Adaptive score|no GNN
+K2_colleague_machines,BIG3946,1.0,0,Adaptive score|no GNN
+K2_colleague_machines,GLS1193,0.9615384615384616,0,Adaptive score|no GNN
+K2_colleague_machines,JCW1332,1.0,0,Adaptive score|no GNN
+K2_colleague_machines,LGR1036,0.9375,0,Adaptive score|no GNN
+K2_colleague_machines,NBR1873,1.0,0,Adaptive score|no GNN
+K2_colleague_machines,NMP3872,0.9333333333333333,0,Adaptive score|no GNN
+K2_colleague_machines,SHP1713,1.0,0,Adaptive score|no GNN
+K2_colleague_machines,TGW2782,1.0,0,Adaptive score|no GNN
+K2_colleague_machines,WCP2123,0.9,0,Adaptive score|no GNN
+N1_after_hours_copying,GEB3975,0.0,0,Adaptive score|no GNN
+N1_after_hours_copying,IRC3952,0.0,0,Adaptive score|no GNN
+N1_after_hours_copying,JBB3280,0.0,0,Adaptive score|no GNN
+N1_after_hours_copying,RCW3692,0.34615384615384615,0,Adaptive score|no GNN
+N1_after_hours_copying,SDE2662,0.0,0,Adaptive score|no GNN
+N2_slow_leak,BCL2082,0.0,0,Adaptive score|no GNN
+N2_slow_leak,GKA3690,0.11764705882352941,0,Adaptive score|no GNN
+N2_slow_leak,JDH1550,0.0,0,Adaptive score|no GNN
+N2_slow_leak,QRJ0691,0.0,0,Adaptive score|no GNN
+N2_slow_leak,UCG0322,0.0,0,Adaptive score|no GNN
+U1_cloud_upload,AWB2282,0.09090909090909091,0,Adaptive score|no GNN
+U1_cloud_upload,AYS1628,0.0,0,Adaptive score|no GNN
+U1_cloud_upload,BNL1652,0.0,0,Adaptive score|no GNN
+U1_cloud_upload,DOS1990,0.037037037037037035,0,Adaptive score|no GNN
+U1_cloud_upload,FXD3105,0.029411764705882353,0,Adaptive score|no GNN
+U1_cloud_upload,GMF1213,0.08,0,Adaptive score|no GNN
+U1_cloud_upload,JRA0522,0.14285714285714285,0,Adaptive score|no GNN
+U1_cloud_upload,LGS1812,0.2727272727272727,0,Adaptive score|no GNN
+U1_cloud_upload,TBC2256,0.07142857142857142,0,Adaptive score|no GNN
+U1_cloud_upload,UYW1162,0.0,0,Adaptive score|no GNN
+U2_mail_forwarding,ACW0464,0.0,0,Adaptive score|no GNN
+U2_mail_forwarding,AMN0911,0.0,0,Adaptive score|no GNN
+U2_mail_forwarding,ARH2097,0.0,0,Adaptive score|no GNN
+U2_mail_forwarding,BHS1917,0.04,0,Adaptive score|no GNN
+U2_mail_forwarding,BRC1811,0.0,0,Adaptive score|no GNN
+U2_mail_forwarding,CCT2165,0.09090909090909091,0,Adaptive score|no GNN
+U2_mail_forwarding,ECS3353,0.0,0,Adaptive score|no GNN
+U2_mail_forwarding,NAR1527,0.0,0,Adaptive score|no GNN
+U2_mail_forwarding,SKE3262,0.4166666666666667,0,Adaptive score|no GNN
+U2_mail_forwarding,SVM0770,0.0,0,Adaptive score|no GNN
+K1_leaver_removable,BMF2337,0.21875,0,Autoencoder|no GNN
+K1_leaver_removable,CAP1971,0.38461538461538464,0,Autoencoder|no GNN
+K1_leaver_removable,DFM2933,0.043478260869565216,0,Autoencoder|no GNN
+K1_leaver_removable,JRR2745,0.058823529411764705,0,Autoencoder|no GNN
+K1_leaver_removable,JTR3205,0.18518518518518517,0,Autoencoder|no GNN
+K1_leaver_removable,KEF0629,0.04,0,Autoencoder|no GNN
+K1_leaver_removable,KKD1980,0.17857142857142858,0,Autoencoder|no GNN
+K1_leaver_removable,MZG2261,0.11538461538461539,0,Autoencoder|no GNN
+K1_leaver_removable,SCC0067,0.05,0,Autoencoder|no GNN
+K1_leaver_removable,WFH2830,0.14705882352941177,0,Autoencoder|no GNN
+K2_colleague_machines,ACG3819,0.14814814814814814,0,Autoencoder|no GNN
+K2_colleague_machines,BIG3946,0.29411764705882354,0,Autoencoder|no GNN
+K2_colleague_machines,GLS1193,0.2692307692307692,0,Autoencoder|no GNN
+K2_colleague_machines,JCW1332,0.35,0,Autoencoder|no GNN
+K2_colleague_machines,LGR1036,0.125,0,Autoencoder|no GNN
+K2_colleague_machines,NBR1873,0.2631578947368421,0,Autoencoder|no GNN
+K2_colleague_machines,NMP3872,0.4,0,Autoencoder|no GNN
+K2_colleague_machines,SHP1713,0.36363636363636365,0,Autoencoder|no GNN
+K2_colleague_machines,TGW2782,0.05263157894736842,0,Autoencoder|no GNN
+K2_colleague_machines,WCP2123,0.3,0,Autoencoder|no GNN
+N1_after_hours_copying,GEB3975,0.9642857142857143,0,Autoencoder|no GNN
+N1_after_hours_copying,IRC3952,0.5652173913043478,0,Autoencoder|no GNN
+N1_after_hours_copying,JBB3280,0.9629629629629629,0,Autoencoder|no GNN
+N1_after_hours_copying,RCW3692,0.8846153846153846,0,Autoencoder|no GNN
+N1_after_hours_copying,SDE2662,1.0,0,Autoencoder|no GNN
+N2_slow_leak,BCL2082,0.02857142857142857,0,Autoencoder|no GNN
+N2_slow_leak,GKA3690,0.2647058823529412,0,Autoencoder|no GNN
+N2_slow_leak,JDH1550,0.2857142857142857,0,Autoencoder|no GNN
+N2_slow_leak,QRJ0691,0.2,0,Autoencoder|no GNN
+N2_slow_leak,UCG0322,0.41379310344827586,0,Autoencoder|no GNN
+U1_cloud_upload,AWB2282,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,AYS1628,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,BNL1652,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,DOS1990,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,FXD3105,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,GMF1213,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,JRA0522,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,LGS1812,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,TBC2256,0.0,0,Autoencoder|no GNN
+U1_cloud_upload,UYW1162,0.0,0,Autoencoder|no GNN
+U2_mail_forwarding,ACW0464,0.6,0,Autoencoder|no GNN
+U2_mail_forwarding,AMN0911,0.18518518518518517,0,Autoencoder|no GNN
+U2_mail_forwarding,ARH2097,0.11428571428571428,0,Autoencoder|no GNN
+U2_mail_forwarding,BHS1917,0.04,0,Autoencoder|no GNN
+U2_mail_forwarding,BRC1811,0.0625,0,Autoencoder|no GNN
+U2_mail_forwarding,CCT2165,0.2727272727272727,0,Autoencoder|no GNN
+U2_mail_forwarding,ECS3353,0.08695652173913043,0,Autoencoder|no GNN
+U2_mail_forwarding,NAR1527,0.16129032258064516,0,Autoencoder|no GNN
+U2_mail_forwarding,SKE3262,0.3333333333333333,0,Autoencoder|no GNN
+U2_mail_forwarding,SVM0770,0.36666666666666664,0,Autoencoder|no GNN
+K1_leaver_removable,BMF2337,0.46875,0,Counts with time
+K1_leaver_removable,CAP1971,0.5769230769230769,0,Counts with time
+K1_leaver_removable,DFM2933,0.0,0,Counts with time
+K1_leaver_removable,JRR2745,0.11764705882352941,0,Counts with time
+K1_leaver_removable,JTR3205,0.5555555555555556,0,Counts with time
+K1_leaver_removable,KEF0629,0.12,0,Counts with time
+K1_leaver_removable,KKD1980,0.5357142857142857,0,Counts with time
+K1_leaver_removable,MZG2261,0.5,0,Counts with time
+K1_leaver_removable,SCC0067,0.325,0,Counts with time
+K1_leaver_removable,WFH2830,0.29411764705882354,0,Counts with time
+K2_colleague_machines,ACG3819,0.1111111111111111,0,Counts with time
+K2_colleague_machines,BIG3946,0.8823529411764706,0,Counts with time
+K2_colleague_machines,GLS1193,0.5,0,Counts with time
+K2_colleague_machines,JCW1332,0.55,0,Counts with time
+K2_colleague_machines,LGR1036,0.9375,0,Counts with time
+K2_colleague_machines,NBR1873,0.631578947368421,0,Counts with time
+K2_colleague_machines,NMP3872,0.9333333333333333,0,Counts with time
+K2_colleague_machines,SHP1713,0.045454545454545456,0,Counts with time
+K2_colleague_machines,TGW2782,0.8947368421052632,0,Counts with time
+K2_colleague_machines,WCP2123,0.0,0,Counts with time
+N1_after_hours_copying,GEB3975,0.8928571428571429,0,Counts with time
+N1_after_hours_copying,IRC3952,0.2608695652173913,0,Counts with time
+N1_after_hours_copying,JBB3280,1.0,0,Counts with time
+N1_after_hours_copying,RCW3692,0.8461538461538461,0,Counts with time
+N1_after_hours_copying,SDE2662,0.6956521739130435,0,Counts with time
+N2_slow_leak,BCL2082,0.02857142857142857,0,Counts with time
+N2_slow_leak,GKA3690,0.7647058823529411,0,Counts with time
+N2_slow_leak,JDH1550,0.2857142857142857,0,Counts with time
+N2_slow_leak,QRJ0691,0.76,0,Counts with time
+N2_slow_leak,UCG0322,0.0,0,Counts with time
+U1_cloud_upload,AWB2282,0.0,0,Counts with time
+U1_cloud_upload,AYS1628,0.05555555555555555,0,Counts with time
+U1_cloud_upload,BNL1652,0.0,0,Counts with time
+U1_cloud_upload,DOS1990,0.0,0,Counts with time
+U1_cloud_upload,FXD3105,0.0,0,Counts with time
+U1_cloud_upload,GMF1213,0.0,0,Counts with time
+U1_cloud_upload,JRA0522,0.0,0,Counts with time
+U1_cloud_upload,LGS1812,0.0,0,Counts with time
+U1_cloud_upload,TBC2256,0.0,0,Counts with time
+U1_cloud_upload,UYW1162,0.0,0,Counts with time
+U2_mail_forwarding,ACW0464,0.65,0,Counts with time
+U2_mail_forwarding,AMN0911,0.3333333333333333,0,Counts with time
+U2_mail_forwarding,ARH2097,0.0,0,Counts with time
+U2_mail_forwarding,BHS1917,0.32,0,Counts with time
+U2_mail_forwarding,BRC1811,0.34375,0,Counts with time
+U2_mail_forwarding,CCT2165,0.22727272727272727,0,Counts with time
+U2_mail_forwarding,ECS3353,0.0,0,Counts with time
+U2_mail_forwarding,NAR1527,0.25806451612903225,0,Counts with time
+U2_mail_forwarding,SKE3262,0.5833333333333334,0,Counts with time
+U2_mail_forwarding,SVM0770,0.5333333333333333,0,Counts with time
+K1_leaver_removable,AJS0616,0.7333333333333333,1,SBS|GNN
+K1_leaver_removable,DIW1749,0.46153846153846156,1,SBS|GNN
+K1_leaver_removable,IMC3296,0.23076923076923078,1,SBS|GNN
+K1_leaver_removable,KDC2976,0.6785714285714286,1,SBS|GNN
+K1_leaver_removable,KZM2602,0.45454545454545453,1,SBS|GNN
+K1_leaver_removable,LRL1316,0.6956521739130435,1,SBS|GNN
+K1_leaver_removable,OMM0835,0.7741935483870968,1,SBS|GNN
+K1_leaver_removable,RAB0455,0.48484848484848486,1,SBS|GNN
+K1_leaver_removable,RTP0754,0.28,1,SBS|GNN
+K1_leaver_removable,SWO3258,0.5185185185185185,1,SBS|GNN
+K2_colleague_machines,APS3701,1.0,1,SBS|GNN
+K2_colleague_machines,EGB3624,1.0,1,SBS|GNN
+K2_colleague_machines,ERG3905,1.0,1,SBS|GNN
+K2_colleague_machines,KSV2881,1.0,1,SBS|GNN
+K2_colleague_machines,NCM3725,1.0,1,SBS|GNN
+K2_colleague_machines,QAS1692,1.0,1,SBS|GNN
+K2_colleague_machines,SJT0698,1.0,1,SBS|GNN
+K2_colleague_machines,TAD1414,1.0,1,SBS|GNN
+K2_colleague_machines,WAH3836,1.0,1,SBS|GNN
+K2_colleague_machines,WDS2197,1.0,1,SBS|GNN
+N1_after_hours_copying,AAS2987,0.5,1,SBS|GNN
+N1_after_hours_copying,BDL1065,0.9393939393939394,1,SBS|GNN
+N1_after_hours_copying,GNC2237,0.03571428571428571,1,SBS|GNN
+N1_after_hours_copying,LLG1238,0.9473684210526315,1,SBS|GNN
+N1_after_hours_copying,WBB2321,0.7878787878787878,1,SBS|GNN
+N2_slow_leak,AAV3669,0.16129032258064516,1,SBS|GNN
+N2_slow_leak,AIH2535,0.037037037037037035,1,SBS|GNN
+N2_slow_leak,BJE0351,0.0,1,SBS|GNN
+N2_slow_leak,RJH0219,0.07407407407407407,1,SBS|GNN
+N2_slow_leak,SEN0534,0.8627450980392157,1,SBS|GNN
+U1_cloud_upload,ALS2669,0.25,1,SBS|GNN
+U1_cloud_upload,APH2985,0.625,1,SBS|GNN
+U1_cloud_upload,ATC1587,0.43333333333333335,1,SBS|GNN
+U1_cloud_upload,CKC3767,0.65625,1,SBS|GNN
+U1_cloud_upload,JAW3813,0.5454545454545454,1,SBS|GNN
+U1_cloud_upload,LFC2015,0.0,1,SBS|GNN
+U1_cloud_upload,NTE3084,0.6296296296296297,1,SBS|GNN
+U1_cloud_upload,SAB1954,0.0,1,SBS|GNN
+U1_cloud_upload,SGC2111,0.029411764705882353,1,SBS|GNN
+U1_cloud_upload,YAS2508,0.043478260869565216,1,SBS|GNN
+U2_mail_forwarding,AAH0721,0.038461538461538464,1,SBS|GNN
+U2_mail_forwarding,ACH0008,0.5806451612903226,1,SBS|GNN
+U2_mail_forwarding,ACH1405,0.8,1,SBS|GNN
+U2_mail_forwarding,ADH0975,0.7307692307692307,1,SBS|GNN
+U2_mail_forwarding,CLM2776,0.9523809523809523,1,SBS|GNN
+U2_mail_forwarding,EJG1655,0.32142857142857145,1,SBS|GNN
+U2_mail_forwarding,LEM1913,0.92,1,SBS|GNN
+U2_mail_forwarding,SRP2080,0.9230769230769231,1,SBS|GNN
+U2_mail_forwarding,TCG0016,0.0,1,SBS|GNN
+U2_mail_forwarding,TKC0514,0.6666666666666666,1,SBS|GNN
+K1_leaver_removable,AJS0616,0.6,1,Equal ranking|GNN
+K1_leaver_removable,DIW1749,0.2692307692307692,1,Equal ranking|GNN
+K1_leaver_removable,IMC3296,0.038461538461538464,1,Equal ranking|GNN
+K1_leaver_removable,KDC2976,0.9642857142857143,1,Equal ranking|GNN
+K1_leaver_removable,KZM2602,0.5454545454545454,1,Equal ranking|GNN
+K1_leaver_removable,LRL1316,0.5652173913043478,1,Equal ranking|GNN
+K1_leaver_removable,OMM0835,0.3870967741935484,1,Equal ranking|GNN
+K1_leaver_removable,RAB0455,0.24242424242424243,1,Equal ranking|GNN
+K1_leaver_removable,RTP0754,0.16,1,Equal ranking|GNN
+K1_leaver_removable,SWO3258,0.14814814814814814,1,Equal ranking|GNN
+K2_colleague_machines,APS3701,1.0,1,Equal ranking|GNN
+K2_colleague_machines,EGB3624,1.0,1,Equal ranking|GNN
+K2_colleague_machines,ERG3905,1.0,1,Equal ranking|GNN
+K2_colleague_machines,KSV2881,1.0,1,Equal ranking|GNN
+K2_colleague_machines,NCM3725,1.0,1,Equal ranking|GNN
+K2_colleague_machines,QAS1692,1.0,1,Equal ranking|GNN
+K2_colleague_machines,SJT0698,1.0,1,Equal ranking|GNN
+K2_colleague_machines,TAD1414,1.0,1,Equal ranking|GNN
+K2_colleague_machines,WAH3836,1.0,1,Equal ranking|GNN
+K2_colleague_machines,WDS2197,0.9523809523809523,1,Equal ranking|GNN
+N1_after_hours_copying,AAS2987,0.0,1,Equal ranking|GNN
+N1_after_hours_copying,BDL1065,0.0,1,Equal ranking|GNN
+N1_after_hours_copying,GNC2237,0.0,1,Equal ranking|GNN
+N1_after_hours_copying,LLG1238,0.0,1,Equal ranking|GNN
+N1_after_hours_copying,WBB2321,0.15151515151515152,1,Equal ranking|GNN
+N2_slow_leak,AAV3669,0.0,1,Equal ranking|GNN
+N2_slow_leak,AIH2535,0.037037037037037035,1,Equal ranking|GNN
+N2_slow_leak,BJE0351,0.0,1,Equal ranking|GNN
+N2_slow_leak,RJH0219,0.037037037037037035,1,Equal ranking|GNN
+N2_slow_leak,SEN0534,0.7058823529411765,1,Equal ranking|GNN
+U1_cloud_upload,ALS2669,0.32142857142857145,1,Equal ranking|GNN
+U1_cloud_upload,APH2985,1.0,1,Equal ranking|GNN
+U1_cloud_upload,ATC1587,0.7666666666666667,1,Equal ranking|GNN
+U1_cloud_upload,CKC3767,0.875,1,Equal ranking|GNN
+U1_cloud_upload,JAW3813,0.6060606060606061,1,Equal ranking|GNN
+U1_cloud_upload,LFC2015,0.0,1,Equal ranking|GNN
+U1_cloud_upload,NTE3084,0.8148148148148148,1,Equal ranking|GNN
+U1_cloud_upload,SAB1954,0.041666666666666664,1,Equal ranking|GNN
+U1_cloud_upload,SGC2111,0.0,1,Equal ranking|GNN
+U1_cloud_upload,YAS2508,0.17391304347826086,1,Equal ranking|GNN
+U2_mail_forwarding,AAH0721,0.0,1,Equal ranking|GNN
+U2_mail_forwarding,ACH0008,0.0,1,Equal ranking|GNN
+U2_mail_forwarding,ACH1405,0.85,1,Equal ranking|GNN
+U2_mail_forwarding,ADH0975,0.8461538461538461,1,Equal ranking|GNN
+U2_mail_forwarding,CLM2776,0.5714285714285714,1,Equal ranking|GNN
+U2_mail_forwarding,EJG1655,0.0,1,Equal ranking|GNN
+U2_mail_forwarding,LEM1913,0.6,1,Equal ranking|GNN
+U2_mail_forwarding,SRP2080,0.9230769230769231,1,Equal ranking|GNN
+U2_mail_forwarding,TCG0016,0.0,1,Equal ranking|GNN
+U2_mail_forwarding,TKC0514,0.6111111111111112,1,Equal ranking|GNN
+K1_leaver_removable,AJS0616,0.3333333333333333,1,Adaptive score|GNN
+K1_leaver_removable,DIW1749,0.11538461538461539,1,Adaptive score|GNN
+K1_leaver_removable,IMC3296,0.0,1,Adaptive score|GNN
+K1_leaver_removable,KDC2976,0.25,1,Adaptive score|GNN
+K1_leaver_removable,KZM2602,0.045454545454545456,1,Adaptive score|GNN
+K1_leaver_removable,LRL1316,0.13043478260869565,1,Adaptive score|GNN
+K1_leaver_removable,OMM0835,0.22580645161290322,1,Adaptive score|GNN
+K1_leaver_removable,RAB0455,0.18181818181818182,1,Adaptive score|GNN
+K1_leaver_removable,RTP0754,0.04,1,Adaptive score|GNN
+K1_leaver_removable,SWO3258,0.037037037037037035,1,Adaptive score|GNN
+K2_colleague_machines,APS3701,1.0,1,Adaptive score|GNN
+K2_colleague_machines,EGB3624,1.0,1,Adaptive score|GNN
+K2_colleague_machines,ERG3905,1.0,1,Adaptive score|GNN
+K2_colleague_machines,KSV2881,1.0,1,Adaptive score|GNN
+K2_colleague_machines,NCM3725,1.0,1,Adaptive score|GNN
+K2_colleague_machines,QAS1692,1.0,1,Adaptive score|GNN
+K2_colleague_machines,SJT0698,1.0,1,Adaptive score|GNN
+K2_colleague_machines,TAD1414,1.0,1,Adaptive score|GNN
+K2_colleague_machines,WAH3836,1.0,1,Adaptive score|GNN
+K2_colleague_machines,WDS2197,0.8571428571428571,1,Adaptive score|GNN
+N1_after_hours_copying,AAS2987,0.0,1,Adaptive score|GNN
+N1_after_hours_copying,BDL1065,0.0,1,Adaptive score|GNN
+N1_after_hours_copying,GNC2237,0.0,1,Adaptive score|GNN
+N1_after_hours_copying,LLG1238,0.0,1,Adaptive score|GNN
+N1_after_hours_copying,WBB2321,0.0,1,Adaptive score|GNN
+N2_slow_leak,AAV3669,0.0,1,Adaptive score|GNN
+N2_slow_leak,AIH2535,0.0,1,Adaptive score|GNN
+N2_slow_leak,BJE0351,0.0,1,Adaptive score|GNN
+N2_slow_leak,RJH0219,0.0,1,Adaptive score|GNN
+N2_slow_leak,SEN0534,0.0392156862745098,1,Adaptive score|GNN
+U1_cloud_upload,ALS2669,0.10714285714285714,1,Adaptive score|GNN
+U1_cloud_upload,APH2985,0.25,1,Adaptive score|GNN
+U1_cloud_upload,ATC1587,0.13333333333333333,1,Adaptive score|GNN
+U1_cloud_upload,CKC3767,0.28125,1,Adaptive score|GNN
+U1_cloud_upload,JAW3813,0.2727272727272727,1,Adaptive score|GNN
+U1_cloud_upload,LFC2015,0.0,1,Adaptive score|GNN
+U1_cloud_upload,NTE3084,0.2962962962962963,1,Adaptive score|GNN
+U1_cloud_upload,SAB1954,0.0,1,Adaptive score|GNN
+U1_cloud_upload,SGC2111,0.0,1,Adaptive score|GNN
+U1_cloud_upload,YAS2508,0.043478260869565216,1,Adaptive score|GNN
+U2_mail_forwarding,AAH0721,0.0,1,Adaptive score|GNN
+U2_mail_forwarding,ACH0008,0.0,1,Adaptive score|GNN
+U2_mail_forwarding,ACH1405,0.5,1,Adaptive score|GNN
+U2_mail_forwarding,ADH0975,0.11538461538461539,1,Adaptive score|GNN
+U2_mail_forwarding,CLM2776,0.19047619047619047,1,Adaptive score|GNN
+U2_mail_forwarding,EJG1655,0.0,1,Adaptive score|GNN
+U2_mail_forwarding,LEM1913,0.12,1,Adaptive score|GNN
+U2_mail_forwarding,SRP2080,0.38461538461538464,1,Adaptive score|GNN
+U2_mail_forwarding,TCG0016,0.0,1,Adaptive score|GNN
+U2_mail_forwarding,TKC0514,0.1388888888888889,1,Adaptive score|GNN
+K1_leaver_removable,AJS0616,0.5333333333333333,1,Autoencoder|GNN
+K1_leaver_removable,DIW1749,0.34615384615384615,1,Autoencoder|GNN
+K1_leaver_removable,IMC3296,0.46153846153846156,1,Autoencoder|GNN
+K1_leaver_removable,KDC2976,0.2857142857142857,1,Autoencoder|GNN
+K1_leaver_removable,KZM2602,0.2727272727272727,1,Autoencoder|GNN
+K1_leaver_removable,LRL1316,0.5652173913043478,1,Autoencoder|GNN
+K1_leaver_removable,OMM0835,0.5483870967741935,1,Autoencoder|GNN
+K1_leaver_removable,RAB0455,0.30303030303030304,1,Autoencoder|GNN
+K1_leaver_removable,RTP0754,0.0,1,Autoencoder|GNN
+K1_leaver_removable,SWO3258,0.3333333333333333,1,Autoencoder|GNN
+K2_colleague_machines,APS3701,0.35,1,Autoencoder|GNN
+K2_colleague_machines,EGB3624,0.7142857142857143,1,Autoencoder|GNN
+K2_colleague_machines,ERG3905,0.6190476190476191,1,Autoencoder|GNN
+K2_colleague_machines,KSV2881,0.36363636363636365,1,Autoencoder|GNN
+K2_colleague_machines,NCM3725,0.38461538461538464,1,Autoencoder|GNN
+K2_colleague_machines,QAS1692,0.7368421052631579,1,Autoencoder|GNN
+K2_colleague_machines,SJT0698,0.6086956521739131,1,Autoencoder|GNN
+K2_colleague_machines,TAD1414,0.55,1,Autoencoder|GNN
+K2_colleague_machines,WAH3836,0.8260869565217391,1,Autoencoder|GNN
+K2_colleague_machines,WDS2197,1.0,1,Autoencoder|GNN
+N1_after_hours_copying,AAS2987,0.35714285714285715,1,Autoencoder|GNN
+N1_after_hours_copying,BDL1065,0.5757575757575758,1,Autoencoder|GNN
+N1_after_hours_copying,GNC2237,0.5,1,Autoencoder|GNN
+N1_after_hours_copying,LLG1238,0.7894736842105263,1,Autoencoder|GNN
+N1_after_hours_copying,WBB2321,0.8181818181818182,1,Autoencoder|GNN
+N2_slow_leak,AAV3669,0.03225806451612903,1,Autoencoder|GNN
+N2_slow_leak,AIH2535,0.14814814814814814,1,Autoencoder|GNN
+N2_slow_leak,BJE0351,0.0,1,Autoencoder|GNN
+N2_slow_leak,RJH0219,0.25925925925925924,1,Autoencoder|GNN
+N2_slow_leak,SEN0534,0.9803921568627451,1,Autoencoder|GNN
+U1_cloud_upload,ALS2669,0.0,1,Autoencoder|GNN
+U1_cloud_upload,APH2985,0.53125,1,Autoencoder|GNN
+U1_cloud_upload,ATC1587,0.06666666666666667,1,Autoencoder|GNN
+U1_cloud_upload,CKC3767,0.0,1,Autoencoder|GNN
+U1_cloud_upload,JAW3813,0.0,1,Autoencoder|GNN
+U1_cloud_upload,LFC2015,0.0,1,Autoencoder|GNN
+U1_cloud_upload,NTE3084,0.037037037037037035,1,Autoencoder|GNN
+U1_cloud_upload,SAB1954,0.0,1,Autoencoder|GNN
+U1_cloud_upload,SGC2111,0.058823529411764705,1,Autoencoder|GNN
+U1_cloud_upload,YAS2508,0.0,1,Autoencoder|GNN
+U2_mail_forwarding,AAH0721,0.0,1,Autoencoder|GNN
+U2_mail_forwarding,ACH0008,0.6451612903225806,1,Autoencoder|GNN
+U2_mail_forwarding,ACH1405,0.7,1,Autoencoder|GNN
+U2_mail_forwarding,ADH0975,0.5769230769230769,1,Autoencoder|GNN
+U2_mail_forwarding,CLM2776,0.8095238095238095,1,Autoencoder|GNN
+U2_mail_forwarding,EJG1655,0.14285714285714285,1,Autoencoder|GNN
+U2_mail_forwarding,LEM1913,0.96,1,Autoencoder|GNN
+U2_mail_forwarding,SRP2080,0.7692307692307693,1,Autoencoder|GNN
+U2_mail_forwarding,TCG0016,0.08333333333333333,1,Autoencoder|GNN
+U2_mail_forwarding,TKC0514,0.6388888888888888,1,Autoencoder|GNN
+K1_leaver_removable,AJS0616,0.6,1,SBS|no GNN
+K1_leaver_removable,DIW1749,0.46153846153846156,1,SBS|no GNN
+K1_leaver_removable,IMC3296,0.19230769230769232,1,SBS|no GNN
+K1_leaver_removable,KDC2976,0.2857142857142857,1,SBS|no GNN
+K1_leaver_removable,KZM2602,0.3181818181818182,1,SBS|no GNN
+K1_leaver_removable,LRL1316,0.5652173913043478,1,SBS|no GNN
+K1_leaver_removable,OMM0835,0.5806451612903226,1,SBS|no GNN
+K1_leaver_removable,RAB0455,0.48484848484848486,1,SBS|no GNN
+K1_leaver_removable,RTP0754,0.32,1,SBS|no GNN
+K1_leaver_removable,SWO3258,0.6296296296296297,1,SBS|no GNN
+K2_colleague_machines,APS3701,1.0,1,SBS|no GNN
+K2_colleague_machines,EGB3624,1.0,1,SBS|no GNN
+K2_colleague_machines,ERG3905,1.0,1,SBS|no GNN
+K2_colleague_machines,KSV2881,1.0,1,SBS|no GNN
+K2_colleague_machines,NCM3725,1.0,1,SBS|no GNN
+K2_colleague_machines,QAS1692,1.0,1,SBS|no GNN
+K2_colleague_machines,SJT0698,1.0,1,SBS|no GNN
+K2_colleague_machines,TAD1414,1.0,1,SBS|no GNN
+K2_colleague_machines,WAH3836,1.0,1,SBS|no GNN
+K2_colleague_machines,WDS2197,0.9523809523809523,1,SBS|no GNN
+N1_after_hours_copying,AAS2987,0.5,1,SBS|no GNN
+N1_after_hours_copying,BDL1065,0.9393939393939394,1,SBS|no GNN
+N1_after_hours_copying,GNC2237,0.03571428571428571,1,SBS|no GNN
+N1_after_hours_copying,LLG1238,0.9473684210526315,1,SBS|no GNN
+N1_after_hours_copying,WBB2321,0.8484848484848485,1,SBS|no GNN
+N2_slow_leak,AAV3669,0.25806451612903225,1,SBS|no GNN
+N2_slow_leak,AIH2535,0.0,1,SBS|no GNN
+N2_slow_leak,BJE0351,0.0,1,SBS|no GNN
+N2_slow_leak,RJH0219,0.0,1,SBS|no GNN
+N2_slow_leak,SEN0534,0.27450980392156865,1,SBS|no GNN
+U1_cloud_upload,ALS2669,0.03571428571428571,1,SBS|no GNN
+U1_cloud_upload,APH2985,0.125,1,SBS|no GNN
+U1_cloud_upload,ATC1587,0.0,1,SBS|no GNN
+U1_cloud_upload,CKC3767,0.28125,1,SBS|no GNN
+U1_cloud_upload,JAW3813,0.09090909090909091,1,SBS|no GNN
+U1_cloud_upload,LFC2015,0.0,1,SBS|no GNN
+U1_cloud_upload,NTE3084,0.18518518518518517,1,SBS|no GNN
+U1_cloud_upload,SAB1954,0.0,1,SBS|no GNN
+U1_cloud_upload,SGC2111,0.0,1,SBS|no GNN
+U1_cloud_upload,YAS2508,0.0,1,SBS|no GNN
+U2_mail_forwarding,AAH0721,0.15384615384615385,1,SBS|no GNN
+U2_mail_forwarding,ACH0008,0.25806451612903225,1,SBS|no GNN
+U2_mail_forwarding,ACH1405,0.75,1,SBS|no GNN
+U2_mail_forwarding,ADH0975,0.23076923076923078,1,SBS|no GNN
+U2_mail_forwarding,CLM2776,0.38095238095238093,1,SBS|no GNN
+U2_mail_forwarding,EJG1655,0.2857142857142857,1,SBS|no GNN
+U2_mail_forwarding,LEM1913,0.4,1,SBS|no GNN
+U2_mail_forwarding,SRP2080,0.46153846153846156,1,SBS|no GNN
+U2_mail_forwarding,TCG0016,0.0,1,SBS|no GNN
+U2_mail_forwarding,TKC0514,0.5277777777777778,1,SBS|no GNN
+K1_leaver_removable,AJS0616,0.7333333333333333,1,Equal ranking|no GNN
+K1_leaver_removable,DIW1749,0.38461538461538464,1,Equal ranking|no GNN
+K1_leaver_removable,IMC3296,0.0,1,Equal ranking|no GNN
+K1_leaver_removable,KDC2976,0.42857142857142855,1,Equal ranking|no GNN
+K1_leaver_removable,KZM2602,0.36363636363636365,1,Equal ranking|no GNN
+K1_leaver_removable,LRL1316,0.5652173913043478,1,Equal ranking|no GNN
+K1_leaver_removable,OMM0835,0.6774193548387096,1,Equal ranking|no GNN
+K1_leaver_removable,RAB0455,0.42424242424242425,1,Equal ranking|no GNN
+K1_leaver_removable,RTP0754,0.12,1,Equal ranking|no GNN
+K1_leaver_removable,SWO3258,0.7037037037037037,1,Equal ranking|no GNN
+K2_colleague_machines,APS3701,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,EGB3624,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,ERG3905,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,KSV2881,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,NCM3725,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,QAS1692,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,SJT0698,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,TAD1414,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,WAH3836,1.0,1,Equal ranking|no GNN
+K2_colleague_machines,WDS2197,1.0,1,Equal ranking|no GNN
+N1_after_hours_copying,AAS2987,0.0,1,Equal ranking|no GNN
+N1_after_hours_copying,BDL1065,0.0,1,Equal ranking|no GNN
+N1_after_hours_copying,GNC2237,0.0,1,Equal ranking|no GNN
+N1_after_hours_copying,LLG1238,0.0,1,Equal ranking|no GNN
+N1_after_hours_copying,WBB2321,0.15151515151515152,1,Equal ranking|no GNN
+N2_slow_leak,AAV3669,0.0967741935483871,1,Equal ranking|no GNN
+N2_slow_leak,AIH2535,0.0,1,Equal ranking|no GNN
+N2_slow_leak,BJE0351,0.0,1,Equal ranking|no GNN
+N2_slow_leak,RJH0219,0.0,1,Equal ranking|no GNN
+N2_slow_leak,SEN0534,0.11764705882352941,1,Equal ranking|no GNN
+U1_cloud_upload,ALS2669,0.21428571428571427,1,Equal ranking|no GNN
+U1_cloud_upload,APH2985,0.28125,1,Equal ranking|no GNN
+U1_cloud_upload,ATC1587,0.13333333333333333,1,Equal ranking|no GNN
+U1_cloud_upload,CKC3767,0.375,1,Equal ranking|no GNN
+U1_cloud_upload,JAW3813,0.3333333333333333,1,Equal ranking|no GNN
+U1_cloud_upload,LFC2015,0.0,1,Equal ranking|no GNN
+U1_cloud_upload,NTE3084,0.48148148148148145,1,Equal ranking|no GNN
+U1_cloud_upload,SAB1954,0.0,1,Equal ranking|no GNN
+U1_cloud_upload,SGC2111,0.0,1,Equal ranking|no GNN
+U1_cloud_upload,YAS2508,0.0,1,Equal ranking|no GNN
+U2_mail_forwarding,AAH0721,0.19230769230769232,1,Equal ranking|no GNN
+U2_mail_forwarding,ACH0008,0.0,1,Equal ranking|no GNN
+U2_mail_forwarding,ACH1405,0.65,1,Equal ranking|no GNN
+U2_mail_forwarding,ADH0975,0.46153846153846156,1,Equal ranking|no GNN
+U2_mail_forwarding,CLM2776,0.2857142857142857,1,Equal ranking|no GNN
+U2_mail_forwarding,EJG1655,0.0,1,Equal ranking|no GNN
+U2_mail_forwarding,LEM1913,0.0,1,Equal ranking|no GNN
+U2_mail_forwarding,SRP2080,0.38461538461538464,1,Equal ranking|no GNN
+U2_mail_forwarding,TCG0016,0.0,1,Equal ranking|no GNN
+U2_mail_forwarding,TKC0514,0.4166666666666667,1,Equal ranking|no GNN
+K1_leaver_removable,AJS0616,0.5333333333333333,1,Adaptive score|no GNN
+K1_leaver_removable,DIW1749,0.2692307692307692,1,Adaptive score|no GNN
+K1_leaver_removable,IMC3296,0.0,1,Adaptive score|no GNN
+K1_leaver_removable,KDC2976,0.32142857142857145,1,Adaptive score|no GNN
+K1_leaver_removable,KZM2602,0.22727272727272727,1,Adaptive score|no GNN
+K1_leaver_removable,LRL1316,0.5217391304347826,1,Adaptive score|no GNN
+K1_leaver_removable,OMM0835,0.41935483870967744,1,Adaptive score|no GNN
+K1_leaver_removable,RAB0455,0.42424242424242425,1,Adaptive score|no GNN
+K1_leaver_removable,RTP0754,0.04,1,Adaptive score|no GNN
+K1_leaver_removable,SWO3258,0.5185185185185185,1,Adaptive score|no GNN
+K2_colleague_machines,APS3701,1.0,1,Adaptive score|no GNN
+K2_colleague_machines,EGB3624,1.0,1,Adaptive score|no GNN
+K2_colleague_machines,ERG3905,1.0,1,Adaptive score|no GNN
+K2_colleague_machines,KSV2881,1.0,1,Adaptive score|no GNN
+K2_colleague_machines,NCM3725,1.0,1,Adaptive score|no GNN
+K2_colleague_machines,QAS1692,1.0,1,Adaptive score|no GNN
+K2_colleague_machines,SJT0698,1.0,1,Adaptive score|no GNN
+K2_colleague_machines,TAD1414,1.0,1,Adaptive score|no GNN
+K2_colleague_machines,WAH3836,0.9565217391304348,1,Adaptive score|no GNN
+K2_colleague_machines,WDS2197,0.8571428571428571,1,Adaptive score|no GNN
+N1_after_hours_copying,AAS2987,0.0,1,Adaptive score|no GNN
+N1_after_hours_copying,BDL1065,0.0,1,Adaptive score|no GNN
+N1_after_hours_copying,GNC2237,0.0,1,Adaptive score|no GNN
+N1_after_hours_copying,LLG1238,0.0,1,Adaptive score|no GNN
+N1_after_hours_copying,WBB2321,0.06060606060606061,1,Adaptive score|no GNN
+N2_slow_leak,AAV3669,0.0,1,Adaptive score|no GNN
+N2_slow_leak,AIH2535,0.0,1,Adaptive score|no GNN
+N2_slow_leak,BJE0351,0.0,1,Adaptive score|no GNN
+N2_slow_leak,RJH0219,0.0,1,Adaptive score|no GNN
+N2_slow_leak,SEN0534,0.0,1,Adaptive score|no GNN
+U1_cloud_upload,ALS2669,0.03571428571428571,1,Adaptive score|no GNN
+U1_cloud_upload,APH2985,0.40625,1,Adaptive score|no GNN
+U1_cloud_upload,ATC1587,0.03333333333333333,1,Adaptive score|no GNN
+U1_cloud_upload,CKC3767,0.4375,1,Adaptive score|no GNN
+U1_cloud_upload,JAW3813,0.18181818181818182,1,Adaptive score|no GNN
+U1_cloud_upload,LFC2015,0.0,1,Adaptive score|no GNN
+U1_cloud_upload,NTE3084,0.3333333333333333,1,Adaptive score|no GNN
+U1_cloud_upload,SAB1954,0.0,1,Adaptive score|no GNN
+U1_cloud_upload,SGC2111,0.0,1,Adaptive score|no GNN
+U1_cloud_upload,YAS2508,0.0,1,Adaptive score|no GNN
+U2_mail_forwarding,AAH0721,0.0,1,Adaptive score|no GNN
+U2_mail_forwarding,ACH0008,0.0,1,Adaptive score|no GNN
+U2_mail_forwarding,ACH1405,0.15,1,Adaptive score|no GNN
+U2_mail_forwarding,ADH0975,0.038461538461538464,1,Adaptive score|no GNN
+U2_mail_forwarding,CLM2776,0.09523809523809523,1,Adaptive score|no GNN
+U2_mail_forwarding,EJG1655,0.0,1,Adaptive score|no GNN
+U2_mail_forwarding,LEM1913,0.0,1,Adaptive score|no GNN
+U2_mail_forwarding,SRP2080,0.07692307692307693,1,Adaptive score|no GNN
+U2_mail_forwarding,TCG0016,0.0,1,Adaptive score|no GNN
+U2_mail_forwarding,TKC0514,0.027777777777777776,1,Adaptive score|no GNN
+K1_leaver_removable,AJS0616,0.06666666666666667,1,Autoencoder|no GNN
+K1_leaver_removable,DIW1749,0.11538461538461539,1,Autoencoder|no GNN
+K1_leaver_removable,IMC3296,0.19230769230769232,1,Autoencoder|no GNN
+K1_leaver_removable,KDC2976,0.10714285714285714,1,Autoencoder|no GNN
+K1_leaver_removable,KZM2602,0.13636363636363635,1,Autoencoder|no GNN
+K1_leaver_removable,LRL1316,0.13043478260869565,1,Autoencoder|no GNN
+K1_leaver_removable,OMM0835,0.25806451612903225,1,Autoencoder|no GNN
+K1_leaver_removable,RAB0455,0.12121212121212122,1,Autoencoder|no GNN
+K1_leaver_removable,RTP0754,0.0,1,Autoencoder|no GNN
+K1_leaver_removable,SWO3258,0.14814814814814814,1,Autoencoder|no GNN
+K2_colleague_machines,APS3701,0.25,1,Autoencoder|no GNN
+K2_colleague_machines,EGB3624,0.17857142857142858,1,Autoencoder|no GNN
+K2_colleague_machines,ERG3905,0.09523809523809523,1,Autoencoder|no GNN
+K2_colleague_machines,KSV2881,0.2727272727272727,1,Autoencoder|no GNN
+K2_colleague_machines,NCM3725,0.038461538461538464,1,Autoencoder|no GNN
+K2_colleague_machines,QAS1692,0.3157894736842105,1,Autoencoder|no GNN
+K2_colleague_machines,SJT0698,0.2608695652173913,1,Autoencoder|no GNN
+K2_colleague_machines,TAD1414,0.05,1,Autoencoder|no GNN
+K2_colleague_machines,WAH3836,0.08695652173913043,1,Autoencoder|no GNN
+K2_colleague_machines,WDS2197,0.38095238095238093,1,Autoencoder|no GNN
+N1_after_hours_copying,AAS2987,0.5714285714285714,1,Autoencoder|no GNN
+N1_after_hours_copying,BDL1065,0.9090909090909091,1,Autoencoder|no GNN
+N1_after_hours_copying,GNC2237,0.25,1,Autoencoder|no GNN
+N1_after_hours_copying,LLG1238,0.9736842105263158,1,Autoencoder|no GNN
+N1_after_hours_copying,WBB2321,0.9696969696969697,1,Autoencoder|no GNN
+N2_slow_leak,AAV3669,0.0,1,Autoencoder|no GNN
+N2_slow_leak,AIH2535,0.0,1,Autoencoder|no GNN
+N2_slow_leak,BJE0351,0.0,1,Autoencoder|no GNN
+N2_slow_leak,RJH0219,0.2222222222222222,1,Autoencoder|no GNN
+N2_slow_leak,SEN0534,0.35294117647058826,1,Autoencoder|no GNN
+U1_cloud_upload,ALS2669,0.0,1,Autoencoder|no GNN
+U1_cloud_upload,APH2985,0.0,1,Autoencoder|no GNN
+U1_cloud_upload,ATC1587,0.0,1,Autoencoder|no GNN
+U1_cloud_upload,CKC3767,0.0,1,Autoencoder|no GNN
+U1_cloud_upload,JAW3813,0.0,1,Autoencoder|no GNN
+U1_cloud_upload,LFC2015,0.0,1,Autoencoder|no GNN
+U1_cloud_upload,NTE3084,0.0,1,Autoencoder|no GNN
+U1_cloud_upload,SAB1954,0.0,1,Autoencoder|no GNN
+U1_cloud_upload,SGC2111,0.029411764705882353,1,Autoencoder|no GNN
+U1_cloud_upload,YAS2508,0.0,1,Autoencoder|no GNN
+U2_mail_forwarding,AAH0721,0.0,1,Autoencoder|no GNN
+U2_mail_forwarding,ACH0008,0.12903225806451613,1,Autoencoder|no GNN
+U2_mail_forwarding,ACH1405,0.25,1,Autoencoder|no GNN
+U2_mail_forwarding,ADH0975,0.11538461538461539,1,Autoencoder|no GNN
+U2_mail_forwarding,CLM2776,0.19047619047619047,1,Autoencoder|no GNN
+U2_mail_forwarding,EJG1655,0.17857142857142858,1,Autoencoder|no GNN
+U2_mail_forwarding,LEM1913,0.16,1,Autoencoder|no GNN
+U2_mail_forwarding,SRP2080,0.07692307692307693,1,Autoencoder|no GNN
+U2_mail_forwarding,TCG0016,0.041666666666666664,1,Autoencoder|no GNN
+U2_mail_forwarding,TKC0514,0.19444444444444445,1,Autoencoder|no GNN
+K1_leaver_removable,AJS0616,0.6,1,Counts with time
+K1_leaver_removable,DIW1749,0.46153846153846156,1,Counts with time
+K1_leaver_removable,IMC3296,0.07692307692307693,1,Counts with time
+K1_leaver_removable,KDC2976,0.2857142857142857,1,Counts with time
+K1_leaver_removable,KZM2602,0.2727272727272727,1,Counts with time
+K1_leaver_removable,LRL1316,0.5652173913043478,1,Counts with time
+K1_leaver_removable,OMM0835,0.5161290322580645,1,Counts with time
+K1_leaver_removable,RAB0455,0.48484848484848486,1,Counts with time
+K1_leaver_removable,RTP0754,0.24,1,Counts with time
+K1_leaver_removable,SWO3258,0.14814814814814814,1,Counts with time
+K2_colleague_machines,APS3701,0.95,1,Counts with time
+K2_colleague_machines,EGB3624,0.5714285714285714,1,Counts with time
+K2_colleague_machines,ERG3905,0.047619047619047616,1,Counts with time
+K2_colleague_machines,KSV2881,0.9090909090909091,1,Counts with time
+K2_colleague_machines,NCM3725,0.7692307692307693,1,Counts with time
+K2_colleague_machines,QAS1692,0.47368421052631576,1,Counts with time
+K2_colleague_machines,SJT0698,0.043478260869565216,1,Counts with time
+K2_colleague_machines,TAD1414,0.8,1,Counts with time
+K2_colleague_machines,WAH3836,0.08695652173913043,1,Counts with time
+K2_colleague_machines,WDS2197,0.09523809523809523,1,Counts with time
+N1_after_hours_copying,AAS2987,0.5,1,Counts with time
+N1_after_hours_copying,BDL1065,1.0,1,Counts with time
+N1_after_hours_copying,GNC2237,0.0,1,Counts with time
+N1_after_hours_copying,LLG1238,0.7894736842105263,1,Counts with time
+N1_after_hours_copying,WBB2321,0.7575757575757576,1,Counts with time
+N2_slow_leak,AAV3669,0.3548387096774194,1,Counts with time
+N2_slow_leak,AIH2535,0.0,1,Counts with time
+N2_slow_leak,BJE0351,0.0,1,Counts with time
+N2_slow_leak,RJH0219,0.037037037037037035,1,Counts with time
+N2_slow_leak,SEN0534,0.058823529411764705,1,Counts with time
+U1_cloud_upload,ALS2669,0.03571428571428571,1,Counts with time
+U1_cloud_upload,APH2985,0.0,1,Counts with time
+U1_cloud_upload,ATC1587,0.0,1,Counts with time
+U1_cloud_upload,CKC3767,0.09375,1,Counts with time
+U1_cloud_upload,JAW3813,0.030303030303030304,1,Counts with time
+U1_cloud_upload,LFC2015,0.0,1,Counts with time
+U1_cloud_upload,NTE3084,0.0,1,Counts with time
+U1_cloud_upload,SAB1954,0.0,1,Counts with time
+U1_cloud_upload,SGC2111,0.0,1,Counts with time
+U1_cloud_upload,YAS2508,0.0,1,Counts with time
+U2_mail_forwarding,AAH0721,0.038461538461538464,1,Counts with time
+U2_mail_forwarding,ACH0008,0.4838709677419355,1,Counts with time
+U2_mail_forwarding,ACH1405,0.65,1,Counts with time
+U2_mail_forwarding,ADH0975,0.0,1,Counts with time
+U2_mail_forwarding,CLM2776,0.23809523809523808,1,Counts with time
+U2_mail_forwarding,EJG1655,0.39285714285714285,1,Counts with time
+U2_mail_forwarding,LEM1913,0.52,1,Counts with time
+U2_mail_forwarding,SRP2080,0.38461538461538464,1,Counts with time
+U2_mail_forwarding,TCG0016,0.0,1,Counts with time
+U2_mail_forwarding,TKC0514,0.5277777777777778,1,Counts with time
+K1_leaver_removable,AMR0197,0.4666666666666667,2,SBS|GNN
+K1_leaver_removable,HGD1664,0.0,2,SBS|GNN
+K1_leaver_removable,JBO2839,0.5483870967741935,2,SBS|GNN
+K1_leaver_removable,KKP2284,0.5769230769230769,2,SBS|GNN
+K1_leaver_removable,LBC0194,0.3333333333333333,2,SBS|GNN
+K1_leaver_removable,LSN1672,0.2682926829268293,2,SBS|GNN
+K1_leaver_removable,MCF3187,0.84375,2,SBS|GNN
+K1_leaver_removable,NAK2784,0.8918918918918919,2,SBS|GNN
+K1_leaver_removable,TJM0328,0.375,2,SBS|GNN
+K1_leaver_removable,YKM3542,0.6428571428571429,2,SBS|GNN
+K2_colleague_machines,AEH2020,1.0,2,SBS|GNN
+K2_colleague_machines,GJM0838,0.9259259259259259,2,SBS|GNN
+K2_colleague_machines,HAM2252,1.0,2,SBS|GNN
+K2_colleague_machines,HVS1143,1.0,2,SBS|GNN
+K2_colleague_machines,KCB1975,1.0,2,SBS|GNN
+K2_colleague_machines,LRS1168,1.0,2,SBS|GNN
+K2_colleague_machines,MRB0796,1.0,2,SBS|GNN
+K2_colleague_machines,QJA3887,0.96,2,SBS|GNN
+K2_colleague_machines,RCM1372,1.0,2,SBS|GNN
+K2_colleague_machines,SNM1257,1.0,2,SBS|GNN
+N1_after_hours_copying,EAH3550,0.9032258064516129,2,SBS|GNN
+N1_after_hours_copying,GCH0735,1.0,2,SBS|GNN
+N1_after_hours_copying,MLP3859,1.0,2,SBS|GNN
+N1_after_hours_copying,SGB1636,0.9696969696969697,2,SBS|GNN
+N1_after_hours_copying,TBB1547,1.0,2,SBS|GNN
+N2_slow_leak,EQT0195,0.4,2,SBS|GNN
+N2_slow_leak,JAY3851,0.9583333333333334,2,SBS|GNN
+N2_slow_leak,ROR3483,0.4634146341463415,2,SBS|GNN
+N2_slow_leak,WCB0801,0.7209302325581395,2,SBS|GNN
+N2_slow_leak,ZAR0404,1.0,2,SBS|GNN
+U1_cloud_upload,AKL1605,0.14285714285714285,2,SBS|GNN
+U1_cloud_upload,CCB3173,0.9230769230769231,2,SBS|GNN
+U1_cloud_upload,CDB2947,0.775,2,SBS|GNN
+U1_cloud_upload,GWM1366,0.0,2,SBS|GNN
+U1_cloud_upload,OVM1496,0.4878048780487805,2,SBS|GNN
+U1_cloud_upload,RKM3650,0.0,2,SBS|GNN
+U1_cloud_upload,RUC1198,0.9583333333333334,2,SBS|GNN
+U1_cloud_upload,SGC1001,0.55,2,SBS|GNN
+U1_cloud_upload,TTL3088,0.0,2,SBS|GNN
+U1_cloud_upload,TWM0837,0.0,2,SBS|GNN
+U2_mail_forwarding,ALH2916,0.7647058823529411,2,SBS|GNN
+U2_mail_forwarding,BKR3302,0.26666666666666666,2,SBS|GNN
+U2_mail_forwarding,DAM2705,0.9393939393939394,2,SBS|GNN
+U2_mail_forwarding,JLF3219,0.9285714285714286,2,SBS|GNN
+U2_mail_forwarding,MCW0674,0.13636363636363635,2,SBS|GNN
+U2_mail_forwarding,MDS0759,0.3448275862068966,2,SBS|GNN
+U2_mail_forwarding,MWO0559,0.5,2,SBS|GNN
+U2_mail_forwarding,NLS1866,1.0,2,SBS|GNN
+U2_mail_forwarding,WDH0910,0.23076923076923078,2,SBS|GNN
+U2_mail_forwarding,WVD0570,0.45,2,SBS|GNN
+K1_leaver_removable,AMR0197,0.4666666666666667,2,Equal ranking|GNN
+K1_leaver_removable,HGD1664,0.0,2,Equal ranking|GNN
+K1_leaver_removable,JBO2839,0.45161290322580644,2,Equal ranking|GNN
+K1_leaver_removable,KKP2284,0.5,2,Equal ranking|GNN
+K1_leaver_removable,LBC0194,0.2777777777777778,2,Equal ranking|GNN
+K1_leaver_removable,LSN1672,0.21951219512195122,2,Equal ranking|GNN
+K1_leaver_removable,MCF3187,0.90625,2,Equal ranking|GNN
+K1_leaver_removable,NAK2784,0.918918918918919,2,Equal ranking|GNN
+K1_leaver_removable,TJM0328,0.375,2,Equal ranking|GNN
+K1_leaver_removable,YKM3542,0.5,2,Equal ranking|GNN
+K2_colleague_machines,AEH2020,0.9615384615384616,2,Equal ranking|GNN
+K2_colleague_machines,GJM0838,0.9259259259259259,2,Equal ranking|GNN
+K2_colleague_machines,HAM2252,1.0,2,Equal ranking|GNN
+K2_colleague_machines,HVS1143,1.0,2,Equal ranking|GNN
+K2_colleague_machines,KCB1975,0.9473684210526315,2,Equal ranking|GNN
+K2_colleague_machines,LRS1168,1.0,2,Equal ranking|GNN
+K2_colleague_machines,MRB0796,1.0,2,Equal ranking|GNN
+K2_colleague_machines,QJA3887,0.96,2,Equal ranking|GNN
+K2_colleague_machines,RCM1372,1.0,2,Equal ranking|GNN
+K2_colleague_machines,SNM1257,1.0,2,Equal ranking|GNN
+N1_after_hours_copying,EAH3550,0.03225806451612903,2,Equal ranking|GNN
+N1_after_hours_copying,GCH0735,0.05,2,Equal ranking|GNN
+N1_after_hours_copying,MLP3859,0.16666666666666666,2,Equal ranking|GNN
+N1_after_hours_copying,SGB1636,0.030303030303030304,2,Equal ranking|GNN
+N1_after_hours_copying,TBB1547,0.0,2,Equal ranking|GNN
+N2_slow_leak,EQT0195,0.24,2,Equal ranking|GNN
+N2_slow_leak,JAY3851,0.8333333333333334,2,Equal ranking|GNN
+N2_slow_leak,ROR3483,0.2682926829268293,2,Equal ranking|GNN
+N2_slow_leak,WCB0801,0.6744186046511628,2,Equal ranking|GNN
+N2_slow_leak,ZAR0404,0.5869565217391305,2,Equal ranking|GNN
+U1_cloud_upload,AKL1605,0.19047619047619047,2,Equal ranking|GNN
+U1_cloud_upload,CCB3173,1.0,2,Equal ranking|GNN
+U1_cloud_upload,CDB2947,0.775,2,Equal ranking|GNN
+U1_cloud_upload,GWM1366,0.0,2,Equal ranking|GNN
+U1_cloud_upload,OVM1496,0.4634146341463415,2,Equal ranking|GNN
+U1_cloud_upload,RKM3650,0.0,2,Equal ranking|GNN
+U1_cloud_upload,RUC1198,1.0,2,Equal ranking|GNN
+U1_cloud_upload,SGC1001,0.55,2,Equal ranking|GNN
+U1_cloud_upload,TTL3088,0.0,2,Equal ranking|GNN
+U1_cloud_upload,TWM0837,0.0,2,Equal ranking|GNN
+U2_mail_forwarding,ALH2916,0.23529411764705882,2,Equal ranking|GNN
+U2_mail_forwarding,BKR3302,0.0,2,Equal ranking|GNN
+U2_mail_forwarding,DAM2705,0.7575757575757576,2,Equal ranking|GNN
+U2_mail_forwarding,JLF3219,0.8214285714285714,2,Equal ranking|GNN
+U2_mail_forwarding,MCW0674,0.0,2,Equal ranking|GNN
+U2_mail_forwarding,MDS0759,0.10344827586206896,2,Equal ranking|GNN
+U2_mail_forwarding,MWO0559,0.25,2,Equal ranking|GNN
+U2_mail_forwarding,NLS1866,0.9090909090909091,2,Equal ranking|GNN
+U2_mail_forwarding,WDH0910,0.23076923076923078,2,Equal ranking|GNN
+U2_mail_forwarding,WVD0570,0.05,2,Equal ranking|GNN
+K1_leaver_removable,AMR0197,0.4666666666666667,2,Adaptive score|GNN
+K1_leaver_removable,HGD1664,0.0,2,Adaptive score|GNN
+K1_leaver_removable,JBO2839,0.25806451612903225,2,Adaptive score|GNN
+K1_leaver_removable,KKP2284,0.4230769230769231,2,Adaptive score|GNN
+K1_leaver_removable,LBC0194,0.2777777777777778,2,Adaptive score|GNN
+K1_leaver_removable,LSN1672,0.0975609756097561,2,Adaptive score|GNN
+K1_leaver_removable,MCF3187,0.78125,2,Adaptive score|GNN
+K1_leaver_removable,NAK2784,0.8378378378378378,2,Adaptive score|GNN
+K1_leaver_removable,TJM0328,0.375,2,Adaptive score|GNN
+K1_leaver_removable,YKM3542,0.30952380952380953,2,Adaptive score|GNN
+K2_colleague_machines,AEH2020,0.9615384615384616,2,Adaptive score|GNN
+K2_colleague_machines,GJM0838,0.8888888888888888,2,Adaptive score|GNN
+K2_colleague_machines,HAM2252,0.9259259259259259,2,Adaptive score|GNN
+K2_colleague_machines,HVS1143,1.0,2,Adaptive score|GNN
+K2_colleague_machines,KCB1975,0.9473684210526315,2,Adaptive score|GNN
+K2_colleague_machines,LRS1168,1.0,2,Adaptive score|GNN
+K2_colleague_machines,MRB0796,1.0,2,Adaptive score|GNN
+K2_colleague_machines,QJA3887,0.96,2,Adaptive score|GNN
+K2_colleague_machines,RCM1372,0.8888888888888888,2,Adaptive score|GNN
+K2_colleague_machines,SNM1257,1.0,2,Adaptive score|GNN
+N1_after_hours_copying,EAH3550,0.0,2,Adaptive score|GNN
+N1_after_hours_copying,GCH0735,0.0,2,Adaptive score|GNN
+N1_after_hours_copying,MLP3859,0.0,2,Adaptive score|GNN
+N1_after_hours_copying,SGB1636,0.0,2,Adaptive score|GNN
+N1_after_hours_copying,TBB1547,0.0,2,Adaptive score|GNN
+N2_slow_leak,EQT0195,0.0,2,Adaptive score|GNN
+N2_slow_leak,JAY3851,0.4166666666666667,2,Adaptive score|GNN
+N2_slow_leak,ROR3483,0.07317073170731707,2,Adaptive score|GNN
+N2_slow_leak,WCB0801,0.32558139534883723,2,Adaptive score|GNN
+N2_slow_leak,ZAR0404,0.41304347826086957,2,Adaptive score|GNN
+U1_cloud_upload,AKL1605,0.14285714285714285,2,Adaptive score|GNN
+U1_cloud_upload,CCB3173,1.0,2,Adaptive score|GNN
+U1_cloud_upload,CDB2947,0.75,2,Adaptive score|GNN
+U1_cloud_upload,GWM1366,0.0,2,Adaptive score|GNN
+U1_cloud_upload,OVM1496,0.4634146341463415,2,Adaptive score|GNN
+U1_cloud_upload,RKM3650,0.0,2,Adaptive score|GNN
+U1_cloud_upload,RUC1198,0.9583333333333334,2,Adaptive score|GNN
+U1_cloud_upload,SGC1001,0.5,2,Adaptive score|GNN
+U1_cloud_upload,TTL3088,0.0,2,Adaptive score|GNN
+U1_cloud_upload,TWM0837,0.0,2,Adaptive score|GNN
+U2_mail_forwarding,ALH2916,0.0,2,Adaptive score|GNN
+U2_mail_forwarding,BKR3302,0.0,2,Adaptive score|GNN
+U2_mail_forwarding,DAM2705,0.18181818181818182,2,Adaptive score|GNN
+U2_mail_forwarding,JLF3219,0.39285714285714285,2,Adaptive score|GNN
+U2_mail_forwarding,MCW0674,0.0,2,Adaptive score|GNN
+U2_mail_forwarding,MDS0759,0.10344827586206896,2,Adaptive score|GNN
+U2_mail_forwarding,MWO0559,0.10714285714285714,2,Adaptive score|GNN
+U2_mail_forwarding,NLS1866,0.6363636363636364,2,Adaptive score|GNN
+U2_mail_forwarding,WDH0910,0.19230769230769232,2,Adaptive score|GNN
+U2_mail_forwarding,WVD0570,0.05,2,Adaptive score|GNN
+K1_leaver_removable,AMR0197,0.06666666666666667,2,Autoencoder|GNN
+K1_leaver_removable,HGD1664,0.06896551724137931,2,Autoencoder|GNN
+K1_leaver_removable,JBO2839,0.0967741935483871,2,Autoencoder|GNN
+K1_leaver_removable,KKP2284,0.07692307692307693,2,Autoencoder|GNN
+K1_leaver_removable,LBC0194,0.0,2,Autoencoder|GNN
+K1_leaver_removable,LSN1672,0.14634146341463414,2,Autoencoder|GNN
+K1_leaver_removable,MCF3187,0.3125,2,Autoencoder|GNN
+K1_leaver_removable,NAK2784,0.3783783783783784,2,Autoencoder|GNN
+K1_leaver_removable,TJM0328,0.08333333333333333,2,Autoencoder|GNN
+K1_leaver_removable,YKM3542,0.5,2,Autoencoder|GNN
+K2_colleague_machines,AEH2020,0.6153846153846154,2,Autoencoder|GNN
+K2_colleague_machines,GJM0838,0.037037037037037035,2,Autoencoder|GNN
+K2_colleague_machines,HAM2252,0.7777777777777778,2,Autoencoder|GNN
+K2_colleague_machines,HVS1143,0.3333333333333333,2,Autoencoder|GNN
+K2_colleague_machines,KCB1975,0.3157894736842105,2,Autoencoder|GNN
+K2_colleague_machines,LRS1168,0.8235294117647058,2,Autoencoder|GNN
+K2_colleague_machines,MRB0796,0.0,2,Autoencoder|GNN
+K2_colleague_machines,QJA3887,0.6,2,Autoencoder|GNN
+K2_colleague_machines,RCM1372,0.1111111111111111,2,Autoencoder|GNN
+K2_colleague_machines,SNM1257,0.4,2,Autoencoder|GNN
+N1_after_hours_copying,EAH3550,0.7096774193548387,2,Autoencoder|GNN
+N1_after_hours_copying,GCH0735,0.8,2,Autoencoder|GNN
+N1_after_hours_copying,MLP3859,0.8888888888888888,2,Autoencoder|GNN
+N1_after_hours_copying,SGB1636,0.8787878787878788,2,Autoencoder|GNN
+N1_after_hours_copying,TBB1547,0.8076923076923077,2,Autoencoder|GNN
+N2_slow_leak,EQT0195,0.4,2,Autoencoder|GNN
+N2_slow_leak,JAY3851,0.9583333333333334,2,Autoencoder|GNN
+N2_slow_leak,ROR3483,0.4634146341463415,2,Autoencoder|GNN
+N2_slow_leak,WCB0801,0.6976744186046512,2,Autoencoder|GNN
+N2_slow_leak,ZAR0404,1.0,2,Autoencoder|GNN
+U1_cloud_upload,AKL1605,0.14285714285714285,2,Autoencoder|GNN
+U1_cloud_upload,CCB3173,0.0,2,Autoencoder|GNN
+U1_cloud_upload,CDB2947,0.275,2,Autoencoder|GNN
+U1_cloud_upload,GWM1366,0.0,2,Autoencoder|GNN
+U1_cloud_upload,OVM1496,0.4146341463414634,2,Autoencoder|GNN
+U1_cloud_upload,RKM3650,0.0,2,Autoencoder|GNN
+U1_cloud_upload,RUC1198,0.0,2,Autoencoder|GNN
+U1_cloud_upload,SGC1001,0.05,2,Autoencoder|GNN
+U1_cloud_upload,TTL3088,0.0,2,Autoencoder|GNN
+U1_cloud_upload,TWM0837,0.0,2,Autoencoder|GNN
+U2_mail_forwarding,ALH2916,0.0,2,Autoencoder|GNN
+U2_mail_forwarding,BKR3302,0.0,2,Autoencoder|GNN
+U2_mail_forwarding,DAM2705,0.6363636363636364,2,Autoencoder|GNN
+U2_mail_forwarding,JLF3219,0.6428571428571429,2,Autoencoder|GNN
+U2_mail_forwarding,MCW0674,0.18181818181818182,2,Autoencoder|GNN
+U2_mail_forwarding,MDS0759,0.0,2,Autoencoder|GNN
+U2_mail_forwarding,MWO0559,0.4642857142857143,2,Autoencoder|GNN
+U2_mail_forwarding,NLS1866,0.6363636363636364,2,Autoencoder|GNN
+U2_mail_forwarding,WDH0910,0.19230769230769232,2,Autoencoder|GNN
+U2_mail_forwarding,WVD0570,0.05,2,Autoencoder|GNN
+K1_leaver_removable,AMR0197,0.4666666666666667,2,SBS|no GNN
+K1_leaver_removable,HGD1664,0.0,2,SBS|no GNN
+K1_leaver_removable,JBO2839,0.3870967741935484,2,SBS|no GNN
+K1_leaver_removable,KKP2284,0.5769230769230769,2,SBS|no GNN
+K1_leaver_removable,LBC0194,0.3333333333333333,2,SBS|no GNN
+K1_leaver_removable,LSN1672,0.2926829268292683,2,SBS|no GNN
+K1_leaver_removable,MCF3187,0.46875,2,SBS|no GNN
+K1_leaver_removable,NAK2784,0.4594594594594595,2,SBS|no GNN
+K1_leaver_removable,TJM0328,0.375,2,SBS|no GNN
+K1_leaver_removable,YKM3542,0.6428571428571429,2,SBS|no GNN
+K2_colleague_machines,AEH2020,1.0,2,SBS|no GNN
+K2_colleague_machines,GJM0838,0.9629629629629629,2,SBS|no GNN
+K2_colleague_machines,HAM2252,1.0,2,SBS|no GNN
+K2_colleague_machines,HVS1143,1.0,2,SBS|no GNN
+K2_colleague_machines,KCB1975,1.0,2,SBS|no GNN
+K2_colleague_machines,LRS1168,1.0,2,SBS|no GNN
+K2_colleague_machines,MRB0796,1.0,2,SBS|no GNN
+K2_colleague_machines,QJA3887,1.0,2,SBS|no GNN
+K2_colleague_machines,RCM1372,1.0,2,SBS|no GNN
+K2_colleague_machines,SNM1257,1.0,2,SBS|no GNN
+N1_after_hours_copying,EAH3550,0.9354838709677419,2,SBS|no GNN
+N1_after_hours_copying,GCH0735,1.0,2,SBS|no GNN
+N1_after_hours_copying,MLP3859,1.0,2,SBS|no GNN
+N1_after_hours_copying,SGB1636,1.0,2,SBS|no GNN
+N1_after_hours_copying,TBB1547,1.0,2,SBS|no GNN
+N2_slow_leak,EQT0195,0.08,2,SBS|no GNN
+N2_slow_leak,JAY3851,0.25,2,SBS|no GNN
+N2_slow_leak,ROR3483,0.2926829268292683,2,SBS|no GNN
+N2_slow_leak,WCB0801,0.4883720930232558,2,SBS|no GNN
+N2_slow_leak,ZAR0404,0.5,2,SBS|no GNN
+U1_cloud_upload,AKL1605,0.0,2,SBS|no GNN
+U1_cloud_upload,CCB3173,0.23076923076923078,2,SBS|no GNN
+U1_cloud_upload,CDB2947,0.05,2,SBS|no GNN
+U1_cloud_upload,GWM1366,0.0,2,SBS|no GNN
+U1_cloud_upload,OVM1496,0.0,2,SBS|no GNN
+U1_cloud_upload,RKM3650,0.0,2,SBS|no GNN
+U1_cloud_upload,RUC1198,0.125,2,SBS|no GNN
+U1_cloud_upload,SGC1001,0.2,2,SBS|no GNN
+U1_cloud_upload,TTL3088,0.0,2,SBS|no GNN
+U1_cloud_upload,TWM0837,0.0,2,SBS|no GNN
+U2_mail_forwarding,ALH2916,0.6176470588235294,2,SBS|no GNN
+U2_mail_forwarding,BKR3302,0.2,2,SBS|no GNN
+U2_mail_forwarding,DAM2705,0.3939393939393939,2,SBS|no GNN
+U2_mail_forwarding,JLF3219,0.35714285714285715,2,SBS|no GNN
+U2_mail_forwarding,MCW0674,0.0,2,SBS|no GNN
+U2_mail_forwarding,MDS0759,0.20689655172413793,2,SBS|no GNN
+U2_mail_forwarding,MWO0559,0.07142857142857142,2,SBS|no GNN
+U2_mail_forwarding,NLS1866,0.5454545454545454,2,SBS|no GNN
+U2_mail_forwarding,WDH0910,0.038461538461538464,2,SBS|no GNN
+U2_mail_forwarding,WVD0570,0.45,2,SBS|no GNN
+K1_leaver_removable,AMR0197,0.4666666666666667,2,Equal ranking|no GNN
+K1_leaver_removable,HGD1664,0.0,2,Equal ranking|no GNN
+K1_leaver_removable,JBO2839,0.3870967741935484,2,Equal ranking|no GNN
+K1_leaver_removable,KKP2284,0.5384615384615384,2,Equal ranking|no GNN
+K1_leaver_removable,LBC0194,0.3333333333333333,2,Equal ranking|no GNN
+K1_leaver_removable,LSN1672,0.2682926829268293,2,Equal ranking|no GNN
+K1_leaver_removable,MCF3187,0.5,2,Equal ranking|no GNN
+K1_leaver_removable,NAK2784,0.4594594594594595,2,Equal ranking|no GNN
+K1_leaver_removable,TJM0328,0.375,2,Equal ranking|no GNN
+K1_leaver_removable,YKM3542,0.5714285714285714,2,Equal ranking|no GNN
+K2_colleague_machines,AEH2020,0.9230769230769231,2,Equal ranking|no GNN
+K2_colleague_machines,GJM0838,0.9629629629629629,2,Equal ranking|no GNN
+K2_colleague_machines,HAM2252,0.8518518518518519,2,Equal ranking|no GNN
+K2_colleague_machines,HVS1143,1.0,2,Equal ranking|no GNN
+K2_colleague_machines,KCB1975,1.0,2,Equal ranking|no GNN
+K2_colleague_machines,LRS1168,1.0,2,Equal ranking|no GNN
+K2_colleague_machines,MRB0796,1.0,2,Equal ranking|no GNN
+K2_colleague_machines,QJA3887,1.0,2,Equal ranking|no GNN
+K2_colleague_machines,RCM1372,1.0,2,Equal ranking|no GNN
+K2_colleague_machines,SNM1257,1.0,2,Equal ranking|no GNN
+N1_after_hours_copying,EAH3550,0.0,2,Equal ranking|no GNN
+N1_after_hours_copying,GCH0735,0.0,2,Equal ranking|no GNN
+N1_after_hours_copying,MLP3859,0.1111111111111111,2,Equal ranking|no GNN
+N1_after_hours_copying,SGB1636,0.0,2,Equal ranking|no GNN
+N1_after_hours_copying,TBB1547,0.0,2,Equal ranking|no GNN
+N2_slow_leak,EQT0195,0.0,2,Equal ranking|no GNN
+N2_slow_leak,JAY3851,0.08333333333333333,2,Equal ranking|no GNN
+N2_slow_leak,ROR3483,0.024390243902439025,2,Equal ranking|no GNN
+N2_slow_leak,WCB0801,0.0,2,Equal ranking|no GNN
+N2_slow_leak,ZAR0404,0.10869565217391304,2,Equal ranking|no GNN
+U1_cloud_upload,AKL1605,0.0,2,Equal ranking|no GNN
+U1_cloud_upload,CCB3173,0.46153846153846156,2,Equal ranking|no GNN
+U1_cloud_upload,CDB2947,0.075,2,Equal ranking|no GNN
+U1_cloud_upload,GWM1366,0.0,2,Equal ranking|no GNN
+U1_cloud_upload,OVM1496,0.0,2,Equal ranking|no GNN
+U1_cloud_upload,RKM3650,0.0,2,Equal ranking|no GNN
+U1_cloud_upload,RUC1198,0.25,2,Equal ranking|no GNN
+U1_cloud_upload,SGC1001,0.2,2,Equal ranking|no GNN
+U1_cloud_upload,TTL3088,0.0,2,Equal ranking|no GNN
+U1_cloud_upload,TWM0837,0.0,2,Equal ranking|no GNN
+U2_mail_forwarding,ALH2916,0.0,2,Equal ranking|no GNN
+U2_mail_forwarding,BKR3302,0.0,2,Equal ranking|no GNN
+U2_mail_forwarding,DAM2705,0.12121212121212122,2,Equal ranking|no GNN
+U2_mail_forwarding,JLF3219,0.14285714285714285,2,Equal ranking|no GNN
+U2_mail_forwarding,MCW0674,0.0,2,Equal ranking|no GNN
+U2_mail_forwarding,MDS0759,0.034482758620689655,2,Equal ranking|no GNN
+U2_mail_forwarding,MWO0559,0.10714285714285714,2,Equal ranking|no GNN
+U2_mail_forwarding,NLS1866,0.13636363636363635,2,Equal ranking|no GNN
+U2_mail_forwarding,WDH0910,0.038461538461538464,2,Equal ranking|no GNN
+U2_mail_forwarding,WVD0570,0.05,2,Equal ranking|no GNN
+K1_leaver_removable,AMR0197,0.5,2,Adaptive score|no GNN
+K1_leaver_removable,HGD1664,0.0,2,Adaptive score|no GNN
+K1_leaver_removable,JBO2839,0.3225806451612903,2,Adaptive score|no GNN
+K1_leaver_removable,KKP2284,0.5384615384615384,2,Adaptive score|no GNN
+K1_leaver_removable,LBC0194,0.3333333333333333,2,Adaptive score|no GNN
+K1_leaver_removable,LSN1672,0.1951219512195122,2,Adaptive score|no GNN
+K1_leaver_removable,MCF3187,0.5,2,Adaptive score|no GNN
+K1_leaver_removable,NAK2784,0.4594594594594595,2,Adaptive score|no GNN
+K1_leaver_removable,TJM0328,0.375,2,Adaptive score|no GNN
+K1_leaver_removable,YKM3542,0.38095238095238093,2,Adaptive score|no GNN
+K2_colleague_machines,AEH2020,0.9230769230769231,2,Adaptive score|no GNN
+K2_colleague_machines,GJM0838,0.7777777777777778,2,Adaptive score|no GNN
+K2_colleague_machines,HAM2252,0.7777777777777778,2,Adaptive score|no GNN
+K2_colleague_machines,HVS1143,0.9333333333333333,2,Adaptive score|no GNN
+K2_colleague_machines,KCB1975,0.9473684210526315,2,Adaptive score|no GNN
+K2_colleague_machines,LRS1168,1.0,2,Adaptive score|no GNN
+K2_colleague_machines,MRB0796,1.0,2,Adaptive score|no GNN
+K2_colleague_machines,QJA3887,0.96,2,Adaptive score|no GNN
+K2_colleague_machines,RCM1372,1.0,2,Adaptive score|no GNN
+K2_colleague_machines,SNM1257,1.0,2,Adaptive score|no GNN
+N1_after_hours_copying,EAH3550,0.0,2,Adaptive score|no GNN
+N1_after_hours_copying,GCH0735,0.0,2,Adaptive score|no GNN
+N1_after_hours_copying,MLP3859,0.0,2,Adaptive score|no GNN
+N1_after_hours_copying,SGB1636,0.0,2,Adaptive score|no GNN
+N1_after_hours_copying,TBB1547,0.0,2,Adaptive score|no GNN
+N2_slow_leak,EQT0195,0.0,2,Adaptive score|no GNN
+N2_slow_leak,JAY3851,0.0,2,Adaptive score|no GNN
+N2_slow_leak,ROR3483,0.0,2,Adaptive score|no GNN
+N2_slow_leak,WCB0801,0.0,2,Adaptive score|no GNN
+N2_slow_leak,ZAR0404,0.0,2,Adaptive score|no GNN
+U1_cloud_upload,AKL1605,0.0,2,Adaptive score|no GNN
+U1_cloud_upload,CCB3173,0.46153846153846156,2,Adaptive score|no GNN
+U1_cloud_upload,CDB2947,0.05,2,Adaptive score|no GNN
+U1_cloud_upload,GWM1366,0.0,2,Adaptive score|no GNN
+U1_cloud_upload,OVM1496,0.0,2,Adaptive score|no GNN
+U1_cloud_upload,RKM3650,0.0,2,Adaptive score|no GNN
+U1_cloud_upload,RUC1198,0.25,2,Adaptive score|no GNN
+U1_cloud_upload,SGC1001,0.2,2,Adaptive score|no GNN
+U1_cloud_upload,TTL3088,0.0,2,Adaptive score|no GNN
+U1_cloud_upload,TWM0837,0.0,2,Adaptive score|no GNN
+U2_mail_forwarding,ALH2916,0.0,2,Adaptive score|no GNN
+U2_mail_forwarding,BKR3302,0.0,2,Adaptive score|no GNN
+U2_mail_forwarding,DAM2705,0.06060606060606061,2,Adaptive score|no GNN
+U2_mail_forwarding,JLF3219,0.07142857142857142,2,Adaptive score|no GNN
+U2_mail_forwarding,MCW0674,0.0,2,Adaptive score|no GNN
+U2_mail_forwarding,MDS0759,0.0,2,Adaptive score|no GNN
+U2_mail_forwarding,MWO0559,0.03571428571428571,2,Adaptive score|no GNN
+U2_mail_forwarding,NLS1866,0.045454545454545456,2,Adaptive score|no GNN
+U2_mail_forwarding,WDH0910,0.038461538461538464,2,Adaptive score|no GNN
+U2_mail_forwarding,WVD0570,0.0,2,Adaptive score|no GNN
+K1_leaver_removable,AMR0197,0.16666666666666666,2,Autoencoder|no GNN
+K1_leaver_removable,HGD1664,0.0,2,Autoencoder|no GNN
+K1_leaver_removable,JBO2839,0.06451612903225806,2,Autoencoder|no GNN
+K1_leaver_removable,KKP2284,0.15384615384615385,2,Autoencoder|no GNN
+K1_leaver_removable,LBC0194,0.0,2,Autoencoder|no GNN
+K1_leaver_removable,LSN1672,0.12195121951219512,2,Autoencoder|no GNN
+K1_leaver_removable,MCF3187,0.125,2,Autoencoder|no GNN
+K1_leaver_removable,NAK2784,0.21621621621621623,2,Autoencoder|no GNN
+K1_leaver_removable,TJM0328,0.08333333333333333,2,Autoencoder|no GNN
+K1_leaver_removable,YKM3542,0.47619047619047616,2,Autoencoder|no GNN
+K2_colleague_machines,AEH2020,0.19230769230769232,2,Autoencoder|no GNN
+K2_colleague_machines,GJM0838,0.037037037037037035,2,Autoencoder|no GNN
+K2_colleague_machines,HAM2252,0.37037037037037035,2,Autoencoder|no GNN
+K2_colleague_machines,HVS1143,0.06666666666666667,2,Autoencoder|no GNN
+K2_colleague_machines,KCB1975,0.05263157894736842,2,Autoencoder|no GNN
+K2_colleague_machines,LRS1168,0.23529411764705882,2,Autoencoder|no GNN
+K2_colleague_machines,MRB0796,0.0,2,Autoencoder|no GNN
+K2_colleague_machines,QJA3887,0.12,2,Autoencoder|no GNN
+K2_colleague_machines,RCM1372,0.0,2,Autoencoder|no GNN
+K2_colleague_machines,SNM1257,0.25,2,Autoencoder|no GNN
+N1_after_hours_copying,EAH3550,0.967741935483871,2,Autoencoder|no GNN
+N1_after_hours_copying,GCH0735,0.85,2,Autoencoder|no GNN
+N1_after_hours_copying,MLP3859,0.9444444444444444,2,Autoencoder|no GNN
+N1_after_hours_copying,SGB1636,1.0,2,Autoencoder|no GNN
+N1_after_hours_copying,TBB1547,0.9230769230769231,2,Autoencoder|no GNN
+N2_slow_leak,EQT0195,0.04,2,Autoencoder|no GNN
+N2_slow_leak,JAY3851,0.2916666666666667,2,Autoencoder|no GNN
+N2_slow_leak,ROR3483,0.34146341463414637,2,Autoencoder|no GNN
+N2_slow_leak,WCB0801,0.09302325581395349,2,Autoencoder|no GNN
+N2_slow_leak,ZAR0404,0.5,2,Autoencoder|no GNN
+U1_cloud_upload,AKL1605,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,CCB3173,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,CDB2947,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,GWM1366,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,OVM1496,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,RKM3650,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,RUC1198,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,SGC1001,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,TTL3088,0.0,2,Autoencoder|no GNN
+U1_cloud_upload,TWM0837,0.0,2,Autoencoder|no GNN
+U2_mail_forwarding,ALH2916,0.0,2,Autoencoder|no GNN
+U2_mail_forwarding,BKR3302,0.0,2,Autoencoder|no GNN
+U2_mail_forwarding,DAM2705,0.21212121212121213,2,Autoencoder|no GNN
+U2_mail_forwarding,JLF3219,0.10714285714285714,2,Autoencoder|no GNN
+U2_mail_forwarding,MCW0674,0.045454545454545456,2,Autoencoder|no GNN
+U2_mail_forwarding,MDS0759,0.0,2,Autoencoder|no GNN
+U2_mail_forwarding,MWO0559,0.07142857142857142,2,Autoencoder|no GNN
+U2_mail_forwarding,NLS1866,0.22727272727272727,2,Autoencoder|no GNN
+U2_mail_forwarding,WDH0910,0.0,2,Autoencoder|no GNN
+U2_mail_forwarding,WVD0570,0.05,2,Autoencoder|no GNN
+K1_leaver_removable,AMR0197,0.4666666666666667,2,Counts with time
+K1_leaver_removable,HGD1664,0.0,2,Counts with time
+K1_leaver_removable,JBO2839,0.3870967741935484,2,Counts with time
+K1_leaver_removable,KKP2284,0.5769230769230769,2,Counts with time
+K1_leaver_removable,LBC0194,0.2777777777777778,2,Counts with time
+K1_leaver_removable,LSN1672,0.2682926829268293,2,Counts with time
+K1_leaver_removable,MCF3187,0.3125,2,Counts with time
+K1_leaver_removable,NAK2784,0.43243243243243246,2,Counts with time
+K1_leaver_removable,TJM0328,0.375,2,Counts with time
+K1_leaver_removable,YKM3542,0.6190476190476191,2,Counts with time
+K2_colleague_machines,AEH2020,0.07692307692307693,2,Counts with time
+K2_colleague_machines,GJM0838,0.07407407407407407,2,Counts with time
+K2_colleague_machines,HAM2252,0.037037037037037035,2,Counts with time
+K2_colleague_machines,HVS1143,0.8666666666666667,2,Counts with time
+K2_colleague_machines,KCB1975,0.6842105263157895,2,Counts with time
+K2_colleague_machines,LRS1168,0.17647058823529413,2,Counts with time
+K2_colleague_machines,MRB0796,0.6875,2,Counts with time
+K2_colleague_machines,QJA3887,0.08,2,Counts with time
+K2_colleague_machines,RCM1372,0.8333333333333334,2,Counts with time
+K2_colleague_machines,SNM1257,0.8,2,Counts with time
+N1_after_hours_copying,EAH3550,0.8709677419354839,2,Counts with time
+N1_after_hours_copying,GCH0735,0.85,2,Counts with time
+N1_after_hours_copying,MLP3859,0.5555555555555556,2,Counts with time
+N1_after_hours_copying,SGB1636,0.6060606060606061,2,Counts with time
+N1_after_hours_copying,TBB1547,1.0,2,Counts with time
+N2_slow_leak,EQT0195,0.12,2,Counts with time
+N2_slow_leak,JAY3851,0.0,2,Counts with time
+N2_slow_leak,ROR3483,0.2682926829268293,2,Counts with time
+N2_slow_leak,WCB0801,0.6744186046511628,2,Counts with time
+N2_slow_leak,ZAR0404,0.2391304347826087,2,Counts with time
+U1_cloud_upload,AKL1605,0.0,2,Counts with time
+U1_cloud_upload,CCB3173,0.0,2,Counts with time
+U1_cloud_upload,CDB2947,0.0,2,Counts with time
+U1_cloud_upload,GWM1366,0.045454545454545456,2,Counts with time
+U1_cloud_upload,OVM1496,0.12195121951219512,2,Counts with time
+U1_cloud_upload,RKM3650,0.0,2,Counts with time
+U1_cloud_upload,RUC1198,0.0,2,Counts with time
+U1_cloud_upload,SGC1001,0.05,2,Counts with time
+U1_cloud_upload,TTL3088,0.0,2,Counts with time
+U1_cloud_upload,TWM0837,0.07142857142857142,2,Counts with time
+U2_mail_forwarding,ALH2916,0.5882352941176471,2,Counts with time
+U2_mail_forwarding,BKR3302,0.26666666666666666,2,Counts with time
+U2_mail_forwarding,DAM2705,0.24242424242424243,2,Counts with time
+U2_mail_forwarding,JLF3219,0.32142857142857145,2,Counts with time
+U2_mail_forwarding,MCW0674,0.0,2,Counts with time
+U2_mail_forwarding,MDS0759,0.3103448275862069,2,Counts with time
+U2_mail_forwarding,MWO0559,0.0,2,Counts with time
+U2_mail_forwarding,NLS1866,0.5,2,Counts with time
+U2_mail_forwarding,WDH0910,0.07692307692307693,2,Counts with time
+U2_mail_forwarding,WVD0570,0.4,2,Counts with time
+K1_leaver_removable,ABB0300,0.10714285714285714,3,SBS|GNN
+K1_leaver_removable,AKD0272,0.2631578947368421,3,SBS|GNN
+K1_leaver_removable,CGW0692,0.5813953488372093,3,SBS|GNN
+K1_leaver_removable,CQC0997,0.3333333333333333,3,SBS|GNN
+K1_leaver_removable,EPM3878,0.6,3,SBS|GNN
+K1_leaver_removable,IAG2742,0.5128205128205128,3,SBS|GNN
+K1_leaver_removable,JDR0436,0.5238095238095238,3,SBS|GNN
+K1_leaver_removable,JOC3621,0.5306122448979592,3,SBS|GNN
+K1_leaver_removable,RJM3227,0.3793103448275862,3,SBS|GNN
+K1_leaver_removable,SGV2780,0.2727272727272727,3,SBS|GNN
+K2_colleague_machines,AGL3519,1.0,3,SBS|GNN
+K2_colleague_machines,CAB3121,1.0,3,SBS|GNN
+K2_colleague_machines,CBD3251,1.0,3,SBS|GNN
+K2_colleague_machines,DTA2223,0.7,3,SBS|GNN
+K2_colleague_machines,EEC3193,0.8,3,SBS|GNN
+K2_colleague_machines,JQS2908,1.0,3,SBS|GNN
+K2_colleague_machines,KAH2460,1.0,3,SBS|GNN
+K2_colleague_machines,MML2045,1.0,3,SBS|GNN
+K2_colleague_machines,NSR2539,0.8947368421052632,3,SBS|GNN
+K2_colleague_machines,SIS3576,0.07142857142857142,3,SBS|GNN
+N1_after_hours_copying,ALT1354,0.918918918918919,3,SBS|GNN
+N1_after_hours_copying,ASM3925,0.972972972972973,3,SBS|GNN
+N1_after_hours_copying,CDL2145,1.0,3,SBS|GNN
+N1_after_hours_copying,LER3942,0.26666666666666666,3,SBS|GNN
+N1_after_hours_copying,QGH0041,0.041666666666666664,3,SBS|GNN
+N2_slow_leak,AKC3739,0.038461538461538464,3,SBS|GNN
+N2_slow_leak,GFP2144,0.96875,3,SBS|GNN
+N2_slow_leak,ICH1478,0.7692307692307693,3,SBS|GNN
+N2_slow_leak,KHP1043,0.75,3,SBS|GNN
+N2_slow_leak,PCB0545,0.18181818181818182,3,SBS|GNN
+U1_cloud_upload,AGE1244,0.0,3,SBS|GNN
+U1_cloud_upload,BJS0053,0.0,3,SBS|GNN
+U1_cloud_upload,DGE3194,0.0,3,SBS|GNN
+U1_cloud_upload,GKL1516,0.0,3,SBS|GNN
+U1_cloud_upload,JDB3127,0.0,3,SBS|GNN
+U1_cloud_upload,KDW2929,0.04,3,SBS|GNN
+U1_cloud_upload,LLH3157,0.0,3,SBS|GNN
+U1_cloud_upload,LNR0556,0.0,3,SBS|GNN
+U1_cloud_upload,OAS0991,0.0,3,SBS|GNN
+U1_cloud_upload,SLH0900,0.0,3,SBS|GNN
+U2_mail_forwarding,AAP0352,0.12903225806451613,3,SBS|GNN
+U2_mail_forwarding,AKH0454,0.30952380952380953,3,SBS|GNN
+U2_mail_forwarding,BRM0143,0.5217391304347826,3,SBS|GNN
+U2_mail_forwarding,CDB3222,0.5925925925925926,3,SBS|GNN
+U2_mail_forwarding,DCC3689,0.6470588235294118,3,SBS|GNN
+U2_mail_forwarding,EKC3706,0.7428571428571429,3,SBS|GNN
+U2_mail_forwarding,HBM0676,0.7272727272727273,3,SBS|GNN
+U2_mail_forwarding,ITM0906,0.9259259259259259,3,SBS|GNN
+U2_mail_forwarding,JCC2287,0.8837209302325582,3,SBS|GNN
+U2_mail_forwarding,MDM2496,0.1,3,SBS|GNN
+K1_leaver_removable,ABB0300,0.10714285714285714,3,Equal ranking|GNN
+K1_leaver_removable,AKD0272,0.0,3,Equal ranking|GNN
+K1_leaver_removable,CGW0692,0.6511627906976745,3,Equal ranking|GNN
+K1_leaver_removable,CQC0997,0.3333333333333333,3,Equal ranking|GNN
+K1_leaver_removable,EPM3878,0.5333333333333333,3,Equal ranking|GNN
+K1_leaver_removable,IAG2742,0.358974358974359,3,Equal ranking|GNN
+K1_leaver_removable,JDR0436,0.47619047619047616,3,Equal ranking|GNN
+K1_leaver_removable,JOC3621,0.30612244897959184,3,Equal ranking|GNN
+K1_leaver_removable,RJM3227,0.41379310344827586,3,Equal ranking|GNN
+K1_leaver_removable,SGV2780,0.22727272727272727,3,Equal ranking|GNN
+K2_colleague_machines,AGL3519,1.0,3,Equal ranking|GNN
+K2_colleague_machines,CAB3121,1.0,3,Equal ranking|GNN
+K2_colleague_machines,CBD3251,1.0,3,Equal ranking|GNN
+K2_colleague_machines,DTA2223,0.65,3,Equal ranking|GNN
+K2_colleague_machines,EEC3193,0.6,3,Equal ranking|GNN
+K2_colleague_machines,JQS2908,1.0,3,Equal ranking|GNN
+K2_colleague_machines,KAH2460,1.0,3,Equal ranking|GNN
+K2_colleague_machines,MML2045,1.0,3,Equal ranking|GNN
+K2_colleague_machines,NSR2539,0.8421052631578947,3,Equal ranking|GNN
+K2_colleague_machines,SIS3576,0.07142857142857142,3,Equal ranking|GNN
+N1_after_hours_copying,ALT1354,0.6486486486486487,3,Equal ranking|GNN
+N1_after_hours_copying,ASM3925,0.2702702702702703,3,Equal ranking|GNN
+N1_after_hours_copying,CDL2145,0.9166666666666666,3,Equal ranking|GNN
+N1_after_hours_copying,LER3942,0.0,3,Equal ranking|GNN
+N1_after_hours_copying,QGH0041,0.0,3,Equal ranking|GNN
+N2_slow_leak,AKC3739,0.038461538461538464,3,Equal ranking|GNN
+N2_slow_leak,GFP2144,0.0,3,Equal ranking|GNN
+N2_slow_leak,ICH1478,0.0,3,Equal ranking|GNN
+N2_slow_leak,KHP1043,0.0,3,Equal ranking|GNN
+N2_slow_leak,PCB0545,0.0,3,Equal ranking|GNN
+U1_cloud_upload,AGE1244,0.0,3,Equal ranking|GNN
+U1_cloud_upload,BJS0053,0.0,3,Equal ranking|GNN
+U1_cloud_upload,DGE3194,0.0,3,Equal ranking|GNN
+U1_cloud_upload,GKL1516,0.0,3,Equal ranking|GNN
+U1_cloud_upload,JDB3127,0.0,3,Equal ranking|GNN
+U1_cloud_upload,KDW2929,0.0,3,Equal ranking|GNN
+U1_cloud_upload,LLH3157,0.0,3,Equal ranking|GNN
+U1_cloud_upload,LNR0556,0.0,3,Equal ranking|GNN
+U1_cloud_upload,OAS0991,0.13793103448275862,3,Equal ranking|GNN
+U1_cloud_upload,SLH0900,0.0,3,Equal ranking|GNN
+U2_mail_forwarding,AAP0352,0.0,3,Equal ranking|GNN
+U2_mail_forwarding,AKH0454,0.09523809523809523,3,Equal ranking|GNN
+U2_mail_forwarding,BRM0143,0.0,3,Equal ranking|GNN
+U2_mail_forwarding,CDB3222,0.037037037037037035,3,Equal ranking|GNN
+U2_mail_forwarding,DCC3689,0.23529411764705882,3,Equal ranking|GNN
+U2_mail_forwarding,EKC3706,0.17142857142857143,3,Equal ranking|GNN
+U2_mail_forwarding,HBM0676,0.045454545454545456,3,Equal ranking|GNN
+U2_mail_forwarding,ITM0906,0.14814814814814814,3,Equal ranking|GNN
+U2_mail_forwarding,JCC2287,0.3953488372093023,3,Equal ranking|GNN
+U2_mail_forwarding,MDM2496,0.0,3,Equal ranking|GNN
+K1_leaver_removable,ABB0300,0.03571428571428571,3,Adaptive score|GNN
+K1_leaver_removable,AKD0272,0.0,3,Adaptive score|GNN
+K1_leaver_removable,CGW0692,0.37209302325581395,3,Adaptive score|GNN
+K1_leaver_removable,CQC0997,0.3333333333333333,3,Adaptive score|GNN
+K1_leaver_removable,EPM3878,0.5333333333333333,3,Adaptive score|GNN
+K1_leaver_removable,IAG2742,0.2564102564102564,3,Adaptive score|GNN
+K1_leaver_removable,JDR0436,0.3333333333333333,3,Adaptive score|GNN
+K1_leaver_removable,JOC3621,0.14285714285714285,3,Adaptive score|GNN
+K1_leaver_removable,RJM3227,0.3448275862068966,3,Adaptive score|GNN
+K1_leaver_removable,SGV2780,0.0,3,Adaptive score|GNN
+K2_colleague_machines,AGL3519,0.9285714285714286,3,Adaptive score|GNN
+K2_colleague_machines,CAB3121,1.0,3,Adaptive score|GNN
+K2_colleague_machines,CBD3251,1.0,3,Adaptive score|GNN
+K2_colleague_machines,DTA2223,0.65,3,Adaptive score|GNN
+K2_colleague_machines,EEC3193,0.44,3,Adaptive score|GNN
+K2_colleague_machines,JQS2908,1.0,3,Adaptive score|GNN
+K2_colleague_machines,KAH2460,1.0,3,Adaptive score|GNN
+K2_colleague_machines,MML2045,1.0,3,Adaptive score|GNN
+K2_colleague_machines,NSR2539,0.8421052631578947,3,Adaptive score|GNN
+K2_colleague_machines,SIS3576,0.03571428571428571,3,Adaptive score|GNN
+N1_after_hours_copying,ALT1354,0.6216216216216216,3,Adaptive score|GNN
+N1_after_hours_copying,ASM3925,0.24324324324324326,3,Adaptive score|GNN
+N1_after_hours_copying,CDL2145,0.75,3,Adaptive score|GNN
+N1_after_hours_copying,LER3942,0.0,3,Adaptive score|GNN
+N1_after_hours_copying,QGH0041,0.0,3,Adaptive score|GNN
+N2_slow_leak,AKC3739,0.0,3,Adaptive score|GNN
+N2_slow_leak,GFP2144,0.0,3,Adaptive score|GNN
+N2_slow_leak,ICH1478,0.0,3,Adaptive score|GNN
+N2_slow_leak,KHP1043,0.0,3,Adaptive score|GNN
+N2_slow_leak,PCB0545,0.0,3,Adaptive score|GNN
+U1_cloud_upload,AGE1244,0.0,3,Adaptive score|GNN
+U1_cloud_upload,BJS0053,0.0,3,Adaptive score|GNN
+U1_cloud_upload,DGE3194,0.0,3,Adaptive score|GNN
+U1_cloud_upload,GKL1516,0.0,3,Adaptive score|GNN
+U1_cloud_upload,JDB3127,0.0,3,Adaptive score|GNN
+U1_cloud_upload,KDW2929,0.0,3,Adaptive score|GNN
+U1_cloud_upload,LLH3157,0.0,3,Adaptive score|GNN
+U1_cloud_upload,LNR0556,0.0,3,Adaptive score|GNN
+U1_cloud_upload,OAS0991,0.06896551724137931,3,Adaptive score|GNN
+U1_cloud_upload,SLH0900,0.0,3,Adaptive score|GNN
+U2_mail_forwarding,AAP0352,0.0,3,Adaptive score|GNN
+U2_mail_forwarding,AKH0454,0.023809523809523808,3,Adaptive score|GNN
+U2_mail_forwarding,BRM0143,0.0,3,Adaptive score|GNN
+U2_mail_forwarding,CDB3222,0.037037037037037035,3,Adaptive score|GNN
+U2_mail_forwarding,DCC3689,0.0,3,Adaptive score|GNN
+U2_mail_forwarding,EKC3706,0.02857142857142857,3,Adaptive score|GNN
+U2_mail_forwarding,HBM0676,0.045454545454545456,3,Adaptive score|GNN
+U2_mail_forwarding,ITM0906,0.07407407407407407,3,Adaptive score|GNN
+U2_mail_forwarding,JCC2287,0.18604651162790697,3,Adaptive score|GNN
+U2_mail_forwarding,MDM2496,0.0,3,Adaptive score|GNN
+K1_leaver_removable,ABB0300,0.0,3,Autoencoder|GNN
+K1_leaver_removable,AKD0272,0.21052631578947367,3,Autoencoder|GNN
+K1_leaver_removable,CGW0692,0.4418604651162791,3,Autoencoder|GNN
+K1_leaver_removable,CQC0997,0.16666666666666666,3,Autoencoder|GNN
+K1_leaver_removable,EPM3878,0.5333333333333333,3,Autoencoder|GNN
+K1_leaver_removable,IAG2742,0.41025641025641024,3,Autoencoder|GNN
+K1_leaver_removable,JDR0436,0.47619047619047616,3,Autoencoder|GNN
+K1_leaver_removable,JOC3621,0.46938775510204084,3,Autoencoder|GNN
+K1_leaver_removable,RJM3227,0.20689655172413793,3,Autoencoder|GNN
+K1_leaver_removable,SGV2780,0.0,3,Autoencoder|GNN
+K2_colleague_machines,AGL3519,0.8571428571428571,3,Autoencoder|GNN
+K2_colleague_machines,CAB3121,0.5,3,Autoencoder|GNN
+K2_colleague_machines,CBD3251,0.875,3,Autoencoder|GNN
+K2_colleague_machines,DTA2223,0.65,3,Autoencoder|GNN
+K2_colleague_machines,EEC3193,0.72,3,Autoencoder|GNN
+K2_colleague_machines,JQS2908,0.5333333333333333,3,Autoencoder|GNN
+K2_colleague_machines,KAH2460,0.0,3,Autoencoder|GNN
+K2_colleague_machines,MML2045,0.4375,3,Autoencoder|GNN
+K2_colleague_machines,NSR2539,0.15789473684210525,3,Autoencoder|GNN
+K2_colleague_machines,SIS3576,0.03571428571428571,3,Autoencoder|GNN
+N1_after_hours_copying,ALT1354,0.8108108108108109,3,Autoencoder|GNN
+N1_after_hours_copying,ASM3925,0.972972972972973,3,Autoencoder|GNN
+N1_after_hours_copying,CDL2145,0.875,3,Autoencoder|GNN
+N1_after_hours_copying,LER3942,0.13333333333333333,3,Autoencoder|GNN
+N1_after_hours_copying,QGH0041,0.125,3,Autoencoder|GNN
+N2_slow_leak,AKC3739,0.11538461538461539,3,Autoencoder|GNN
+N2_slow_leak,GFP2144,1.0,3,Autoencoder|GNN
+N2_slow_leak,ICH1478,0.6153846153846154,3,Autoencoder|GNN
+N2_slow_leak,KHP1043,0.9583333333333334,3,Autoencoder|GNN
+N2_slow_leak,PCB0545,0.4090909090909091,3,Autoencoder|GNN
+U1_cloud_upload,AGE1244,0.0,3,Autoencoder|GNN
+U1_cloud_upload,BJS0053,0.0,3,Autoencoder|GNN
+U1_cloud_upload,DGE3194,0.35294117647058826,3,Autoencoder|GNN
+U1_cloud_upload,GKL1516,0.0,3,Autoencoder|GNN
+U1_cloud_upload,JDB3127,0.0,3,Autoencoder|GNN
+U1_cloud_upload,KDW2929,0.0,3,Autoencoder|GNN
+U1_cloud_upload,LLH3157,0.0,3,Autoencoder|GNN
+U1_cloud_upload,LNR0556,0.2962962962962963,3,Autoencoder|GNN
+U1_cloud_upload,OAS0991,0.0,3,Autoencoder|GNN
+U1_cloud_upload,SLH0900,0.0,3,Autoencoder|GNN
+U2_mail_forwarding,AAP0352,0.5161290322580645,3,Autoencoder|GNN
+U2_mail_forwarding,AKH0454,0.5714285714285714,3,Autoencoder|GNN
+U2_mail_forwarding,BRM0143,0.5652173913043478,3,Autoencoder|GNN
+U2_mail_forwarding,CDB3222,0.9259259259259259,3,Autoencoder|GNN
+U2_mail_forwarding,DCC3689,0.5882352941176471,3,Autoencoder|GNN
+U2_mail_forwarding,EKC3706,0.6,3,Autoencoder|GNN
+U2_mail_forwarding,HBM0676,0.9090909090909091,3,Autoencoder|GNN
+U2_mail_forwarding,ITM0906,0.48148148148148145,3,Autoencoder|GNN
+U2_mail_forwarding,JCC2287,0.6046511627906976,3,Autoencoder|GNN
+U2_mail_forwarding,MDM2496,0.05,3,Autoencoder|GNN
+K1_leaver_removable,ABB0300,0.17857142857142858,3,SBS|no GNN
+K1_leaver_removable,AKD0272,0.21052631578947367,3,SBS|no GNN
+K1_leaver_removable,CGW0692,0.5813953488372093,3,SBS|no GNN
+K1_leaver_removable,CQC0997,0.3333333333333333,3,SBS|no GNN
+K1_leaver_removable,EPM3878,0.6666666666666666,3,SBS|no GNN
+K1_leaver_removable,IAG2742,0.48717948717948717,3,SBS|no GNN
+K1_leaver_removable,JDR0436,0.5714285714285714,3,SBS|no GNN
+K1_leaver_removable,JOC3621,0.32653061224489793,3,SBS|no GNN
+K1_leaver_removable,RJM3227,0.3793103448275862,3,SBS|no GNN
+K1_leaver_removable,SGV2780,0.22727272727272727,3,SBS|no GNN
+K2_colleague_machines,AGL3519,1.0,3,SBS|no GNN
+K2_colleague_machines,CAB3121,1.0,3,SBS|no GNN
+K2_colleague_machines,CBD3251,1.0,3,SBS|no GNN
+K2_colleague_machines,DTA2223,0.65,3,SBS|no GNN
+K2_colleague_machines,EEC3193,0.56,3,SBS|no GNN
+K2_colleague_machines,JQS2908,1.0,3,SBS|no GNN
+K2_colleague_machines,KAH2460,1.0,3,SBS|no GNN
+K2_colleague_machines,MML2045,1.0,3,SBS|no GNN
+K2_colleague_machines,NSR2539,0.8947368421052632,3,SBS|no GNN
+K2_colleague_machines,SIS3576,0.03571428571428571,3,SBS|no GNN
+N1_after_hours_copying,ALT1354,1.0,3,SBS|no GNN
+N1_after_hours_copying,ASM3925,1.0,3,SBS|no GNN
+N1_after_hours_copying,CDL2145,1.0,3,SBS|no GNN
+N1_after_hours_copying,LER3942,0.06666666666666667,3,SBS|no GNN
+N1_after_hours_copying,QGH0041,0.08333333333333333,3,SBS|no GNN
+N2_slow_leak,AKC3739,0.0,3,SBS|no GNN
+N2_slow_leak,GFP2144,0.46875,3,SBS|no GNN
+N2_slow_leak,ICH1478,0.3076923076923077,3,SBS|no GNN
+N2_slow_leak,KHP1043,0.041666666666666664,3,SBS|no GNN
+N2_slow_leak,PCB0545,0.045454545454545456,3,SBS|no GNN
+U1_cloud_upload,AGE1244,0.0,3,SBS|no GNN
+U1_cloud_upload,BJS0053,0.0,3,SBS|no GNN
+U1_cloud_upload,DGE3194,0.0,3,SBS|no GNN
+U1_cloud_upload,GKL1516,0.0,3,SBS|no GNN
+U1_cloud_upload,JDB3127,0.0,3,SBS|no GNN
+U1_cloud_upload,KDW2929,0.04,3,SBS|no GNN
+U1_cloud_upload,LLH3157,0.0,3,SBS|no GNN
+U1_cloud_upload,LNR0556,0.0,3,SBS|no GNN
+U1_cloud_upload,OAS0991,0.034482758620689655,3,SBS|no GNN
+U1_cloud_upload,SLH0900,0.0,3,SBS|no GNN
+U2_mail_forwarding,AAP0352,0.03225806451612903,3,SBS|no GNN
+U2_mail_forwarding,AKH0454,0.09523809523809523,3,SBS|no GNN
+U2_mail_forwarding,BRM0143,0.043478260869565216,3,SBS|no GNN
+U2_mail_forwarding,CDB3222,0.2222222222222222,3,SBS|no GNN
+U2_mail_forwarding,DCC3689,0.29411764705882354,3,SBS|no GNN
+U2_mail_forwarding,EKC3706,0.5142857142857142,3,SBS|no GNN
+U2_mail_forwarding,HBM0676,0.2727272727272727,3,SBS|no GNN
+U2_mail_forwarding,ITM0906,0.5185185185185185,3,SBS|no GNN
+U2_mail_forwarding,JCC2287,0.37209302325581395,3,SBS|no GNN
+U2_mail_forwarding,MDM2496,0.15,3,SBS|no GNN
+K1_leaver_removable,ABB0300,0.17857142857142858,3,Equal ranking|no GNN
+K1_leaver_removable,AKD0272,0.05263157894736842,3,Equal ranking|no GNN
+K1_leaver_removable,CGW0692,0.6511627906976745,3,Equal ranking|no GNN
+K1_leaver_removable,CQC0997,0.16666666666666666,3,Equal ranking|no GNN
+K1_leaver_removable,EPM3878,0.6,3,Equal ranking|no GNN
+K1_leaver_removable,IAG2742,0.46153846153846156,3,Equal ranking|no GNN
+K1_leaver_removable,JDR0436,0.5714285714285714,3,Equal ranking|no GNN
+K1_leaver_removable,JOC3621,0.32653061224489793,3,Equal ranking|no GNN
+K1_leaver_removable,RJM3227,0.4482758620689655,3,Equal ranking|no GNN
+K1_leaver_removable,SGV2780,0.22727272727272727,3,Equal ranking|no GNN
+K2_colleague_machines,AGL3519,1.0,3,Equal ranking|no GNN
+K2_colleague_machines,CAB3121,1.0,3,Equal ranking|no GNN
+K2_colleague_machines,CBD3251,1.0,3,Equal ranking|no GNN
+K2_colleague_machines,DTA2223,0.65,3,Equal ranking|no GNN
+K2_colleague_machines,EEC3193,0.64,3,Equal ranking|no GNN
+K2_colleague_machines,JQS2908,1.0,3,Equal ranking|no GNN
+K2_colleague_machines,KAH2460,1.0,3,Equal ranking|no GNN
+K2_colleague_machines,MML2045,1.0,3,Equal ranking|no GNN
+K2_colleague_machines,NSR2539,0.8947368421052632,3,Equal ranking|no GNN
+K2_colleague_machines,SIS3576,0.0,3,Equal ranking|no GNN
+N1_after_hours_copying,ALT1354,0.9459459459459459,3,Equal ranking|no GNN
+N1_after_hours_copying,ASM3925,0.9459459459459459,3,Equal ranking|no GNN
+N1_after_hours_copying,CDL2145,0.9583333333333334,3,Equal ranking|no GNN
+N1_after_hours_copying,LER3942,0.0,3,Equal ranking|no GNN
+N1_after_hours_copying,QGH0041,0.0,3,Equal ranking|no GNN
+N2_slow_leak,AKC3739,0.0,3,Equal ranking|no GNN
+N2_slow_leak,GFP2144,0.15625,3,Equal ranking|no GNN
+N2_slow_leak,ICH1478,0.07692307692307693,3,Equal ranking|no GNN
+N2_slow_leak,KHP1043,0.0,3,Equal ranking|no GNN
+N2_slow_leak,PCB0545,0.09090909090909091,3,Equal ranking|no GNN
+U1_cloud_upload,AGE1244,0.0,3,Equal ranking|no GNN
+U1_cloud_upload,BJS0053,0.125,3,Equal ranking|no GNN
+U1_cloud_upload,DGE3194,0.0,3,Equal ranking|no GNN
+U1_cloud_upload,GKL1516,0.0,3,Equal ranking|no GNN
+U1_cloud_upload,JDB3127,0.0,3,Equal ranking|no GNN
+U1_cloud_upload,KDW2929,0.04,3,Equal ranking|no GNN
+U1_cloud_upload,LLH3157,0.0,3,Equal ranking|no GNN
+U1_cloud_upload,LNR0556,0.037037037037037035,3,Equal ranking|no GNN
+U1_cloud_upload,OAS0991,0.10344827586206896,3,Equal ranking|no GNN
+U1_cloud_upload,SLH0900,0.0,3,Equal ranking|no GNN
+U2_mail_forwarding,AAP0352,0.0,3,Equal ranking|no GNN
+U2_mail_forwarding,AKH0454,0.023809523809523808,3,Equal ranking|no GNN
+U2_mail_forwarding,BRM0143,0.0,3,Equal ranking|no GNN
+U2_mail_forwarding,CDB3222,0.037037037037037035,3,Equal ranking|no GNN
+U2_mail_forwarding,DCC3689,0.23529411764705882,3,Equal ranking|no GNN
+U2_mail_forwarding,EKC3706,0.11428571428571428,3,Equal ranking|no GNN
+U2_mail_forwarding,HBM0676,0.13636363636363635,3,Equal ranking|no GNN
+U2_mail_forwarding,ITM0906,0.3333333333333333,3,Equal ranking|no GNN
+U2_mail_forwarding,JCC2287,0.23255813953488372,3,Equal ranking|no GNN
+U2_mail_forwarding,MDM2496,0.0,3,Equal ranking|no GNN
+K1_leaver_removable,ABB0300,0.10714285714285714,3,Adaptive score|no GNN
+K1_leaver_removable,AKD0272,0.05263157894736842,3,Adaptive score|no GNN
+K1_leaver_removable,CGW0692,0.5813953488372093,3,Adaptive score|no GNN
+K1_leaver_removable,CQC0997,0.3333333333333333,3,Adaptive score|no GNN
+K1_leaver_removable,EPM3878,0.6,3,Adaptive score|no GNN
+K1_leaver_removable,IAG2742,0.3333333333333333,3,Adaptive score|no GNN
+K1_leaver_removable,JDR0436,0.5714285714285714,3,Adaptive score|no GNN
+K1_leaver_removable,JOC3621,0.2653061224489796,3,Adaptive score|no GNN
+K1_leaver_removable,RJM3227,0.41379310344827586,3,Adaptive score|no GNN
+K1_leaver_removable,SGV2780,0.22727272727272727,3,Adaptive score|no GNN
+K2_colleague_machines,AGL3519,1.0,3,Adaptive score|no GNN
+K2_colleague_machines,CAB3121,1.0,3,Adaptive score|no GNN
+K2_colleague_machines,CBD3251,1.0,3,Adaptive score|no GNN
+K2_colleague_machines,DTA2223,0.65,3,Adaptive score|no GNN
+K2_colleague_machines,EEC3193,0.44,3,Adaptive score|no GNN
+K2_colleague_machines,JQS2908,1.0,3,Adaptive score|no GNN
+K2_colleague_machines,KAH2460,1.0,3,Adaptive score|no GNN
+K2_colleague_machines,MML2045,1.0,3,Adaptive score|no GNN
+K2_colleague_machines,NSR2539,0.8421052631578947,3,Adaptive score|no GNN
+K2_colleague_machines,SIS3576,0.0,3,Adaptive score|no GNN
+N1_after_hours_copying,ALT1354,0.6216216216216216,3,Adaptive score|no GNN
+N1_after_hours_copying,ASM3925,0.2972972972972973,3,Adaptive score|no GNN
+N1_after_hours_copying,CDL2145,0.7083333333333334,3,Adaptive score|no GNN
+N1_after_hours_copying,LER3942,0.0,3,Adaptive score|no GNN
+N1_after_hours_copying,QGH0041,0.0,3,Adaptive score|no GNN
+N2_slow_leak,AKC3739,0.0,3,Adaptive score|no GNN
+N2_slow_leak,GFP2144,0.09375,3,Adaptive score|no GNN
+N2_slow_leak,ICH1478,0.0,3,Adaptive score|no GNN
+N2_slow_leak,KHP1043,0.0,3,Adaptive score|no GNN
+N2_slow_leak,PCB0545,0.0,3,Adaptive score|no GNN
+U1_cloud_upload,AGE1244,0.0,3,Adaptive score|no GNN
+U1_cloud_upload,BJS0053,0.0,3,Adaptive score|no GNN
+U1_cloud_upload,DGE3194,0.0,3,Adaptive score|no GNN
+U1_cloud_upload,GKL1516,0.0,3,Adaptive score|no GNN
+U1_cloud_upload,JDB3127,0.03571428571428571,3,Adaptive score|no GNN
+U1_cloud_upload,KDW2929,0.0,3,Adaptive score|no GNN
+U1_cloud_upload,LLH3157,0.0,3,Adaptive score|no GNN
+U1_cloud_upload,LNR0556,0.0,3,Adaptive score|no GNN
+U1_cloud_upload,OAS0991,0.06896551724137931,3,Adaptive score|no GNN
+U1_cloud_upload,SLH0900,0.0,3,Adaptive score|no GNN
+U2_mail_forwarding,AAP0352,0.0,3,Adaptive score|no GNN
+U2_mail_forwarding,AKH0454,0.0,3,Adaptive score|no GNN
+U2_mail_forwarding,BRM0143,0.0,3,Adaptive score|no GNN
+U2_mail_forwarding,CDB3222,0.0,3,Adaptive score|no GNN
+U2_mail_forwarding,DCC3689,0.058823529411764705,3,Adaptive score|no GNN
+U2_mail_forwarding,EKC3706,0.0,3,Adaptive score|no GNN
+U2_mail_forwarding,HBM0676,0.045454545454545456,3,Adaptive score|no GNN
+U2_mail_forwarding,ITM0906,0.07407407407407407,3,Adaptive score|no GNN
+U2_mail_forwarding,JCC2287,0.18604651162790697,3,Adaptive score|no GNN
+U2_mail_forwarding,MDM2496,0.0,3,Adaptive score|no GNN
+K1_leaver_removable,ABB0300,0.07142857142857142,3,Autoencoder|no GNN
+K1_leaver_removable,AKD0272,0.15789473684210525,3,Autoencoder|no GNN
+K1_leaver_removable,CGW0692,0.3488372093023256,3,Autoencoder|no GNN
+K1_leaver_removable,CQC0997,0.1111111111111111,3,Autoencoder|no GNN
+K1_leaver_removable,EPM3878,0.13333333333333333,3,Autoencoder|no GNN
+K1_leaver_removable,IAG2742,0.1282051282051282,3,Autoencoder|no GNN
+K1_leaver_removable,JDR0436,0.19047619047619047,3,Autoencoder|no GNN
+K1_leaver_removable,JOC3621,0.16326530612244897,3,Autoencoder|no GNN
+K1_leaver_removable,RJM3227,0.0,3,Autoencoder|no GNN
+K1_leaver_removable,SGV2780,0.045454545454545456,3,Autoencoder|no GNN
+K2_colleague_machines,AGL3519,0.2857142857142857,3,Autoencoder|no GNN
+K2_colleague_machines,CAB3121,0.32142857142857145,3,Autoencoder|no GNN
+K2_colleague_machines,CBD3251,0.3125,3,Autoencoder|no GNN
+K2_colleague_machines,DTA2223,0.15,3,Autoencoder|no GNN
+K2_colleague_machines,EEC3193,0.2,3,Autoencoder|no GNN
+K2_colleague_machines,JQS2908,0.06666666666666667,3,Autoencoder|no GNN
+K2_colleague_machines,KAH2460,0.0,3,Autoencoder|no GNN
+K2_colleague_machines,MML2045,0.125,3,Autoencoder|no GNN
+K2_colleague_machines,NSR2539,0.21052631578947367,3,Autoencoder|no GNN
+K2_colleague_machines,SIS3576,0.10714285714285714,3,Autoencoder|no GNN
+N1_after_hours_copying,ALT1354,0.9459459459459459,3,Autoencoder|no GNN
+N1_after_hours_copying,ASM3925,0.8108108108108109,3,Autoencoder|no GNN
+N1_after_hours_copying,CDL2145,0.9166666666666666,3,Autoencoder|no GNN
+N1_after_hours_copying,LER3942,0.06666666666666667,3,Autoencoder|no GNN
+N1_after_hours_copying,QGH0041,0.6666666666666666,3,Autoencoder|no GNN
+N2_slow_leak,AKC3739,0.038461538461538464,3,Autoencoder|no GNN
+N2_slow_leak,GFP2144,0.28125,3,Autoencoder|no GNN
+N2_slow_leak,ICH1478,0.07692307692307693,3,Autoencoder|no GNN
+N2_slow_leak,KHP1043,0.041666666666666664,3,Autoencoder|no GNN
+N2_slow_leak,PCB0545,0.09090909090909091,3,Autoencoder|no GNN
+U1_cloud_upload,AGE1244,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,BJS0053,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,DGE3194,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,GKL1516,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,JDB3127,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,KDW2929,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,LLH3157,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,LNR0556,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,OAS0991,0.0,3,Autoencoder|no GNN
+U1_cloud_upload,SLH0900,0.0,3,Autoencoder|no GNN
+U2_mail_forwarding,AAP0352,0.0967741935483871,3,Autoencoder|no GNN
+U2_mail_forwarding,AKH0454,0.14285714285714285,3,Autoencoder|no GNN
+U2_mail_forwarding,BRM0143,0.043478260869565216,3,Autoencoder|no GNN
+U2_mail_forwarding,CDB3222,0.2962962962962963,3,Autoencoder|no GNN
+U2_mail_forwarding,DCC3689,0.17647058823529413,3,Autoencoder|no GNN
+U2_mail_forwarding,EKC3706,0.02857142857142857,3,Autoencoder|no GNN
+U2_mail_forwarding,HBM0676,0.09090909090909091,3,Autoencoder|no GNN
+U2_mail_forwarding,ITM0906,0.1111111111111111,3,Autoencoder|no GNN
+U2_mail_forwarding,JCC2287,0.16279069767441862,3,Autoencoder|no GNN
+U2_mail_forwarding,MDM2496,0.1,3,Autoencoder|no GNN
+K1_leaver_removable,ABB0300,0.17857142857142858,3,Counts with time
+K1_leaver_removable,AKD0272,0.21052631578947367,3,Counts with time
+K1_leaver_removable,CGW0692,0.4186046511627907,3,Counts with time
+K1_leaver_removable,CQC0997,0.2777777777777778,3,Counts with time
+K1_leaver_removable,EPM3878,0.6,3,Counts with time
+K1_leaver_removable,IAG2742,0.46153846153846156,3,Counts with time
+K1_leaver_removable,JDR0436,0.5238095238095238,3,Counts with time
+K1_leaver_removable,JOC3621,0.3877551020408163,3,Counts with time
+K1_leaver_removable,RJM3227,0.3793103448275862,3,Counts with time
+K1_leaver_removable,SGV2780,0.2727272727272727,3,Counts with time
+K2_colleague_machines,AGL3519,0.0,3,Counts with time
+K2_colleague_machines,CAB3121,0.35714285714285715,3,Counts with time
+K2_colleague_machines,CBD3251,0.9375,3,Counts with time
+K2_colleague_machines,DTA2223,0.05,3,Counts with time
+K2_colleague_machines,EEC3193,0.04,3,Counts with time
+K2_colleague_machines,JQS2908,0.9333333333333333,3,Counts with time
+K2_colleague_machines,KAH2460,0.14285714285714285,3,Counts with time
+K2_colleague_machines,MML2045,0.6875,3,Counts with time
+K2_colleague_machines,NSR2539,0.15789473684210525,3,Counts with time
+K2_colleague_machines,SIS3576,0.0,3,Counts with time
+N1_after_hours_copying,ALT1354,0.8378378378378378,3,Counts with time
+N1_after_hours_copying,ASM3925,0.8648648648648649,3,Counts with time
+N1_after_hours_copying,CDL2145,0.9583333333333334,3,Counts with time
+N1_after_hours_copying,LER3942,0.2,3,Counts with time
+N1_after_hours_copying,QGH0041,0.0,3,Counts with time
+N2_slow_leak,AKC3739,0.0,3,Counts with time
+N2_slow_leak,GFP2144,0.75,3,Counts with time
+N2_slow_leak,ICH1478,0.8461538461538461,3,Counts with time
+N2_slow_leak,KHP1043,0.125,3,Counts with time
+N2_slow_leak,PCB0545,0.0,3,Counts with time
+U1_cloud_upload,AGE1244,0.0,3,Counts with time
+U1_cloud_upload,BJS0053,0.0,3,Counts with time
+U1_cloud_upload,DGE3194,0.0,3,Counts with time
+U1_cloud_upload,GKL1516,0.0,3,Counts with time
+U1_cloud_upload,JDB3127,0.0,3,Counts with time
+U1_cloud_upload,KDW2929,0.08,3,Counts with time
+U1_cloud_upload,LLH3157,0.0,3,Counts with time
+U1_cloud_upload,LNR0556,0.0,3,Counts with time
+U1_cloud_upload,OAS0991,0.0,3,Counts with time
+U1_cloud_upload,SLH0900,0.0,3,Counts with time
+U2_mail_forwarding,AAP0352,0.0,3,Counts with time
+U2_mail_forwarding,AKH0454,0.023809523809523808,3,Counts with time
+U2_mail_forwarding,BRM0143,0.391304347826087,3,Counts with time
+U2_mail_forwarding,CDB3222,0.037037037037037035,3,Counts with time
+U2_mail_forwarding,DCC3689,0.23529411764705882,3,Counts with time
+U2_mail_forwarding,EKC3706,0.45714285714285713,3,Counts with time
+U2_mail_forwarding,HBM0676,0.22727272727272727,3,Counts with time
+U2_mail_forwarding,ITM0906,0.5555555555555556,3,Counts with time
+U2_mail_forwarding,JCC2287,0.13953488372093023,3,Counts with time
+U2_mail_forwarding,MDM2496,0.05,3,Counts with time

@@ -1,0 +1,5 @@
+2026-12-30 08:59 UTC: plan and code locked
+2026-12-30 09:01 UTC: cohorts and list created, list not opened
+2026-12-30 09:19 UTC: all cohorts scored
+2026-12-30 09:20 UTC: selections locked
+2026-12-30 09:20 UTC: list opened, evaluated once
