@@ -1,4 +1,4 @@
-# Data and code for "Whom to review today? Surprise-based alert selection for insider threat detection under a fixed daily budget"
+# Data and code for "ATBIF: An insider threat detection framework based on graph neural network and surprise-based alert selection"
 
 ## Names used in the files
 | In the article | In the files |
