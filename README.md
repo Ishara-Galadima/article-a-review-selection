@@ -31,3 +31,5 @@ The CERT insider threat dataset is available from Carnegie Mellon University (ht
 - The lists were created and held by the AI assistant that ran the analysis. The tests were not independently blinded.
 - Paths inside the scripts refer to the original computer and must be changed before use.
 - To recalculate the results of the first test, put `decisions1.csv` to `decisions8.csv` and the two `SEALED` files in place and run `python evaluate_test.py DECISIONS_DIR SEALED_DIR OUT_DIR`.
+
+- `missing_type_test/`: locked test of 30 December 2026 with a type of misuse missing from the labelled examples (Section 5.6.6 of the article). `PLAN.md` and the code were locked before the insiders existed (`LOCK.txt`), the selections before the list was opened (`SELECTIONS_LOCK.txt`). `RESULT.txt` and `results/` hold the results; `RUN_LOG.txt` records two incidents during the run.

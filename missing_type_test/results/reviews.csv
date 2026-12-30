@@ -1,0 +1,553 @@
+cohort,method,reviews,harmless
+0,ATBIF|only K1_leaver_removable,6313,327
+0,Equal ranking|only K1_leaver_removable,6313,98
+0,RRF + time|only K1_leaver_removable,6313,336
+0,Logistic|only K1_leaver_removable,6313,25
+0,Random forest|only K1_leaver_removable,6313,31
+0,ATBIF|only K2_colleague_machines,6313,1336
+0,Equal ranking|only K2_colleague_machines,6313,1026
+0,RRF + time|only K2_colleague_machines,6313,1206
+0,Logistic|only K2_colleague_machines,6313,568
+0,Random forest|only K2_colleague_machines,6313,1445
+0,ATBIF|only U1_cloud_upload,6313,521
+0,Equal ranking|only U1_cloud_upload,6313,337
+0,RRF + time|only U1_cloud_upload,6313,480
+0,Logistic|only U1_cloud_upload,6313,74
+0,Random forest|only U1_cloud_upload,6313,8
+0,ATBIF|only U2_mail_forwarding,6313,374
+0,Equal ranking|only U2_mail_forwarding,6313,75
+0,RRF + time|only U2_mail_forwarding,6313,342
+0,Logistic|only U2_mail_forwarding,6313,57
+0,Random forest|only U2_mail_forwarding,6313,276
+0,ATBIF|only N1_after_hours_copying,6313,580
+0,Equal ranking|only N1_after_hours_copying,6313,608
+0,RRF + time|only N1_after_hours_copying,6313,584
+0,Logistic|only N1_after_hours_copying,6313,359
+0,Random forest|only N1_after_hours_copying,6313,407
+0,ATBIF|only N2_slow_leak,6313,405
+0,Equal ranking|only N2_slow_leak,6313,266
+0,RRF + time|only N2_slow_leak,6313,389
+0,Logistic|only N2_slow_leak,6313,165
+0,Random forest|only N2_slow_leak,6313,208
+0,ATBIF|without K1_leaver_removable,6313,1247
+0,Equal ranking|without K1_leaver_removable,6313,569
+0,RRF + time|without K1_leaver_removable,6313,995
+0,Logistic|without K1_leaver_removable,6313,319
+0,Random forest|without K1_leaver_removable,6313,98
+0,ATBIF|without K2_colleague_machines,6313,493
+0,Equal ranking|without K2_colleague_machines,6313,401
+0,RRF + time|without K2_colleague_machines,6313,499
+0,Logistic|without K2_colleague_machines,6313,252
+0,Random forest|without K2_colleague_machines,6313,67
+0,ATBIF|without U1_cloud_upload,6313,1161
+0,Equal ranking|without U1_cloud_upload,6313,469
+0,RRF + time|without U1_cloud_upload,6313,894
+0,Logistic|without U1_cloud_upload,6313,314
+0,Random forest|without U1_cloud_upload,6313,85
+0,ATBIF|without U2_mail_forwarding,6313,1296
+0,Equal ranking|without U2_mail_forwarding,6313,614
+0,RRF + time|without U2_mail_forwarding,6313,1017
+0,Logistic|without U2_mail_forwarding,6313,333
+0,Random forest|without U2_mail_forwarding,6313,91
+0,ATBIF|without N1_after_hours_copying,6313,1110
+0,Equal ranking|without N1_after_hours_copying,6313,333
+0,RRF + time|without N1_after_hours_copying,6313,842
+0,Logistic|without N1_after_hours_copying,6313,409
+0,Random forest|without N1_after_hours_copying,6313,45
+0,ATBIF|without N2_slow_leak,6313,1113
+0,Equal ranking|without N2_slow_leak,6313,376
+0,RRF + time|without N2_slow_leak,6313,806
+0,Logistic|without N2_slow_leak,6313,269
+0,Random forest|without N2_slow_leak,6313,71
+0,ATBIF|all,6313,1185
+0,Equal ranking|all,6313,502
+0,RRF + time|all,6313,919
+0,Logistic|all,6313,239
+0,Random forest|all,6313,68
+0,ATBIF without its labelled score,6313,577
+0,Autoencoder alone,6313,215
+0,ISFL-AE,6313,320
+0,BRITD,6313,171
+1,ATBIF|only K1_leaver_removable,6313,273
+1,Equal ranking|only K1_leaver_removable,6313,46
+1,RRF + time|only K1_leaver_removable,6313,260
+1,Logistic|only K1_leaver_removable,6313,155
+1,Random forest|only K1_leaver_removable,6313,40
+1,ATBIF|only K2_colleague_machines,6313,1256
+1,Equal ranking|only K2_colleague_machines,6313,1067
+1,RRF + time|only K2_colleague_machines,6313,1199
+1,Logistic|only K2_colleague_machines,6313,1080
+1,Random forest|only K2_colleague_machines,6313,815
+1,ATBIF|only U1_cloud_upload,6313,350
+1,Equal ranking|only U1_cloud_upload,6313,351
+1,RRF + time|only U1_cloud_upload,6313,405
+1,Logistic|only U1_cloud_upload,6313,171
+1,Random forest|only U1_cloud_upload,6313,25
+1,ATBIF|only U2_mail_forwarding,6313,211
+1,Equal ranking|only U2_mail_forwarding,6313,69
+1,RRF + time|only U2_mail_forwarding,6313,185
+1,Logistic|only U2_mail_forwarding,6313,61
+1,Random forest|only U2_mail_forwarding,6313,35
+1,ATBIF|only N1_after_hours_copying,6313,466
+1,Equal ranking|only N1_after_hours_copying,6313,662
+1,RRF + time|only N1_after_hours_copying,6313,496
+1,Logistic|only N1_after_hours_copying,6313,136
+1,Random forest|only N1_after_hours_copying,6313,486
+1,ATBIF|only N2_slow_leak,6313,312
+1,Equal ranking|only N2_slow_leak,6313,154
+1,RRF + time|only N2_slow_leak,6313,270
+1,Logistic|only N2_slow_leak,6313,191
+1,Random forest|only N2_slow_leak,6313,47
+1,ATBIF|without K1_leaver_removable,6313,578
+1,Equal ranking|without K1_leaver_removable,6313,383
+1,RRF + time|without K1_leaver_removable,6313,509
+1,Logistic|without K1_leaver_removable,6313,154
+1,Random forest|without K1_leaver_removable,6313,33
+1,ATBIF|without K2_colleague_machines,6313,417
+1,Equal ranking|without K2_colleague_machines,6313,242
+1,RRF + time|without K2_colleague_machines,6313,356
+1,Logistic|without K2_colleague_machines,6313,55
+1,Random forest|without K2_colleague_machines,6313,29
+1,ATBIF|without U1_cloud_upload,6313,469
+1,Equal ranking|without U1_cloud_upload,6313,136
+1,RRF + time|without U1_cloud_upload,6313,385
+1,Logistic|without U1_cloud_upload,6313,151
+1,Random forest|without U1_cloud_upload,6313,28
+1,ATBIF|without U2_mail_forwarding,6313,638
+1,Equal ranking|without U2_mail_forwarding,6313,338
+1,RRF + time|without U2_mail_forwarding,6313,555
+1,Logistic|without U2_mail_forwarding,6313,179
+1,Random forest|without U2_mail_forwarding,6313,34
+1,ATBIF|without N1_after_hours_copying,6313,642
+1,Equal ranking|without N1_after_hours_copying,6313,290
+1,RRF + time|without N1_after_hours_copying,6313,556
+1,Logistic|without N1_after_hours_copying,6313,131
+1,Random forest|without N1_after_hours_copying,6313,31
+1,ATBIF|without N2_slow_leak,6313,635
+1,Equal ranking|without N2_slow_leak,6313,282
+1,RRF + time|without N2_slow_leak,6313,558
+1,Logistic|without N2_slow_leak,6313,126
+1,Random forest|without N2_slow_leak,6313,38
+1,ATBIF|all,6313,613
+1,Equal ranking|all,6313,258
+1,RRF + time|all,6313,521
+1,Logistic|all,6313,139
+1,Random forest|all,6313,31
+1,ATBIF without its labelled score,6313,449
+1,Autoencoder alone,6313,310
+1,ISFL-AE,6313,178
+1,BRITD,6313,118
+2,ATBIF|only K1_leaver_removable,6313,365
+2,Equal ranking|only K1_leaver_removable,6313,132
+2,RRF + time|only K1_leaver_removable,6313,353
+2,Logistic|only K1_leaver_removable,6313,81
+2,Random forest|only K1_leaver_removable,6313,6
+2,ATBIF|only K2_colleague_machines,6313,1142
+2,Equal ranking|only K2_colleague_machines,6313,739
+2,RRF + time|only K2_colleague_machines,6313,989
+2,Logistic|only K2_colleague_machines,6313,848
+2,Random forest|only K2_colleague_machines,6313,594
+2,ATBIF|only U1_cloud_upload,6313,414
+2,Equal ranking|only U1_cloud_upload,6313,35
+2,RRF + time|only U1_cloud_upload,6313,378
+2,Logistic|only U1_cloud_upload,6313,71
+2,Random forest|only U1_cloud_upload,6313,40
+2,ATBIF|only U2_mail_forwarding,6313,405
+2,Equal ranking|only U2_mail_forwarding,6313,61
+2,RRF + time|only U2_mail_forwarding,6313,332
+2,Logistic|only U2_mail_forwarding,6313,33
+2,Random forest|only U2_mail_forwarding,6313,5
+2,ATBIF|only N1_after_hours_copying,6313,569
+2,Equal ranking|only N1_after_hours_copying,6313,373
+2,RRF + time|only N1_after_hours_copying,6313,566
+2,Logistic|only N1_after_hours_copying,6313,164
+2,Random forest|only N1_after_hours_copying,6313,256
+2,ATBIF|only N2_slow_leak,6313,436
+2,Equal ranking|only N2_slow_leak,6313,195
+2,RRF + time|only N2_slow_leak,6313,376
+2,Logistic|only N2_slow_leak,6313,159
+2,Random forest|only N2_slow_leak,6313,37
+2,ATBIF|without K1_leaver_removable,6313,944
+2,Equal ranking|without K1_leaver_removable,6313,108
+2,RRF + time|without K1_leaver_removable,6313,629
+2,Logistic|without K1_leaver_removable,6313,206
+2,Random forest|without K1_leaver_removable,6313,6
+2,ATBIF|without K2_colleague_machines,6313,411
+2,Equal ranking|without K2_colleague_machines,6313,118
+2,RRF + time|without K2_colleague_machines,6313,347
+2,Logistic|without K2_colleague_machines,6313,156
+2,Random forest|without K2_colleague_machines,6313,3
+2,ATBIF|without U1_cloud_upload,6313,999
+2,Equal ranking|without U1_cloud_upload,6313,210
+2,RRF + time|without U1_cloud_upload,6313,724
+2,Logistic|without U1_cloud_upload,6313,237
+2,Random forest|without U1_cloud_upload,6313,6
+2,ATBIF|without U2_mail_forwarding,6313,1010
+2,Equal ranking|without U2_mail_forwarding,6313,346
+2,RRF + time|without U2_mail_forwarding,6313,739
+2,Logistic|without U2_mail_forwarding,6313,255
+2,Random forest|without U2_mail_forwarding,6313,8
+2,ATBIF|without N1_after_hours_copying,6313,928
+2,Equal ranking|without N1_after_hours_copying,6313,135
+2,RRF + time|without N1_after_hours_copying,6313,601
+2,Logistic|without N1_after_hours_copying,6313,230
+2,Random forest|without N1_after_hours_copying,6313,10
+2,ATBIF|without N2_slow_leak,6313,1032
+2,Equal ranking|without N2_slow_leak,6313,223
+2,RRF + time|without N2_slow_leak,6313,722
+2,Logistic|without N2_slow_leak,6313,82
+2,Random forest|without N2_slow_leak,6313,10
+2,ATBIF|all,6313,1005
+2,Equal ranking|all,6313,162
+2,RRF + time|all,6313,651
+2,Logistic|all,6313,168
+2,Random forest|all,6313,9
+2,ATBIF without its labelled score,6313,656
+2,Autoencoder alone,6313,489
+2,ISFL-AE,6313,312
+2,BRITD,6313,147
+3,ATBIF|only K1_leaver_removable,6313,562
+3,Equal ranking|only K1_leaver_removable,6313,367
+3,RRF + time|only K1_leaver_removable,6313,594
+3,Logistic|only K1_leaver_removable,6313,253
+3,Random forest|only K1_leaver_removable,6313,66
+3,ATBIF|only K2_colleague_machines,6313,1306
+3,Equal ranking|only K2_colleague_machines,6313,1120
+3,RRF + time|only K2_colleague_machines,6313,1201
+3,Logistic|only K2_colleague_machines,6313,1100
+3,Random forest|only K2_colleague_machines,6313,1564
+3,ATBIF|only U1_cloud_upload,6313,571
+3,Equal ranking|only U1_cloud_upload,6313,393
+3,RRF + time|only U1_cloud_upload,6313,562
+3,Logistic|only U1_cloud_upload,6313,290
+3,Random forest|only U1_cloud_upload,6313,52
+3,ATBIF|only U2_mail_forwarding,6313,368
+3,Equal ranking|only U2_mail_forwarding,6313,146
+3,RRF + time|only U2_mail_forwarding,6313,367
+3,Logistic|only U2_mail_forwarding,6313,66
+3,Random forest|only U2_mail_forwarding,6313,245
+3,ATBIF|only N1_after_hours_copying,6313,513
+3,Equal ranking|only N1_after_hours_copying,6313,444
+3,RRF + time|only N1_after_hours_copying,6313,579
+3,Logistic|only N1_after_hours_copying,6313,283
+3,Random forest|only N1_after_hours_copying,6313,296
+3,ATBIF|only N2_slow_leak,6313,383
+3,Equal ranking|only N2_slow_leak,6313,191
+3,RRF + time|only N2_slow_leak,6313,355
+3,Logistic|only N2_slow_leak,6313,93
+3,Random forest|only N2_slow_leak,6313,289
+3,ATBIF|without K1_leaver_removable,6313,1198
+3,Equal ranking|without K1_leaver_removable,6313,447
+3,RRF + time|without K1_leaver_removable,6313,980
+3,Logistic|without K1_leaver_removable,6313,277
+3,Random forest|without K1_leaver_removable,6313,43
+3,ATBIF|without K2_colleague_machines,6313,367
+3,Equal ranking|without K2_colleague_machines,6313,172
+3,RRF + time|without K2_colleague_machines,6313,341
+3,Logistic|without K2_colleague_machines,6313,222
+3,Random forest|without K2_colleague_machines,6313,31
+3,ATBIF|without U1_cloud_upload,6313,1175
+3,Equal ranking|without U1_cloud_upload,6313,318
+3,RRF + time|without U1_cloud_upload,6313,934
+3,Logistic|without U1_cloud_upload,6313,255
+3,Random forest|without U1_cloud_upload,6313,92
+3,ATBIF|without U2_mail_forwarding,6313,1211
+3,Equal ranking|without U2_mail_forwarding,6313,459
+3,RRF + time|without U2_mail_forwarding,6313,1012
+3,Logistic|without U2_mail_forwarding,6313,347
+3,Random forest|without U2_mail_forwarding,6313,76
+3,ATBIF|without N1_after_hours_copying,6313,1122
+3,Equal ranking|without N1_after_hours_copying,6313,311
+3,RRF + time|without N1_after_hours_copying,6313,899
+3,Logistic|without N1_after_hours_copying,6313,433
+3,Random forest|without N1_after_hours_copying,6313,88
+3,ATBIF|without N2_slow_leak,6313,1167
+3,Equal ranking|without N2_slow_leak,6313,350
+3,RRF + time|without N2_slow_leak,6313,950
+3,Logistic|without N2_slow_leak,6313,379
+3,Random forest|without N2_slow_leak,6313,85
+3,ATBIF|all,6313,1152
+3,Equal ranking|all,6313,340
+3,RRF + time|all,6313,914
+3,Logistic|all,6313,336
+3,Random forest|all,6313,53
+3,ATBIF without its labelled score,6313,607
+3,Autoencoder alone,6313,432
+3,ISFL-AE,6313,283
+3,BRITD,6313,261
+4,ATBIF|only K1_leaver_removable,6313,426
+4,Equal ranking|only K1_leaver_removable,6313,277
+4,RRF + time|only K1_leaver_removable,6313,425
+4,Logistic|only K1_leaver_removable,6313,131
+4,Random forest|only K1_leaver_removable,6313,49
+4,ATBIF|only K2_colleague_machines,6313,1041
+4,Equal ranking|only K2_colleague_machines,6313,342
+4,RRF + time|only K2_colleague_machines,6313,913
+4,Logistic|only K2_colleague_machines,6313,174
+4,Random forest|only K2_colleague_machines,6313,1252
+4,ATBIF|only U1_cloud_upload,6313,377
+4,Equal ranking|only U1_cloud_upload,6313,130
+4,RRF + time|only U1_cloud_upload,6313,361
+4,Logistic|only U1_cloud_upload,6313,42
+4,Random forest|only U1_cloud_upload,6313,33
+4,ATBIF|only U2_mail_forwarding,6313,539
+4,Equal ranking|only U2_mail_forwarding,6313,263
+4,RRF + time|only U2_mail_forwarding,6313,483
+4,Logistic|only U2_mail_forwarding,6313,195
+4,Random forest|only U2_mail_forwarding,6313,21
+4,ATBIF|only N1_after_hours_copying,6313,448
+4,Equal ranking|only N1_after_hours_copying,6313,315
+4,RRF + time|only N1_after_hours_copying,6313,448
+4,Logistic|only N1_after_hours_copying,6313,222
+4,Random forest|only N1_after_hours_copying,6313,309
+4,ATBIF|only N2_slow_leak,6313,416
+4,Equal ranking|only N2_slow_leak,6313,294
+4,RRF + time|only N2_slow_leak,6313,393
+4,Logistic|only N2_slow_leak,6313,214
+4,Random forest|only N2_slow_leak,6313,89
+4,ATBIF|without K1_leaver_removable,6313,796
+4,Equal ranking|without K1_leaver_removable,6313,227
+4,RRF + time|without K1_leaver_removable,6313,602
+4,Logistic|without K1_leaver_removable,6313,482
+4,Random forest|without K1_leaver_removable,6313,6
+4,ATBIF|without K2_colleague_machines,6313,470
+4,Equal ranking|without K2_colleague_machines,6313,253
+4,RRF + time|without K2_colleague_machines,6313,427
+4,Logistic|without K2_colleague_machines,6313,451
+4,Random forest|without K2_colleague_machines,6313,11
+4,ATBIF|without U1_cloud_upload,6313,801
+4,Equal ranking|without U1_cloud_upload,6313,301
+4,RRF + time|without U1_cloud_upload,6313,650
+4,Logistic|without U1_cloud_upload,6313,580
+4,Random forest|without U1_cloud_upload,6313,18
+4,ATBIF|without U2_mail_forwarding,6313,842
+4,Equal ranking|without U2_mail_forwarding,6313,206
+4,RRF + time|without U2_mail_forwarding,6313,621
+4,Logistic|without U2_mail_forwarding,6313,433
+4,Random forest|without U2_mail_forwarding,6313,29
+4,ATBIF|without N1_after_hours_copying,6313,833
+4,Equal ranking|without N1_after_hours_copying,6313,250
+4,RRF + time|without N1_after_hours_copying,6313,610
+4,Logistic|without N1_after_hours_copying,6313,533
+4,Random forest|without N1_after_hours_copying,6313,9
+4,ATBIF|without N2_slow_leak,6313,788
+4,Equal ranking|without N2_slow_leak,6313,183
+4,RRF + time|without N2_slow_leak,6313,573
+4,Logistic|without N2_slow_leak,6313,401
+4,Random forest|without N2_slow_leak,6313,9
+4,ATBIF|all,6313,802
+4,Equal ranking|all,6313,237
+4,RRF + time|all,6313,601
+4,Logistic|all,6313,611
+4,Random forest|all,6313,6
+4,ATBIF without its labelled score,6313,483
+4,Autoencoder alone,6313,126
+4,ISFL-AE,6313,297
+4,BRITD,6313,137
+5,ATBIF|only K1_leaver_removable,6313,545
+5,Equal ranking|only K1_leaver_removable,6313,225
+5,RRF + time|only K1_leaver_removable,6313,495
+5,Logistic|only K1_leaver_removable,6313,108
+5,Random forest|only K1_leaver_removable,6313,117
+5,ATBIF|only K2_colleague_machines,6313,1240
+5,Equal ranking|only K2_colleague_machines,6313,1018
+5,RRF + time|only K2_colleague_machines,6313,1029
+5,Logistic|only K2_colleague_machines,6313,519
+5,Random forest|only K2_colleague_machines,6313,1328
+5,ATBIF|only U1_cloud_upload,6313,358
+5,Equal ranking|only U1_cloud_upload,6313,67
+5,RRF + time|only U1_cloud_upload,6313,311
+5,Logistic|only U1_cloud_upload,6313,42
+5,Random forest|only U1_cloud_upload,6313,58
+5,ATBIF|only U2_mail_forwarding,6313,367
+5,Equal ranking|only U2_mail_forwarding,6313,160
+5,RRF + time|only U2_mail_forwarding,6313,267
+5,Logistic|only U2_mail_forwarding,6313,35
+5,Random forest|only U2_mail_forwarding,6313,96
+5,ATBIF|only N1_after_hours_copying,6313,396
+5,Equal ranking|only N1_after_hours_copying,6313,204
+5,RRF + time|only N1_after_hours_copying,6313,312
+5,Logistic|only N1_after_hours_copying,6313,260
+5,Random forest|only N1_after_hours_copying,6313,275
+5,ATBIF|only N2_slow_leak,6313,497
+5,Equal ranking|only N2_slow_leak,6313,256
+5,RRF + time|only N2_slow_leak,6313,365
+5,Logistic|only N2_slow_leak,6313,156
+5,Random forest|only N2_slow_leak,6313,82
+5,ATBIF|without K1_leaver_removable,6313,882
+5,Equal ranking|without K1_leaver_removable,6313,181
+5,RRF + time|without K1_leaver_removable,6313,519
+5,Logistic|without K1_leaver_removable,6313,328
+5,Random forest|without K1_leaver_removable,6313,93
+5,ATBIF|without K2_colleague_machines,6313,328
+5,Equal ranking|without K2_colleague_machines,6313,191
+5,RRF + time|without K2_colleague_machines,6313,269
+5,Logistic|without K2_colleague_machines,6313,126
+5,Random forest|without K2_colleague_machines,6313,70
+5,ATBIF|without U1_cloud_upload,6313,946
+5,Equal ranking|without U1_cloud_upload,6313,369
+5,RRF + time|without U1_cloud_upload,6313,604
+5,Logistic|without U1_cloud_upload,6313,438
+5,Random forest|without U1_cloud_upload,6313,103
+5,ATBIF|without U2_mail_forwarding,6313,881
+5,Equal ranking|without U2_mail_forwarding,6313,218
+5,RRF + time|without U2_mail_forwarding,6313,532
+5,Logistic|without U2_mail_forwarding,6313,337
+5,Random forest|without U2_mail_forwarding,6313,104
+5,ATBIF|without N1_after_hours_copying,6313,880
+5,Equal ranking|without N1_after_hours_copying,6313,217
+5,RRF + time|without N1_after_hours_copying,6313,526
+5,Logistic|without N1_after_hours_copying,6313,378
+5,Random forest|without N1_after_hours_copying,6313,92
+5,ATBIF|without N2_slow_leak,6313,904
+5,Equal ranking|without N2_slow_leak,6313,166
+5,RRF + time|without N2_slow_leak,6313,547
+5,Logistic|without N2_slow_leak,6313,410
+5,Random forest|without N2_slow_leak,6313,92
+5,ATBIF|all,6313,874
+5,Equal ranking|all,6313,231
+5,RRF + time|all,6313,524
+5,Logistic|all,6313,341
+5,Random forest|all,6313,89
+5,ATBIF without its labelled score,6313,722
+5,Autoencoder alone,6313,751
+5,ISFL-AE,6313,170
+5,BRITD,6313,252
+6,ATBIF|only K1_leaver_removable,6313,445
+6,Equal ranking|only K1_leaver_removable,6313,304
+6,RRF + time|only K1_leaver_removable,6313,455
+6,Logistic|only K1_leaver_removable,6313,125
+6,Random forest|only K1_leaver_removable,6313,82
+6,ATBIF|only K2_colleague_machines,6313,1404
+6,Equal ranking|only K2_colleague_machines,6313,1244
+6,RRF + time|only K2_colleague_machines,6313,1372
+6,Logistic|only K2_colleague_machines,6313,571
+6,Random forest|only K2_colleague_machines,6313,1388
+6,ATBIF|only U1_cloud_upload,6313,540
+6,Equal ranking|only U1_cloud_upload,6313,319
+6,RRF + time|only U1_cloud_upload,6313,567
+6,Logistic|only U1_cloud_upload,6313,742
+6,Random forest|only U1_cloud_upload,6313,88
+6,ATBIF|only U2_mail_forwarding,6313,1055
+6,Equal ranking|only U2_mail_forwarding,6313,1310
+6,RRF + time|only U2_mail_forwarding,6313,1231
+6,Logistic|only U2_mail_forwarding,6313,641
+6,Random forest|only U2_mail_forwarding,6313,79
+6,ATBIF|only N1_after_hours_copying,6313,459
+6,Equal ranking|only N1_after_hours_copying,6313,286
+6,RRF + time|only N1_after_hours_copying,6313,448
+6,Logistic|only N1_after_hours_copying,6313,309
+6,Random forest|only N1_after_hours_copying,6313,300
+6,ATBIF|only N2_slow_leak,6313,511
+6,Equal ranking|only N2_slow_leak,6313,311
+6,RRF + time|only N2_slow_leak,6313,517
+6,Logistic|only N2_slow_leak,6313,68
+6,Random forest|only N2_slow_leak,6313,93
+6,ATBIF|without K1_leaver_removable,6313,1264
+6,Equal ranking|without K1_leaver_removable,6313,590
+6,RRF + time|without K1_leaver_removable,6313,1034
+6,Logistic|without K1_leaver_removable,6313,189
+6,Random forest|without K1_leaver_removable,6313,72
+6,ATBIF|without K2_colleague_machines,6313,546
+6,Equal ranking|without K2_colleague_machines,6313,458
+6,RRF + time|without K2_colleague_machines,6313,530
+6,Logistic|without K2_colleague_machines,6313,290
+6,Random forest|without K2_colleague_machines,6313,69
+6,ATBIF|without U1_cloud_upload,6313,1225
+6,Equal ranking|without U1_cloud_upload,6313,737
+6,RRF + time|without U1_cloud_upload,6313,1014
+6,Logistic|without U1_cloud_upload,6313,365
+6,Random forest|without U1_cloud_upload,6313,72
+6,ATBIF|without U2_mail_forwarding,6313,1303
+6,Equal ranking|without U2_mail_forwarding,6313,801
+6,RRF + time|without U2_mail_forwarding,6313,1065
+6,Logistic|without U2_mail_forwarding,6313,351
+6,Random forest|without U2_mail_forwarding,6313,69
+6,ATBIF|without N1_after_hours_copying,6313,1259
+6,Equal ranking|without N1_after_hours_copying,6313,697
+6,RRF + time|without N1_after_hours_copying,6313,1062
+6,Logistic|without N1_after_hours_copying,6313,319
+6,Random forest|without N1_after_hours_copying,6313,68
+6,ATBIF|without N2_slow_leak,6313,1278
+6,Equal ranking|without N2_slow_leak,6313,694
+6,RRF + time|without N2_slow_leak,6313,1062
+6,Logistic|without N2_slow_leak,6313,349
+6,Random forest|without N2_slow_leak,6313,79
+6,ATBIF|all,6313,1250
+6,Equal ranking|all,6313,630
+6,RRF + time|all,6313,1000
+6,Logistic|all,6313,342
+6,Random forest|all,6313,78
+6,ATBIF without its labelled score,6313,640
+6,Autoencoder alone,6313,607
+6,ISFL-AE,6313,329
+6,BRITD,6313,171
+7,ATBIF|only K1_leaver_removable,6313,312
+7,Equal ranking|only K1_leaver_removable,6313,100
+7,RRF + time|only K1_leaver_removable,6313,312
+7,Logistic|only K1_leaver_removable,6313,34
+7,Random forest|only K1_leaver_removable,6313,35
+7,ATBIF|only K2_colleague_machines,6313,1120
+7,Equal ranking|only K2_colleague_machines,6313,621
+7,RRF + time|only K2_colleague_machines,6313,954
+7,Logistic|only K2_colleague_machines,6313,555
+7,Random forest|only K2_colleague_machines,6313,1428
+7,ATBIF|only U1_cloud_upload,6313,367
+7,Equal ranking|only U1_cloud_upload,6313,57
+7,RRF + time|only U1_cloud_upload,6313,342
+7,Logistic|only U1_cloud_upload,6313,32
+7,Random forest|only U1_cloud_upload,6313,42
+7,ATBIF|only U2_mail_forwarding,6313,412
+7,Equal ranking|only U2_mail_forwarding,6313,137
+7,RRF + time|only U2_mail_forwarding,6313,361
+7,Logistic|only U2_mail_forwarding,6313,55
+7,Random forest|only U2_mail_forwarding,6313,24
+7,ATBIF|only N1_after_hours_copying,6313,451
+7,Equal ranking|only N1_after_hours_copying,6313,259
+7,RRF + time|only N1_after_hours_copying,6313,435
+7,Logistic|only N1_after_hours_copying,6313,344
+7,Random forest|only N1_after_hours_copying,6313,202
+7,ATBIF|only N2_slow_leak,6313,366
+7,Equal ranking|only N2_slow_leak,6313,197
+7,RRF + time|only N2_slow_leak,6313,345
+7,Logistic|only N2_slow_leak,6313,112
+7,Random forest|only N2_slow_leak,6313,55
+7,ATBIF|without K1_leaver_removable,6313,968
+7,Equal ranking|without K1_leaver_removable,6313,163
+7,RRF + time|without K1_leaver_removable,6313,686
+7,Logistic|without K1_leaver_removable,6313,189
+7,Random forest|without K1_leaver_removable,6313,32
+7,ATBIF|without K2_colleague_machines,6313,330
+7,Equal ranking|without K2_colleague_machines,6313,131
+7,RRF + time|without K2_colleague_machines,6313,317
+7,Logistic|without K2_colleague_machines,6313,85
+7,Random forest|without K2_colleague_machines,6313,25
+7,ATBIF|without U1_cloud_upload,6313,997
+7,Equal ranking|without U1_cloud_upload,6313,175
+7,RRF + time|without U1_cloud_upload,6313,707
+7,Logistic|without U1_cloud_upload,6313,234
+7,Random forest|without U1_cloud_upload,6313,27
+7,ATBIF|without U2_mail_forwarding,6313,972
+7,Equal ranking|without U2_mail_forwarding,6313,148
+7,RRF + time|without U2_mail_forwarding,6313,662
+7,Logistic|without U2_mail_forwarding,6313,258
+7,Random forest|without U2_mail_forwarding,6313,29
+7,ATBIF|without N1_after_hours_copying,6313,997
+7,Equal ranking|without N1_after_hours_copying,6313,162
+7,RRF + time|without N1_after_hours_copying,6313,712
+7,Logistic|without N1_after_hours_copying,6313,294
+7,Random forest|without N1_after_hours_copying,6313,29
+7,ATBIF|without N2_slow_leak,6313,1014
+7,Equal ranking|without N2_slow_leak,6313,159
+7,RRF + time|without N2_slow_leak,6313,709
+7,Logistic|without N2_slow_leak,6313,175
+7,Random forest|without N2_slow_leak,6313,24
+7,ATBIF|all,6313,985
+7,Equal ranking|all,6313,160
+7,RRF + time|all,6313,686
+7,Logistic|all,6313,229
+7,Random forest|all,6313,31
+7,ATBIF without its labelled score,6313,547
+7,Autoencoder alone,6313,217
+7,ISFL-AE,6313,341
+7,BRITD,6313,167

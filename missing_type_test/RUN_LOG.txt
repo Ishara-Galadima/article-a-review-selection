@@ -1,0 +1,7 @@
+2026-12-30 00:53 UTC: plan and code locked
+2026-12-30 00:53 UTC: note: the random number appeared once in a process list on Claude's screen just after the start. Plan and code were already locked, the number was not used, and the list was not opened.
+2026-12-30 00:56 UTC: cohorts and list created, list not opened
+2026-12-30 04:12 UTC: all cohorts scored
+2026-12-30 04:13 UTC: scoring of cohort 5 stopped by the machine (out of memory) before it was saved; the same cohort is scored again with the same code. The list is still unopened. Selections of finished cohorts were started early with the same command.
+2026-12-30 04:27 UTC: selections locked
+2026-12-30 04:27 UTC: list opened, evaluated once

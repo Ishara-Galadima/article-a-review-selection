@@ -1,0 +1,156 @@
+insiders 480
+
+C1 one kind labelled, other kinds tested
+Logistic: 47.9 v 16.3, lead 31.5 (29.5 to 33.6), p=1.1e-111, cohort p=8.8e-08, reached 449 v 441 (+14 -6, p=0.12)
+Random forest: 47.9 v 17.4, lead 30.4 (28.1 to 32.8), p=4.2e-91, cohort p=4.4e-07, reached 449 v 420 (+34 -5, p=2.4e-06)
+C1 PASS
+
+C2 own kind missing, five kinds labelled
+Logistic: 52.5 v 26.3, lead 26.2 (23.6 to 28.8), p=6.4e-64, cohort p=2.9e-05, reached 424 v 319 (+111 -6, p=4e-26)
+Random forest: 52.5 v 23.6, lead 28.9 (26.1 to 31.7), p=8.7e-66, cohort p=1.3e-05, reached 424 v 303 (+126 -5, p=2.3e-31)
+C2 PASS
+
+C3 own kind missing, against methods without labels
+Autoencoder alone: 52.5 v 33.3, lead 19.3 (17.0 to 21.6), p=1e-48, cohort p=1.8e-05, reached 424 v 338 (+96 -10, p=8.7e-19)
+ISFL-AE: 52.5 v 31.0, lead 21.6 (18.7 to 24.4), p=2e-41, cohort p=5.6e-06, reached 424 v 289 (+140 -5, p=2.3e-35)
+BRITD: 52.5 v 20.0, lead 32.5 (29.5 to 35.6), p=5e-71, cohort p=4.9e-06, reached 424 v 402 (+50 -28, p=0.017)
+Holm p {'Autoencoder alone': np.float64(2.050613445601562e-48), 'ISFL-AE': np.float64(2.010442150565883e-41), 'BRITD': np.float64(1.4918496544204893e-70)} C3 PASS
+
+C4 loss when the own kind is missing
+all kinds v own kind missing: 63.6 v 52.5, lead 11.1 (9.4 to 12.8), p=3.2e-33, cohort p=4.5e-05, reached 442 v 424 (+20 -2, p=0.00012)
+C4 FAIL upper end 12.76
+
+Other comparisons
+ATBIF v equal ranking: 52.5 v 38.6, lead 14.0 (12.1 to 15.8), p=1.2e-40, cohort p=9.7e-06, reached 424 v 371 (+58 -5, p=1.7e-12)
+ATBIF v RRF + time: 52.5 v 52.8, lead -0.3 (-0.9 to 0.3), p=0.31, cohort p=0.31, reached 424 v 425 (+4 -5, p=1)
+ATBIF v ATBIF without its labelled score: 52.5 v 52.3, lead 0.2 (-1.4 to 1.9), p=0.79, cohort p=0.9, reached 424 v 430 (+15 -21, p=0.41)
+own kind only: ATBIF v Logistic: 72.0 v 63.6, lead 8.4 (6.7 to 10.0), p=1.8e-21, cohort p=0.00015, reached 447 v 424 (+24 -1, p=1.5e-06)
+own kind only: ATBIF v Random forest: 72.0 v 64.4, lead 7.6 (5.5 to 9.6), p=7.3e-13, cohort p=0.0055, reached 447 v 414 (+35 -2, p=1e-08)
+
+By kind, share %
+ type                              K1_leaver_removable  K2_colleague_machines  N1_after_hours_copying  N2_slow_leak  U1_cloud_upload  U2_mail_forwarding  mean  weakest  reached
+ATBIF | one other kind                           45.2                   49.3                    79.2          49.3             10.8                53.3  47.9     10.8      449
+ATBIF | own kind only                            61.5                   91.2                    99.4          64.9             44.8                69.9  72.0     44.8      447
+ATBIF | own kind missing                         49.6                   50.8                    79.5          57.1             16.6                61.6  52.5     16.6      424
+ATBIF | all kinds                                52.7                   84.4                    91.3          60.9             25.7                66.7  63.6     25.7      442
+Logistic | one other kind                        12.3                   15.6                    24.9          18.2              7.0                20.0  16.3      7.0      441
+Logistic | own kind only                         35.9                   98.2                    99.4          57.2             35.5                55.4  63.6     35.5      424
+Logistic | own kind missing                      21.0                   12.4                    34.4          39.4             15.6                35.1  26.3     12.4      319
+Logistic | all kinds                             34.6                   71.7                    77.7          45.2             29.2                44.1  50.4     29.2      419
+Random forest | one other kind                   12.8                   13.3                    19.1          25.9              9.8                23.7  17.4      9.8      420
+Random forest | own kind only                    46.2                   97.6                    99.4          50.7             45.8                46.7  64.4     45.8      414
+Random forest | own kind missing                 21.9                    8.1                    27.3          38.2             14.7                31.4  23.6      8.1      303
+Random forest | all kinds                        30.6                   32.5                    70.5          44.6             37.6                36.0  42.0     30.6      367
+Equal ranking | one other kind                   23.4                   22.6                    40.9          34.3             11.1                34.2  27.8     11.1      436
+Equal ranking | own kind only                    56.1                   84.8                    96.5          55.8             46.1                60.3  66.6     46.1      436
+Equal ranking | own kind missing                 34.8                   25.5                    57.4          49.1             13.7                50.9  38.6     13.7      371
+Equal ranking | all kinds                        49.0                   59.4                    86.3          51.2             22.8                57.9  54.4     22.8      416
+RRF + time | one other kind                      45.5                   49.4                    80.4          47.7             10.5                52.6  47.7     10.5      449
+RRF + time | own kind only                       61.8                   90.5                    99.2          63.5             44.8                68.2  71.3     44.8      444
+RRF + time | own kind missing                    52.8                   48.3                    79.6          55.3             18.8                62.2  52.8     18.8      425
+RRF + time | all kinds                           56.4                   82.3                    91.5          59.4             30.6                67.7  64.6     30.6      443
+Autoencoder alone                                28.1                   25.0                    53.6          47.8              1.7                43.4  33.3      1.7      338
+ISFL-AE                                          37.2                   36.3                    60.2          25.4              0.6                26.1  31.0      0.6      289
+BRITD                                            15.6                   11.5                    43.2          19.2              8.9                21.5  20.0      8.9      402
+ATBIF without its labelled score                 44.8                   64.3                    87.7          53.6              7.1                56.4  52.3      7.1      430
+
+ATBIF: rows = labelled kind, columns = tested kind
+ type                    K1_leaver_removable  K2_colleague_machines  N1_after_hours_copying  N2_slow_leak  U1_cloud_upload  U2_mail_forwarding
+K1_leaver_removable                    61.5                   42.0                    74.8          42.2             34.7                52.5
+K2_colleague_machines                  40.6                   91.2                    77.4          45.4              4.2                49.6
+N1_after_hours_copying                 39.6                   46.4                    99.4          55.1              1.0                51.0
+N2_slow_leak                           41.0                   64.3                    90.2          64.9              6.5                64.4
+U1_cloud_upload                        61.4                   39.6                    71.8          44.5             44.8                48.8
+U2_mail_forwarding                     43.4                   54.4                    82.0          59.3              7.6                69.9
+
+Logistic: rows = labelled kind, columns = tested kind
+ type                    K1_leaver_removable  K2_colleague_machines  N1_after_hours_copying  N2_slow_leak  U1_cloud_upload  U2_mail_forwarding
+K1_leaver_removable                    35.9                    3.3                    22.0           8.8             24.6                 8.9
+K2_colleague_machines                   4.7                   98.2                     8.3          11.4              0.2                14.4
+N1_after_hours_copying                 10.8                   13.6                    99.4          16.9              0.4                16.7
+N2_slow_leak                           11.5                   34.3                    59.4          57.2              3.0                49.4
+U1_cloud_upload                        19.9                    0.6                     0.1           9.1             35.5                10.5
+U2_mail_forwarding                     14.5                   26.1                    34.8          44.8              6.7                55.4
+
+Random forest: rows = labelled kind, columns = tested kind
+ type                    K1_leaver_removable  K2_colleague_machines  N1_after_hours_copying  N2_slow_leak  U1_cloud_upload  U2_mail_forwarding
+K1_leaver_removable                    46.2                    0.8                    13.1          15.8             36.3                15.4
+K2_colleague_machines                   1.3                   97.6                    53.6          20.5              0.9                22.6
+N1_after_hours_copying                  8.9                   39.9                    99.4          40.9              1.0                29.1
+N2_slow_leak                            2.1                   19.9                    19.3          50.7              1.6                38.1
+U1_cloud_upload                        35.8                    0.3                     1.3           9.7             45.8                13.6
+U2_mail_forwarding                     15.8                    5.5                     8.3          42.6              9.0                46.7
+
+Harmless changes, % of reviews
+ method
+ATBIF without its labelled score                 9.3
+ATBIF|all                                       15.6
+ATBIF|only K1_leaver_removable                   6.4
+ATBIF|only K2_colleague_machines                19.5
+ATBIF|only N1_after_hours_copying                7.7
+ATBIF|only N2_slow_leak                          6.6
+ATBIF|only U1_cloud_upload                       6.9
+ATBIF|only U2_mail_forwarding                    7.4
+ATBIF|without K1_leaver_removable               15.6
+ATBIF|without K2_colleague_machines              6.7
+ATBIF|without N1_after_hours_copying            15.4
+ATBIF|without N2_slow_leak                      15.7
+ATBIF|without U1_cloud_upload                   15.4
+ATBIF|without U2_mail_forwarding                16.1
+Autoencoder alone                                6.2
+BRITD                                            2.8
+Equal ranking|all                                5.0
+Equal ranking|only K1_leaver_removable           3.1
+Equal ranking|only K2_colleague_machines        14.2
+Equal ranking|only N1_after_hours_copying        6.2
+Equal ranking|only N2_slow_leak                  3.7
+Equal ranking|only U1_cloud_upload               3.3
+Equal ranking|only U2_mail_forwarding            4.4
+Equal ranking|without K1_leaver_removable        5.3
+Equal ranking|without K2_colleague_machines      3.9
+Equal ranking|without N1_after_hours_copying     4.7
+Equal ranking|without N2_slow_leak               4.8
+Equal ranking|without U1_cloud_upload            5.4
+Equal ranking|without U2_mail_forwarding         6.2
+ISFL-AE                                          4.4
+Logistic|all                                     4.8
+Logistic|only K1_leaver_removable                1.8
+Logistic|only K2_colleague_machines             10.7
+Logistic|only N1_after_hours_copying             4.1
+Logistic|only N2_slow_leak                       2.3
+Logistic|only U1_cloud_upload                    2.9
+Logistic|only U2_mail_forwarding                 2.3
+Logistic|without K1_leaver_removable             4.2
+Logistic|without K2_colleague_machines           3.2
+Logistic|without N1_after_hours_copying          5.4
+Logistic|without N2_slow_leak                    4.3
+Logistic|without U1_cloud_upload                 5.1
+Logistic|without U2_mail_forwarding              4.9
+RRF + time|all                                  11.5
+RRF + time|only K1_leaver_removable              6.4
+RRF + time|only K2_colleague_machines           17.5
+RRF + time|only N1_after_hours_copying           7.7
+RRF + time|only N2_slow_leak                     6.0
+RRF + time|only U1_cloud_upload                  6.7
+RRF + time|only U2_mail_forwarding               7.1
+RRF + time|without K1_leaver_removable          11.8
+RRF + time|without K2_colleague_machines         6.1
+RRF + time|without N1_after_hours_copying       11.5
+RRF + time|without N2_slow_leak                 11.7
+RRF + time|without U1_cloud_upload              11.7
+RRF + time|without U2_mail_forwarding           12.3
+Random forest|all                                0.7
+Random forest|only K1_leaver_removable           0.8
+Random forest|only K2_colleague_machines        19.4
+Random forest|only N1_after_hours_copying        5.0
+Random forest|only N2_slow_leak                  1.8
+Random forest|only U1_cloud_upload               0.7
+Random forest|only U2_mail_forwarding            1.5
+Random forest|without K1_leaver_removable        0.8
+Random forest|without K2_colleague_machines      0.6
+Random forest|without N1_after_hours_copying     0.7
+Random forest|without N2_slow_leak               0.8
+Random forest|without U1_cloud_upload            0.9
+Random forest|without U2_mail_forwarding         0.9
+
+Multi-scenario claim raised: True
